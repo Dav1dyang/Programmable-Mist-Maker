@@ -1,53 +1,48 @@
-# NYC steam funnel shopping list
+# Buy for one Standard and one Illuminated funnel
 
-Quantities build **one funnel with the two-color tube and one barricade**. For one Standard and one Illuminated, double the common hardware and buy the lighting parts once. The barricade is three printed pieces and assembles by hand.
+These quantities cover two segmented orange-and-white funnels, two printed barricades and one warm-white light. Each link opens the chosen product. The quantities in the first column are the number of packs to buy.
 
-## Start with the mist-maker kit
+## Hardware for both funnels
 
-Use one **ByProduct Lab Programmable Mist Maker Battery Kit V0.4.1** per funnel. The Maker Pack (tier B) includes the PCB, XIAO ESP32-C6, two matching 108.7 kHz piezo discs and three wick sticks. One disc with its silicone carrier and one Ø5 mm wick serve one funnel. The Plug & Play kit (tier C) includes those parts assembled and adds an 800 mAh cell on US orders. Measure that cell against the envelopes below before ordering a second one. The kit can run from USB-C while you check the print. [Kit options](https://shop.byproductlab.com/kits/battery-kit) · [Board documentation](https://docs.byproductlab.com/boards/battery-kit/)
+| Buy | Product | Use across both funnels |
+| --- | --- | --- |
+| 1 box | [750-piece Phillips pan-head micro screw assortment](https://www.amazon.com/dp/B09D93RW6L) | Use **4 × M1.6×5** for the piezo backplates, **14 × M2×6** for the decks, tubes and bridges, and **4 × M2.5×5** for the PCBs. The box contains 50 of each size. |
+| 1 pack | [80 M2.5×8 DIN 7991 countersunk screws](https://www.amazon.com/dp/B0DKY65GFM) | Use **8** under the two feet. The 90° head sits in the recess. The 8 mm length includes the head. Use the matching metric hex key. |
+| 1 pack | [Five M2×0.4 fully threaded rods, 200 mm](https://www.amazon.com/dp/B0FMNSJ38K) | Cut **4 rods to 163 mm** and deburr the ends. Two go in each tube. |
+| 1 pack | [100 M2×0.4 DIN 934 plain hex nuts](https://www.amazon.com/dp/B0H46QGN4F) | Use **8 nuts**. The pockets take nuts 4 mm across flats and 1.6 mm thick. |
+| 1 tube | [ASI 388 clear neutral-cure electronics silicone, 2.8 oz](https://www.amazon.com/dp/B0063U2RT8) | Seal both piezo wire glands, the illuminated wire ferrule and the current light-wand attachments. Follow the manufacturer's full cure time. |
+| 1 pack, if needed | [Clear nylon monofilament set](https://www.amazon.com/dp/B0CPSXMCS6) | Use two short pieces from the **0.3 mm** spool for the reservoir lift loops. Existing thin fishing line works. |
 
-If you already have the board-only tier A, add one XIAO ESP32-C6 with mating headers, one kit-compatible Ø16 mm mesh disc in its nominal Ø20 mm silicone carrier with a 2-pin PH 2.0 mm plug, and one Ø5 mm wick. The fit plate checks your actual carrier. Set the soaked wick to 43.9 mm for Standard or 29.4 mm for Illuminated with the printed gauge. [XIAO on Amazon](https://www.amazon.com/s?k=Seeed+Studio+XIAO+ESP32C6+with+headers) · [Disc search](https://www.amazon.com/s?k=16mm+108kHz+humidifier+atomizer+disc+silicone+ring+JST+PH+2.0) · [Wick search](https://www.amazon.com/s?k=5mm+diameter+humidifier+cotton+wick+sticks)
+Use a precision Phillips driver with a shaft no wider than 3 mm at the backplate and 4 mm at the PCB. Allow at least 35 mm of exposed shaft. For the bottom rod nuts, use a 4 mm across-flats nut driver with a nose no wider than 7 mm. Have tweezers for the crown nuts and a fine saw and file for the rods. The barricades assemble by hand.
 
-## Amazon hardware and print supplies
+## Filament
 
-The Amazon links below search the specified size or material. Check the selected size in the listing. All screw lengths are in millimeters. Pick drivers to match the head recesses you buy.
+For one pair in PLA including their fit tests, the slicer estimates **174.9 g orange and 56.0 g white**. Allow extra for calibration or a reprint. One spool of each color covers both builds.
 
-| Qty | Buy | Used for | Amazon |
-| ---: | --- | --- | --- |
-| 2 | M1.6 × 5 pan-head machine screw | Piezo backplate | [M1.6 × 5](https://www.amazon.com/s?k=M1.6+x+5mm+pan+head+machine+screws) |
-| 7 | M2 × 6 pan-head machine screw | 3 deck, 2 tube, 2 battery bridge | [M2 × 6](https://www.amazon.com/s?k=M2+x+6mm+pan+head+machine+screws) |
-| 2 | M2.5 × 5 pan-head machine screw | PCB to bridge | [M2.5 × 5](https://www.amazon.com/s?k=M2.5+x+5mm+pan+head+machine+screws) |
-| 4 | M2.5 × 8 **90° flat-head** machine screw, nominal Ø5 mm head | Underside of foot. The 8 mm includes the head. | [M2.5 × 8 DIN 965](https://www.amazon.com/s?k=M2.5+x+8mm+DIN+965+90+degree+flat+head+machine+screws) |
-| 2 | M2 × 0.4 fully threaded rod, 200 mm stock | Cut each rod to **163 mm** and deburr both ends | [M2 × 200 rod](https://www.amazon.com/s?k=uxcell+M2-0.4+200mm+fully+threaded+rod+stainless+steel) |
-| 4 | M2 × 0.4 plain hex nut, **4 mm across flats × 1.6 mm thick** | Two nuts in the crown, two in the tube base | [M2 plain nuts](https://www.amazon.com/s?k=M2+0.4+hex+nut+4mm+across+flats+1.6mm+DIN+934) |
-| 1 orange + 1 white supply | 1.75 mm filament, both colors in the same polymer | Opaque orange for both builds. Standard takes white. Illuminated needs light-transmitting milky white. | [PLA Basic orange and white](https://www.amazon.com/s?k=Bambu+Lab+PLA+Basic+orange+white+1.75mm) · [PETG HF orange and white](https://www.amazon.com/s?k=Bambu+Lab+PETG+HF+orange+white+1.75mm) |
-| 1 small tube | Electronics-grade neutral-cure RTV, e.g. DOWSIL 3145 | Seal the wire gland and illuminated ferrule. Allow the manufacturer's full cure before the leak test. | [DOWSIL 3145](https://www.amazon.com/s?k=DOWSIL+3145+RTV+electronics+sealant) · [Dow specification](https://www.dow.com/en-us/pdp.dowsil-3145-rtv-mil-a-46146-adhesive--sealant.01059548z.html) |
-| 1 short length | Thin nylon monofilament | Tie a lift loop through the water-cup eyelets | [Nylon line](https://www.amazon.com/s?k=clear+nylon+monofilament+0.3mm) |
-| Optional, 1 | Orange paint marker | Add diagonal stripes to the white barricade rail | [Orange marker](https://www.amazon.com/s?k=orange+paint+marker+plastic+fine+point) |
+| Buy | Product | Use |
+| --- | --- | --- |
+| 1 spool | [ELEGOO orange PLA, 1.75 mm, 1 kg](https://www.amazon.com/dp/B0BS6T5LCH) | Plates 01–03 for both builds. |
+| 1 spool | [Polymaker Panchroma Translucent PLA, Natural, 1.75 mm, 1 kg](https://www.amazon.com/dp/B0H1MCGTJ8) | Plates 04–05 for both builds. Natural gives the illuminated rings a light-transmitting finish. For an opaque white standard funnel or barricade, use opaque white PLA you already have. |
 
-Bambu Studio estimates **85–89 g orange and 27–29 g white** per complete five-plate build including its fit test. Allow extra for calibration and reprints. For the illuminated build, hold the powered filament behind a sample of your chosen white before printing four rings. If you buy a translucent filament sold with a different preset, select its matching preset in slot 2 and re-slice the white plates. [Translucent white PLA search](https://www.amazon.com/s?k=translucent+milky+white+PLA+1.75mm) · [Translucent white PETG search](https://www.amazon.com/s?k=translucent+milky+white+PETG+1.75mm)
+Open each **PLA** project, choose presets suitable for the linked spools and re-slice. The shipping projects were verified with Bambu PLA Basic. Test one white ring with the actual light before committing to the set.
 
-## Power and wiring
+## Electronics, power and cable
 
-| Build | Qty | Buy | Where |
-| --- | ---: | --- | --- |
-| Standard, if battery powered | 1 | Protected 3.7 V **500 mAh Adafruit #1578**, 36 × 29 × 4.75 mm, 2-pin JST-PH. Standard CAD envelope is 40 × 30 × 5 mm. | [Adafruit #1578](https://www.adafruit.com/product/1578) |
-| Illuminated, if battery powered | 1 | Protected **EEMB LP603449**, 3.7 V, 1100 mAh, with 2-pin PH 2.0 mm plug. The illuminated tray was designed around a wrapped envelope of 51 × 34.5 × 6.3 mm. | [Amazon search for a single pack](https://www.amazon.com/s?k=EEMB+LP603449+1100mAh+JST+2.0+1+pack) · [EEMB dimensions](https://eemb.store/products/lp603449) |
-| Either | 1, if needed | USB-C data/power cable and a 5 V USB supply. The linked cable uses a USB-A supply. | [Adafruit cable #4474](https://www.adafruit.com/product/4474) |
-| Either | 1 m plus a few sleeves | Flexible, insulated stranded wire for the moving piezo lead and the illuminated pigtail. Separate conductors at the gland, identify both ends and insulate the solder joints with heat shrink. | [Adafruit 28 AWG wire #3891](https://www.adafruit.com/product/3891) · [Heat shrink #344](https://www.adafruit.com/product/344) |
+| Buy | Product | Use |
+| --- | --- | --- |
+| 2 kits, if starting from scratch | [ByProduct Lab Battery Kit V0.4.1, Maker Pack B](https://shop.byproductlab.com/kits/battery-kit) | One board and XIAO per funnel. Each Maker Pack includes two matching piezos and three wicks. Each funnel uses one piezo with its silicone carrier and one Ø5 mm wick. |
+| 1 pack | [Adafruit #6154, single-ended warm-white 3 V nOOd, 300 mm](https://www.adafruit.com/product/6154) | One filament supplies all four rings of the illuminated funnel. |
+| 1 pack for direct PWM | [Adafruit #2781, 25 through-hole 470 Ω, ¼ W resistors](https://www.adafruit.com/product/2781) | Use **one** resistor for the low-brightness direct-pin trial below. |
+| 1 length, if extending the leads | [Adafruit #3891, 1 m of four-conductor 28 AWG silicone ribbon](https://www.adafruit.com/product/3891) | Separate the conductors and mark their polarity. This provides 4 conductor-metres for the two piezo extensions and light pigtail. Allow at least 45 mm of head travel. |
+| 1 pack, if needed | [Adafruit #344 heat-shrink assortment](https://www.adafruit.com/product/344) | Insulate soldered splices in the dry base. |
+| 1 cell for portable Standard | [Adafruit #1578, protected 3.7 V 500 mAh LiPo](https://www.adafruit.com/product/1578) | 36 × 29 × 4.75 mm, two-pin JST-PH, within the 40 × 30 × 5 mm modeled envelope. |
+| 1 cell for portable Illuminated | [EEMB LP603449, 3.7 V 1100 mAh, JST 2.0 mm, one-pack](https://www.amazon.com/dp/B08FD39Y5R) | The illuminated tray was modeled around a wrapped 51 × 34.5 × 6.3 mm envelope. |
+| 0–2 cables | [Adafruit #4474, USB-A to USB-C data/power cable](https://www.adafruit.com/product/4474) | Use existing cables or buy one per funnel for simultaneous USB operation on two 5 V USB outputs. USB operation also lets you skip both cells. |
 
-With the cell disconnected, check the wrapped dimensions and lead exit, then verify polarity with a meter. Board J2 pin 1 is positive and pin 2 is negative. The pouch should sit flat without clamping pressure or contact with screw tips. Leave at least 45 mm of head travel in the piezo harness. Keep splices below the sealed deck gland.
+The US Plug & Play kit includes a cell. Check its wrapped size and lead exit against the printed tray before ordering another. Verify battery polarity with a meter before connecting. Board J2 pin 1 is positive and pin 2 is negative. The pouch should sit flat, clear of screw tips.
 
-## Illuminated build only
+## Choose the illuminated circuit
 
-| Qty | Buy | Where |
-| ---: | --- | --- |
-| 1 | **Adafruit #6154**, single-ended 300 mm warm-white 3 V nOOd. Both contacts are at the same end to fit the wand routing. | [Adafruit #6154](https://www.adafruit.com/product/6154) |
-| 1 | **AO3400A** logic-level N-channel MOSFET, SOT-23, for the PWM switch | [AO3400A on Amazon](https://www.amazon.com/s?k=AO3400A+N+channel+MOSFET+SOT-23) · [Alpha & Omega datasheet](https://www.aosmd.com/res/datasheets/AO3400A.pdf) |
-| 1 each | **68 Ω, 100 Ω and 100 kΩ**, ¼ W resistors, for the LED series resistor, gate resistor and gate pulldown | [Amazon resistor assortment](https://www.amazon.com/s?k=1%2F4+watt+metal+film+resistor+assortment+68+ohm+100+ohm+100k) |
+**Simplest PWM trial.** Wire D9 (J8 pin 3) → 470 Ω → nOOd anode. Wire its cathode to GND (J8 pin 6). The resistor limits current during every PWM pulse. At 3.3 V, the nominal 470 Ω gives a conservative upper bound of 7 mA before accounting for the LED voltage. Actual current is lower. Check brightness through one printed ring, since a visible bare filament can look much dimmer behind the wall. This wiring is a low-current alternative to the MOSFET circuit in the illustrated guide. [Adafruit nOOd guide](https://learn.adafruit.com/noods-uberguide?view=all)
 
-These are parts for a soldered lighting circuit. Insulate the small assembly in the dry base and check clearance with the tray and pouch before sealing. The illuminated build notes give the J8 connections and initial light test. [Lighting and wiring](https://github.com/Dav1dyang/Programmable-Mist-Maker/blob/enclosure/nyc-steam-funnel/variants/battery-kit/enclosure/nyc-steam-funnel/Illuminated/README.md#light-and-refill)
-
-## Tools to have on hand
-
-Use a precision driver with at least 35 mm of exposed shaft. The shaft near the tip must be **≤3 mm for the backplate** and **≤4 mm for the PCB**. For the two lower rod nuts use a **4 mm across-flats nut driver with nose OD ≤7 mm**. Check the actual tip and nose dimensions. Tweezers hold the crown nuts. A fine saw and file trim the rods. Wiring work uses a soldering iron, solder, cutters and a multimeter. [Precision drivers](https://www.amazon.com/s?k=precision+phillips+screwdriver+long+thin+shaft) · [4 mm nut driver](https://www.amazon.com/s?k=4mm+thin+wall+metric+nut+driver+precision)
+**Published MOSFET circuit.** If building the rail-powered version, buy [one 25-piece AO3400A SOT-23 pack](https://www.amazon.com/dp/B0DJ1PPF88) and [one ¼ W resistor assortment](https://www.amazon.com/dp/B07P3MFG5D). Use **one AO3400A, one 68 Ω, one 100 Ω and one 100 kΩ**. This resistor kit also includes 470 Ω if you want to try both circuits. Both nOOd contacts are at one end. Provide strain relief on the insulated pigtail. The assembly guide's sketch demonstrates the light only. [Kit wiring and PWM sketch notes](https://github.com/Dav1dyang/Programmable-Mist-Maker/blob/enclosure/nyc-steam-funnel/variants/battery-kit/enclosure/nyc-steam-funnel/Illuminated/README.md#light-and-refill)

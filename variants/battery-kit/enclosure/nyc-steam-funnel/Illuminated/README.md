@@ -28,6 +28,16 @@ The closed-bottom cup hangs above the visible white bands. Its small central sum
 
 Keep the kit silicone carrier around the disc. Place the disc lead in its relief, then fasten the backplate evenly with two M1.6 × 5 screws. Add a nylon loop through the cup eyelets for removal. To refill, turn power off, press both snap tabs, lift the head with the wick, and lift the cup by the loop. Fill it separately. Leak-test the cup and both cured wire passages with the electronics removed before powering the assembly. The vented unit is intended to stand upright.
 
+## Proposed snap-in light holder
+
+One single-ended 300 mm nOOd can light all four white rings from the center. In the current print the straight legs run 12 mm apart, leaving about 7.5 mm of air between the nearer LED surface and the inner wall at mid-band. Winding one full loop inside each ring would take roughly 340 mm of light even before connecting the four heights.
+
+For a snap-in version, use three pairs of short C-shaped retainers on the removable wand, centered behind the orange bands at assembly heights of 80, 120 and 160 mm. Press both straight legs in from the open side on the bench. Round the entry lips and give the silicone jacket room once seated. Keep the top saddle smooth and bend the nOOd along its easy axis. Both solder tabs stay at the bottom, with strain relief on the insulated pigtail. [Adafruit bend guidance](https://learn.adafruit.com/noods-uberguide?view=all)
+
+A 16.4 × 4.4 × 3 mm envelope around each proposed pair clears the modeled stack hardware by at least 6.06 mm and the nominal piezo leads by at least 1.04 mm. The existing cup-to-filament clearance is 0.85 mm after allowing for cup settling. The section shows the proposed clip locations. The shipping wand uses the RTV attachment described above. Before adopting clips in the print files, measure the actual silicone jacket, try a single clip in the chosen material and check full refill travel with the wiring installed.
+
+![Section through four rings and proposed snap-in light holder](Light_wand_clip_concept.png)
+
 ## Battery and hardware
 The revised tray has 52 × 36.5 mm between stops and 8 mm of height under the bridge. The outer foot stays 73.6 mm. The EEMB LP603449 is a 3.7 V 1100 mAh single-cell pack for 4.2 V charging. EEMB lists 50 × 34.5 × 6.3 mm. A listing for the linked four-pack reports 51 mm length, so the CAD uses a **51 × 34.5 × 6.3 mm** envelope. Check the actual protection wrap and route the wires between the end stops. Confirm red/positive matches J2 pin 1 and black/negative matches J2 pin 2 with a meter. The V0.4.1 nominal charge setting is about 196 mA. The print and electrical load have yet to be bench-tested together. [Amazon four-pack](https://www.amazon.com/dp/B08VRYS8FT) · [EEMB pack dimensions](https://eemb.store/products/lp603449) · [EEMB cell specification](https://datasheets.ibselectronics.com/LP603449-EEMB-datasheet-151953061.pdf).
 
