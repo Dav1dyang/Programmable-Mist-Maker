@@ -4,6 +4,9 @@ ByProduct Lab · Programmable Mist Maker Battery Kit V0.4.1 by David Yang and sh
 The funnel is 224 mm high with a 32 mm outside stack and a 73.6 mm foot. The separate white barricade has two identical end frames and a single slide-through rail. Its 114.30 × 44.45 × 66.675 mm envelope combines a 6 ft rail assumption and a 42 × 28 in reference A-frame at 1:16. The scale is an estimate from the street photograph and manufacturer proportions. [Barricade reference dimensions](https://assets.northerntool.com/products/400/documents/manuals/40088.pdf).
 
 ## Print
+
+For the segmented orange-and-white tube and complete barricade, open the [five-plate Illuminated project](../Print/README.md). The individual projects below include the one-piece tube option.
+
 Open the [illuminated print projects](../Print/Illuminated/) in Bambu Studio at 100%. Select the PLA Basic or PETG HF set for the stock 0.4 mm nozzle and 0.16 mm layers. Each material has four build plates. A standalone [barricade plate](../Print/Barricade/) is also available.
 
 | Plate | What to do |

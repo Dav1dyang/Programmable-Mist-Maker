@@ -30,6 +30,9 @@ The Ø16.70 mm relief clears the nominal Ø16 mm ceramic. The rear annular land 
 
 ## X1 Carbon print projects
 
+For the segmented orange-and-white tube and complete barricade, open the [five-plate Standard project](../Print/README.md). The individual projects below include the one-piece tube option.
+
+
 Choose the PLA Basic or PETG HF project set. All rigid parts, including the split cable feedthrough, use the chosen filament. A separate TPU spool is optional for other projects and is not required here. Use a stock 0.4 mm nozzle, textured PEI, 0.16 mm layers and four requested wall loops. Thin walls use fewer paths where the width requires it. The 181 mm upright stack has a 6 mm outer brim and a 75 mm/s outer wall speed limit. Only the flared skirt uses build plate supports. The cap prints face down and the cable feedthrough halves print with their upper flanges on the bed.
 
 Print the fit project first. It contains the 20 mm neck, the three snap heads, the backplate and the wick gauge. Follow it with 02_Body and 03_Tube. See the assembly guide and the slice results at the top of the package.

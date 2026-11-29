@@ -7,7 +7,7 @@ This nine-piece tube fits the standard and illuminated enclosures. Print each co
 | Orange | [Orange plate](../Print/Two_color_tube/PLA_Basic/03a_Orange_parts.3mf) | [Orange plate](../Print/Two_color_tube/PETG_HF/03a_Orange_parts.3mf) | Base × 1, plain ring × 3, crown × 1 |
 | White | [White plate](../Print/Two_color_tube/PLA_Basic/03b_White_rings.3mf) | [White plate](../Print/Two_color_tube/PETG_HF/03b_White_rings.3mf) | Piloted ring × 4 |
 
-Use the same material family for both jobs. Choose translucent milky white for the illuminated build. Print the [rounded-seat Fit project](../Rounded-seat/) for your build first, then print the **Body** project and, for the illuminated build, **04_Light_wand_and_barricade**. The head from **Body** completes the orange top.
+Use the same material family for both jobs. Choose translucent milky white for the illuminated build. The [five-plate project](../Print/README.md) includes the build-specific fit test, body, both tube colors and complete barricade. The illuminated project also includes the wand on the last plate. The head from **Body** completes the orange top.
 
 ## Print support and first fit
 
