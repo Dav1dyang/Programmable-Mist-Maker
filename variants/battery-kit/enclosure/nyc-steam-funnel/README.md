@@ -15,7 +15,7 @@ Both native assemblies and their default print projects use the rounded three-pa
 
 | Tube construction | How to get the colors |
 | --- | --- |
-| Separate colored parts, either build | Open one [five-plate project](Print/README.md) and print its labeled plates in order. The white plate contains four rings. The orange plate contains a base, three rings and a crown. Two M2 threaded rods hold the nine pieces together. A single-spool X1C can print the entire build. |
+| Separate colored parts, either build | Open one [five-plate project](Print/README.md) and print its labeled plates in order. The white plate contains four rings. The orange plate contains a base, three rings and a crown. The glue build joins eight seams with non-fogging superglue. A single-spool X1C can print the entire build. |
 | One-piece standard | Print the tube in orange and apply white reflective tape to the four recessed bands. For filament stripes, use the layer-change heights in the [standard build notes](Standard/#x1-carbon-print-projects). |
 | One-piece illuminated | Print the tube in translucent milky white and wrap the orange spans with opaque orange vinyl. Leave the four light bands, drain and cap-release openings clear. See the [illuminated build notes](Illuminated/#print). |
 
@@ -24,7 +24,7 @@ For the separate pieces, use two colors of the same polymer. Choose opaque orang
 ## Build order
 
 1. Open the multi-plate 3MF for your build and material. Print **01 Fit test** first. Test the release tabs and the real piezo carrier in the short neck, then set the soaked wick length with the included gauge.
-2. Print **02 Body** and **03 Tube parts** in orange. Switch to white for **04 Rings** and **05 Barricade**. The illuminated project includes the light wand on plate 05. Assemble the tube with two rods using the [stacked tube instructions](Stacked/).
+2. Print **02 Body** and **03 Tube parts** in orange. Switch to white for **04 Rings** and **05 Barricade**. The illuminated project includes the light wand on plate 05. Follow the [glued tube assembly steps](Print/README.md) while the cup, head and wiring are out.
 3. Follow the [assembly guide](NYC_Funnel_Assembly_Guide.pdf). Fasten the deck to the empty skirt while the tube is off, then reach up through the open skirt to fasten the tube. Install the electronics tray after checking the cup and seals.
 
 ## Design files and checks

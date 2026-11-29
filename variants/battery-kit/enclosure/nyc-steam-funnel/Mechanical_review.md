@@ -17,7 +17,7 @@ The following checks used the exported solids in assembly coordinates. A straigh
 
 All 15 axes matched the corresponding receiver pilots in each assembly. The PCB screw tips clear the modeled pouch by 4.45 mm in the standard build and 3.05 mm in the illuminated build. Use the specified length and check the actual pouch and board. For service, disconnect power, remove the four foot screws and withdraw the tray with the harness slack. Unplug the harness before separating the upper assembly. The two tube screws are reached from below.
 
-The optional two-color tube adds two 163 mm M2 threaded rods and four nuts. Load the crown nuts through the bore and tighten the two bottom nuts before fitting the tube to the deck. The revised orange base has **7.50 mm** socket openings, 4.25 mm of boss height above the nut seats and the original rod spacing. A 4 mm across-flats socket with a **7 mm outside nose diameter** cleared both positions. The outer reliefs are at the bottom of the base, inside the deck collar when assembled.
+The optional rod-fastened version of the two-color tube adds two 163 mm M2 threaded rods and four nuts. Load the crown nuts through the bore and tighten the two bottom nuts before fitting the tube to the deck. The revised orange base has **7.50 mm** socket openings, 4.25 mm of boss height above the nut seats and the original rod spacing. A 4 mm across-flats socket with a **7 mm outside nose diameter** cleared both positions. The outer reliefs are at the bottom of the base, inside the deck collar when assembled.
 
 ## Insertion, refill and printing
 

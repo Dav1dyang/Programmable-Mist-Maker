@@ -1,6 +1,6 @@
-# Buy for one Standard and one Illuminated funnel
+# Shopping list for two funnels with glued segmented tubes
 
-These quantities cover two segmented orange-and-white funnels, two printed barricades and one warm-white light. Each link opens the chosen product. The quantities in the first column are the number of packs to buy.
+These quantities cover one Standard and one Illuminated funnel, two barricades and one warm-white light. One bottle of superglue joins all 16 seams across the two nine-piece tubes. Each link opens the chosen product. The quantities in the first column are the number of packs to buy.
 
 ## Hardware for both funnels
 
@@ -8,12 +8,13 @@ These quantities cover two segmented orange-and-white funnels, two printed barri
 | --- | --- | --- |
 | 1 box | [750-piece Phillips pan-head micro screw assortment](https://www.amazon.com/dp/B09D93RW6L) | Use **4 × M1.6×5** for the piezo backplates, **14 × M2×6** for the decks, tubes and bridges, and **4 × M2.5×5** for the PCBs. The box contains 50 of each size. |
 | 1 pack | [80 M2.5×8 DIN 7991 countersunk screws](https://www.amazon.com/dp/B0DKY65GFM) | Use **8** under the two feet. The 90° head sits in the recess. The 8 mm length includes the head. Use the matching metric hex key. |
-| 1 pack | [Five M2×0.4 fully threaded rods, 200 mm](https://www.amazon.com/dp/B0FMNSJ38K) | Cut **4 rods to 163 mm** and deburr the ends. Two go in each tube. |
-| 1 pack | [100 M2×0.4 DIN 934 plain hex nuts](https://www.amazon.com/dp/B0H46QGN4F) | Use **8 nuts**. The pockets take nuts 4 mm across flats and 1.6 mm thick. |
+| 1 bottle | [Bob Smith Industries Super-Gold+ medium superglue, 1 oz / 28.4 g](https://www.amazon.com/dp/B0000DD1QM) | Buy one for both builds. Apply a thin film to the hidden flat seating faces. The non-fogging formula suits the translucent rings. [Manufacturer’s application and cure instructions](https://www.bsi-inc.com/hobby/super_gold_plus.html) |
 | 1 tube | [ASI 388 clear neutral-cure electronics silicone, 2.8 oz](https://www.amazon.com/dp/B0063U2RT8) | Seal both piezo wire glands, the illuminated wire ferrule and the current light-wand attachments. Follow the manufacturer's full cure time. |
 | 1 pack, if needed | [Clear nylon monofilament set](https://www.amazon.com/dp/B0CPSXMCS6) | Use two short pieces from the **0.3 mm** spool for the reservoir lift loops. Existing thin fishing line works. |
 
-Use a precision Phillips driver with a shaft no wider than 3 mm at the backplate and 4 mm at the PCB. Allow at least 35 mm of exposed shaft. For the bottom rod nuts, use a 4 mm across-flats nut driver with a nose no wider than 7 mm. Have tweezers for the crown nuts and a fine saw and file for the rods. The barricades assemble by hand.
+Use a precision Phillips driver with a shaft no wider than 3 mm at the backplate and 4 mm at the PCB. Allow at least 35 mm of exposed shaft. Leave the printed rod holes and nut pockets empty. Keep the two M2×6 tube-to-deck screws per funnel, included in the count above. The barricades assemble by hand.
+
+Dry-stack each tube, check the drain and snap-head orientation, and mark the alignment before gluing. Keep the cup, removable head, latch windows and light wand clear of the superglue. The attached tube should still unbolt from the deck for service. Allow the glue to reach full strength before testing the head. The glue-only stack still needs a physical cap-removal test.
 
 ## Filament
 

@@ -1,6 +1,6 @@
 # Print the tube in two colors
 
-This nine-piece tube fits the standard and illuminated enclosures. Print each color as its own job, then join the pieces with two threaded rods. The short shoulder on each end of a white ring centers it in the adjacent orange part. The rod hardware clamps the joints. The removable water cup holds the water.
+This nine-piece tube fits the standard and illuminated enclosures. Print each color as its own job. The short shoulder on each end of a white ring centers it in the adjacent orange part. Follow the [glued tube assembly steps](../Print/README.md) for the two-funnel shopping list. The optional rod assembly below lets you take the rings apart later. The removable water cup holds the water.
 
 | Load this spool | PLA Basic | PETG HF | Parts on the plate |
 | --- | --- | --- | --- |
@@ -11,17 +11,17 @@ Use the same material family for both jobs. Choose translucent milky white for t
 
 ## Print support and first fit
 
-Print the supplied plates upright. The four white rings and the [rounded one-piece tube](../Rounded-seat/) sliced without support on both X1C material profiles. The updated orange plate generated 0.416 g in PLA and 0.410 g in PETG. The separate bands can be replaced individually. [Slice results](../X1C_slice_results.csv)
+Print the supplied plates upright. The four white rings and the [rounded one-piece tube](../Rounded-seat/) sliced without support on both X1C material profiles. The updated orange plate generated 0.416 g in PLA and 0.410 g in PETG. In the rod assembly the bands can be replaced individually. [Slice results](../X1C_slice_results.csv)
 
-The cup rests on three pads, each with a 1.2 mm radius at both exposed ends. The rods clamp the stack during handling and cap removal. Print the short rounded neck first and check it with your actual head, carrier and cup. Cycle the release 30 times and inspect the pads and release windows for chipping, cracking and loss of retention. This remains a physical first-print check. [Seat detail](Reservoir_seat.png)
+The cup rests on three pads, each with a 1.2 mm radius at both exposed ends. Print the short rounded neck first and check it with your actual head, carrier and cup. Cycle the release 30 times and inspect the pads and release windows for chipping, cracking and loss of retention. This remains a physical first-print check. [Seat detail](Reservoir_seat.png)
 
-## Hardware
+## Optional rod hardware
 
 - Two M2 fully threaded rods, **163 mm** long, trimmed square and deburred.
 - Four standard M2 hex nuts, **4 mm across flats × 1.6 mm thick**. Thicker locknuts have a different fit.
 - Tweezers for loading the upper nuts and a driver that can reach the bottom nuts in the **7.50 mm diameter** recesses. A 4 mm across-flats socket with a nose up to 7 mm outside diameter fits from below. Tighten both lower nuts on the bench.
 
-## Assembly
+## Assembly with rods
 
 1. Clean the lead-ins, nut slots and rod holes. Dry-fit one white ring into an orange ring. The pilot has 0.25 mm nominal radial clearance at its straight section.
 2. Slide one M2 nut outward from the bore into each of the two side-entry pockets in the orange crown. Thread a rod into each nut so it engages the full nut thickness. Check that both rods run parallel.
