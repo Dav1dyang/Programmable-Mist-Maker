@@ -19,7 +19,7 @@ Great for: installations, performances, kits, and anywhere without a USB cable.
 | [`hardware/`](hardware/) | As-fabbed V0.4.1 KiCad project, schematic PDF, BOM, JLCPCB production files, design reviews + acceptance protocol |
 | [`firmware/BatteryKit_BringUp/`](firmware/BatteryKit_BringUp/) | Bring-up sketch — flash first; hold the button ≥ 1.5 s for the **automated self-test** |
 | [`firmware/DutySweep_Test/`](firmware/DutySweep_Test/) | Duty→current characterization tool (the data behind the 50% default) |
-| `enclosure/` | 3D-printable demo enclosure — print files not published yet; the build is documented step by step in [Enclosure & Assembly](https://docs.byproductlab.com/boards/battery-kit-enclosure/) |
+| [`enclosure/nyc-steam-funnel/`](enclosure/nyc-steam-funnel/) | NYC steam funnel in standard and illuminated versions, with Fusion CAD, X1C print projects and assembly instructions. The original demo enclosure has its own [assembly guide](https://docs.byproductlab.com/boards/battery-kit-enclosure/). |
 
 ## How it works
 

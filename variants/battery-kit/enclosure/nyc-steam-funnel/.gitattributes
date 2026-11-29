@@ -1,0 +1,7 @@
+# Preserve CAD and slicer exports byte for byte.
+*.step binary
+*.stl binary
+*.f3d binary
+*.3mf binary
+*.usdz binary
+*.blend binary
