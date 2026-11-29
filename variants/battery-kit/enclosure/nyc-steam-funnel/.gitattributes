@@ -1,7 +1,4 @@
-# Preserve CAD and slicer exports byte for byte.
+# Preserve the bytes exported by Fusion and Bambu Studio on every platform.
 *.step binary
-*.stl binary
 *.f3d binary
 *.3mf binary
-*.usdz binary
-*.blend binary
