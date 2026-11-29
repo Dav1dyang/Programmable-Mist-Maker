@@ -19,10 +19,11 @@ For the separate pieces, use two colors of the same polymer. Choose opaque orang
 
 ## Build order
 
-1. Select a build above. Open its material-specific **Fit** project in Bambu Studio and print it first. Test the head and carrier with your disc, then use that build’s gauge to set the soaked wick.
-2. Print **Body** in orange. For a one-piece tube, print **Stack**. For separate colored parts, follow the [stacked tube assembly](Stacked/#assembly) and use those two plates in place of **Stack**. The illuminated build also uses **White_parts**, which includes the light wand and the optional barricade.
-3. Follow the [illustrated assembly guide](NYC_Funnel_Assembly_Guide.pdf) for the fasteners, wire routing, cup, wick and first mist test. Check the cup and sealed wire passages for leaks with the electronics removed.
-4. For a one-piece tube with the revised cup ledge, use the [rounded-seat CAD and replacement Fit and Stack projects](Rounded-seat/). The two native Fusion assemblies above document the original seat.
+1. Choose standard or illuminated and print the corresponding [rounded-seat Fit project](Rounded-seat/) in your intended material. Check both release tabs, the real piezo carrier and the soaked wick with the included gauge.
+2. Print **Body**. For the one-piece build, use the matching **Stack** project in [Rounded-seat](Rounded-seat/). For separate colored bands, use the two [Stacked plates](Stacked/) and follow their assembly order. The illuminated build also uses **White_parts** for the wand and optional white barricade.
+3. Follow the [illustrated assembly guide](NYC_Funnel_Assembly_Guide.pdf) for fasteners, wire routing, cup and wick. Leak-test the cup and sealed wire passages with the electronics removed before the first mist test.
+
+The rounded seat is included in both tube choices above. The native standard v10 and illuminated v8 Fusion archives are the earlier complete assemblies. The [replacement tube STEP](Rounded-seat/CAD/Rounded_tube.step) and the [nine-piece assembly STEP](Stacked/CAD/Stacked_assembly.step) carry the revised shelf.
 
 ## Design files and checks
 

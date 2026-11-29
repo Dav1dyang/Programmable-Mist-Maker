@@ -9,6 +9,12 @@ This nine-piece tube fits the standard and illuminated enclosures. Print each co
 
 Use the same material family for both jobs. Choose translucent milky white for the illuminated build. Print the [rounded-seat Fit project](../Rounded-seat/) for your build first, then print the **Body** project and, for the illuminated build, **White_parts**. The head from **Body** completes the orange top.
 
+## Print support and first fit
+
+Print the supplied plates upright. The four white rings generated zero support in both X1C profiles. The orange plate generated about 0.37 g total in either material. The [rounded one-piece tube](../Rounded-seat/) also sliced with zero support. Choose the stacked version for separate spool jobs and replaceable bands. [Slice results](../X1C_slice_results.csv)
+
+The cup sits on three ledge pads. Each exposed end has a 1.2 mm radius. The two rods clamp the colored stack during handling and cap removal. Before committing to the full set, print the short rounded neck, fit your actual head and cup, and cycle the release 30 times. Check for chipping around the pads, cracks near the release windows and any change in retention. The CAD clearance and slicer results are digital checks. [Seat detail](Reservoir_seat.png)
+
 ## Hardware
 
 - Two M2 fully threaded rods, **163 mm** long, trimmed square and deburred.
