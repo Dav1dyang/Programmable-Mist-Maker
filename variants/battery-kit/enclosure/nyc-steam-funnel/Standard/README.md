@@ -1,6 +1,6 @@
 # NYC Steam Funnel
 
-Miniature enclosure for the Programmable Mist Maker Battery Kit V0.4.1 by David Yang and shuang cai, ByProduct Lab. Fusion version 10, November 29, 2026. All CAD dimensions are in millimeters.
+Miniature enclosure for the Programmable Mist Maker Battery Kit V0.4.1 by David Yang and shuang cai, ByProduct Lab. Fusion version 11, November 29, 2026. All CAD dimensions are in millimeters.
 
 The funnel stands 224 mm tall with a Ø32 mm stack and a Ø73.6 mm foot. From the top of the pedestal deck to the lip, the pipe is 186 mm, giving a 5.81:1 height to diameter ratio. The head and reservoir sit 98 mm higher than in version 4. A removable water cup hangs just under the snap head. The cotton wick, rubber mounted piezo and disc lead travel with the head. The cell sits horizontally under the PCB on the opposite side of the pedestal deck from the cup.
 
@@ -8,7 +8,7 @@ The included USDZ was generated from this saved Fusion revision. Its floor is at
 
 ## Print the fit plate first
 
-Open the Fit project under `Standard/X1C` for your chosen material as a project in Bambu Studio. It contains three complete heads, one common wick backplate, a short section of the mating stack and a two sided wick gauge. Use your own kit disc and silicone carrier.
+Open the Fit project in the [Standard print folder](../Print/Standard/) for your chosen material as a project in Bambu Studio. It contains three complete heads, one common wick backplate, a short section of the mating stack and a two sided wick gauge. Use your own kit disc and silicone carrier.
 
 | Head, left to right on plate | Silicone seat bore | Installed gap | Fit for nominal 3.00 mm carrier |
 | --- | ---: | ---: | --- |
@@ -32,9 +32,9 @@ The Ø16.70 mm relief clears the nominal Ø16 mm ceramic. The rear annular land 
 
 Choose the PLA Basic or PETG HF project set. All rigid parts, including the split cable feedthrough, use the chosen filament. A separate TPU spool is optional for other projects and is not required here. Use a stock 0.4 mm nozzle, textured PEI, 0.16 mm layers and four requested wall loops. Thin walls use fewer paths where the width requires it. The 181 mm upright stack has a 6 mm outer brim and a 75 mm/s outer wall speed limit. Only the flared skirt uses build plate supports. The cap prints face down and the cable feedthrough halves print with their upper flanges on the bed.
 
-Print the fit project first. It contains the 20 mm neck, the three snap heads, the backplate and the wick gauge. The two build projects are Body and Stack. See the assembly guide and the slice results at the top of the package.
+Print the fit project first. It contains the 20 mm neck, the three snap heads, the backplate and the wick gauge. Follow it with 02_Body and 03_Tube. See the assembly guide and the slice results at the top of the package.
 
-The CAD uses four ivory bands. The stack 3MF defaults to orange for a single spool print. Apply four 20 mm wide strips of white reflective tape in the recessed grooves, about 101 mm long each. Alternatively, use Bambu Studio's layer slider to make white filament changes at the first printable layers near 12, 52, 92 and 132 mm, returning to orange near 32, 72, 112 and 152 mm above the stack's print bed.
+The CAD uses four ivory bands. The 03_Tube project defaults to orange for a single spool print. Apply four 20 mm wide strips of white reflective tape in the recessed grooves, about 101 mm long each. Alternatively, use Bambu Studio's layer slider to make white filament changes at the first printable layers near 12, 52, 92 and 132 mm, returning to orange near 32, 72, 112 and 152 mm above the stack's print bed.
 
 ## Base assembly
 
@@ -47,10 +47,11 @@ The CAD uses four ivory bands. The stack 3MF defaults to orange for a single spo
 | Deck to skirt from above | 3 × M2 × 6 |
 | Wick backplate to head | 2 × M1.6 × 5 |
 
-1. Put the LiPo flat in the 42 × 32 mm tray. There is 8 mm from the tray floor to the underside of the bridge. A thin removable pull tab or low profile tape can hold the pack against sliding. Keep the pouch clear of screw tips and the harness clear of the shelf before fastening.
-2. Install the insulating bridge, then the two PCB screws, with USB facing the side opening. Connect the disc at J3 DISC and the battery at J2 BATT. Verify JST polarity against the board before mating a new pack. The modeled board uses pin 1 positive, pin 2 negative on J2.
-3. Place the button plunger from the underside of the deck. Assemble the stack and deck, then route the two insulated disc leads through the split rigid feedthrough and up beside the cup. Coil the spare lead loosely in the lower stack. The two modeled paths are about 284 and 305 mm. Plan around 311 to 321 mm of usable insulated conductor and confirm at least 45 mm of cap travel without loading the solder joints. Measure the supplied lead before assembly. A short disc harness needs a matching insulated extension. Keep any connector joint below the gland in the electronics bay. Ensure the side spill outlet stays clear.
-4. Fasten the deck and base, insert the cup, then install the head. Seal the rigid feedthrough before installing electronics. Bed both halves in electronics-grade neutral-cure RTV, fill the center seam, wire grooves and shoulder, and allow the manufacturer’s full cure before leak testing. Add a short loop of 0.35–0.50 mm nylon line through the two Ø1.56 mm eyelets inside the cup rim, with stopper knots. Tuck the loop beside the wick and clear of the ceramic. To refill, power off, press both tabs through the stack windows and lift the cap by its rim. Withdraw the wick, then lift the cup by the nylon loop. The open outlet and vented head are intended for upright use.
+1. Prepare the head and wick on the bench. Fit the button plunger from the underside of the deck and hold it in its guide while assembling the base.
+2. Fasten the deck to the **empty skirt first**. Feed the insulated disc lead through the loose tube and the deck opening. Seal the split gland with electronics-grade neutral-cure RTV while the flange, wire grooves and seam are accessible. Keep the spill outlet open and allow the sealant to cure fully.
+3. Seat the tube and install its two screws **from below through the open skirt**. Allow at least 45 mm of head travel without loading the solder joints. The two modeled lead paths are about 284 and 305 mm. Allow around 311 to 321 mm of usable insulated conductor, confirm with the actual harness, and keep an insulated extension joint below the gland if required.
+4. Leak-test the cup and deck with electronics removed. Set the disconnected cell flat in the 42 × 32 mm tray. There is 8 mm under the bridge. Route the pouch leads away from the screw tips, fasten the bridge, then install the board with USB facing the opening. Use a driver shaft of **4 mm diameter or smaller** at both PCB screws.
+5. Check the button return, cable fit and mist on USB. Verify J2 pin 1 is positive before connecting the cell. J3 takes the disc. Tuck the wiring clear, insert the electronics tray from below and fasten the foot. To refill, power off, release the head by its two tabs and lift the cup by its nylon loop.
 
 ## PCB and cell references
 

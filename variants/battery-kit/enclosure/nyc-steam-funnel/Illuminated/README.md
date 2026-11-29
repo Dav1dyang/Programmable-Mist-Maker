@@ -4,15 +4,15 @@ ByProduct Lab · Programmable Mist Maker Battery Kit V0.4.1 by David Yang and sh
 The funnel is 224 mm high with a 32 mm outside stack and a 73.6 mm foot. The separate white barricade has two identical end frames and a single slide-through rail. Its 114.30 × 44.45 × 66.675 mm envelope combines a 6 ft rail assumption and a 42 × 28 in reference A-frame at 1:16. The scale is an estimate from the street photograph and manufacturer proportions. [Barricade reference dimensions](https://assets.northerntool.com/products/400/documents/manuals/40088.pdf).
 
 ## Print
-Open the projects under X1C in Bambu Studio at 100%. Select the PLA Basic or PETG HF set for the stock 0.4 mm nozzle and 0.16 mm layers. Each material has five plate options.
+Open the [illuminated print projects](../Print/Illuminated/) in Bambu Studio at 100%. Select the PLA Basic or PETG HF set for the stock 0.4 mm nozzle and 0.16 mm layers. Each material has four build plates. A standalone [barricade plate](../Print/Barricade/) is also available.
 
 | Plate | What to do |
 | --- | --- |
-| Body | Print the base, shallow cup, cap, wick guide and cable glands. The skirt prints deck face down and uses light support. The revised cup prints upright and support free. |
-| Stack | Print the slim 181 mm stack upright in translucent milky white. An unpigmented or sparsely pigmented spool transmits more light. Apply opaque orange vinyl around the orange spans, leaving the four recessed 20 mm windows white. Their starts are 12, 52, 92 and 132 mm above the printed tube base. Keep the drain and cap release windows open. |
-| White_parts | Print the white center wand, two barricade frames and one rail. Slide the rail through both frames. The rail has nominal side clearance of 0.25 mm. A small dab of glue can set the end positions, 98 mm center to center. Add diagonal orange stripes with a paint marker on the flat faces. |
-| Barricade | Prints the three barricade pieces on their own. The same three are on White_parts. |
-| Fit | Three piezo heads offer rubber gaps of 2.88, 3.04 and 3.20 mm for your nominal 3 mm carrier. Use the fit ring and gauge first to check your disc and soaked wick. |
+| 02_Body | Print the base, shallow cup, cap, wick guide and cable glands. The skirt prints deck face down and uses light support. The revised cup prints upright and support free. |
+| 03_Tube | Print the slim 181 mm stack upright in translucent milky white. An unpigmented or sparsely pigmented spool transmits more light. Apply opaque orange vinyl around the orange spans, leaving the four recessed 20 mm windows white. Their starts are 12, 52, 92 and 132 mm above the printed tube base. Keep the drain and cap release windows open. |
+| 04_Light_wand_and_barricade | Print the white center wand, two barricade frames and one rail. Slide the rail through both frames. The rail has nominal side clearance of 0.25 mm. A small dab of glue can set the end positions, 98 mm center to center. Add diagonal orange stripes with a paint marker on the flat faces. |
+| Barricade | Prints the three barricade pieces on their own. The same three pieces are on plate 04. |
+| 01_Fit | Three piezo heads offer rubber gaps of 2.88, 3.04 and 3.20 mm for your nominal 3 mm carrier. Use the fit ring and gauge first to check your disc and soaked wick. |
 
 PETG HF is the starting choice for repeat snap use. Use the profile that matches the translucent spool you actually buy. The slices are digital checks. Disc damping, snap force, weight balance, brightness, water retention and leak tightness still need a physical build.
 
@@ -28,10 +28,10 @@ Keep the kit silicone carrier around the disc. Place the disc lead in its relief
 ## Battery and hardware
 The revised tray has 52 × 36.5 mm between stops and 8 mm of height under the bridge. The outer foot stays 73.6 mm. The EEMB LP603449 is a 3.7 V 1100 mAh single-cell pack for 4.2 V charging. EEMB lists 50 × 34.5 × 6.3 mm. A listing for the linked four-pack reports 51 mm length, so the CAD uses a **51 × 34.5 × 6.3 mm** envelope. Check the actual protection wrap and route the wires between the end stops. Confirm red/positive matches J2 pin 1 and black/negative matches J2 pin 2 with a meter. The V0.4.1 nominal charge setting is about 196 mA. The print and electrical load have yet to be bench-tested together. [Amazon four-pack](https://www.amazon.com/dp/B08VRYS8FT) · [EEMB pack dimensions](https://eemb.store/products/lp603449) · [EEMB cell specification](https://datasheets.ibselectronics.com/LP603449-EEMB-datasheet-151953061.pdf).
 
-The board uses 2 × M2.5 × 5 screws. Mount the bridge with 2 × M2 × 6, the stack with 2 × M2 × 6, and the deck with 3 × M2 × 6. Use 4 × M2.5 × 8, 90° flat-head screws from the underside. Check the pouch is clear of screw tips and does not need to be squeezed into place.
+Fasten the deck to the empty skirt with the tube off. With the top accessible, fit the wand and glands, route and seal the wiring, and allow the RTV to cure. Lower the tube over the wand. Reach up through the skirt to secure the tube before installing the electronics tray. The board uses 2 × M2.5 × 5 screws with a driver shaft of 4 mm diameter or smaller. Mount the bridge with 2 × M2 × 6, the stack with 2 × M2 × 6, and the deck with 3 × M2 × 6. Use 4 × M2.5 × 8, 90° flat-head screws from the underside. Check the pouch is clear of screw tips and does not need to be squeezed into place.
 
 ## Review the light
-Open NYC_Funnel_Lighting_v8.blend in Blender. In the 3D viewport use the Rendered shading mode (Z, then Rendered). Under Scene Properties → Custom Properties, set **Filament strength** to 0 for off or 15 for the saved on view. F12 renders the camera. Both PNGs use the same exposure, camera, material parameters and studio lights. Only the single internal filament emits. The 2700 K appearance and the diffusion shader are assumptions for visual comparison. Real pigment, wall transmission and PWM current need a sample print. Warm White On and Warm White Off are also packed as images in the Blender file. The USDZ is a true-size layout preview for iPhone.
+Open NYC_Funnel_Lighting_v9.blend in Blender. In the 3D viewport use the Rendered shading mode (Z, then Rendered). Under Scene Properties → Custom Properties, set **Filament strength** to 0 for off or 15 for the saved on view. F12 renders the camera. Both PNGs use the same exposure, camera, material parameters and studio lights. Only the single internal filament emits. The 2700 K appearance and the diffusion shader are assumptions for visual comparison. Real pigment, wall transmission and PWM current need a sample print. Warm White On and Warm White Off are also packed as images in the Blender file. The USDZ is a true-size layout preview for iPhone.
 
 
 ## Reviewed assembly

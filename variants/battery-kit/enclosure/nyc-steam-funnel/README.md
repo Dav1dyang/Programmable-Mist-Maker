@@ -4,8 +4,12 @@ A 224 mm tabletop enclosure for the Programmable Mist Maker Battery Kit V0.4.1 b
 
 | Choose a build | Working water volume in CAD | Soaked wick length | Cell envelope in CAD |
 | --- | ---: | ---: | ---: |
-| [Standard · Fusion v10](Standard/) | 8.64 mL | 43.9 mm | 40 × 30 × 5 mm |
-| [Illuminated · Fusion v8](Illuminated/) | 4.45 mL | 29.4 mm | 51 × 34.5 × 6.3 mm |
+| [Standard · Fusion v11](Standard/) | 8.64 mL | 43.9 mm | 40 × 30 × 5 mm |
+| [Illuminated · Fusion v9](Illuminated/) | 4.45 mL | 29.4 mm | 51 × 34.5 × 6.3 mm |
+
+**[Download the X1C print kit](Downloads/NYC_Steam_Funnel_X1C_Print_Only.zip?raw=1)** · [Choose a first plate](Print/README.md) · [Assembly guide](NYC_Funnel_Assembly_Guide.pdf) · [Fastener and tool access](Mechanical_review.md)
+
+Both native assemblies and their default print projects use the rounded three-pad reservoir seat. The [one-piece tube STEP](Rounded-seat/CAD/Rounded_tube.step) and [nine-piece assembly STEP](Stacked/CAD/Stacked_assembly.step) show both tube choices.
 
 ## Print the orange and white bands
 
@@ -19,16 +23,14 @@ For the separate pieces, use two colors of the same polymer. Choose opaque orang
 
 ## Build order
 
-1. Choose standard or illuminated and print the corresponding [rounded-seat Fit project](Rounded-seat/) in your intended material. Check both release tabs, the real piezo carrier and the soaked wick with the included gauge.
-2. Print **Body**. For the one-piece build, use the matching **Stack** project in [Rounded-seat](Rounded-seat/). For separate colored bands, use the two [Stacked plates](Stacked/) and follow their assembly order. The illuminated build also uses **White_parts** for the wand and optional white barricade.
-3. Follow the [illustrated assembly guide](NYC_Funnel_Assembly_Guide.pdf) for fasteners, wire routing, cup and wick. Leak-test the cup and sealed wire passages with the electronics removed before the first mist test.
-
-The rounded seat is included in both tube choices above. The native standard v10 and illuminated v8 Fusion archives are the earlier complete assemblies. The [replacement tube STEP](Rounded-seat/CAD/Rounded_tube.step) and the [nine-piece assembly STEP](Stacked/CAD/Stacked_assembly.step) carry the revised shelf.
+1. Open the **01_Fit** project for your build and filament. Test both release tabs and the real piezo carrier in the short neck, then set the soaked wick with the included gauge.
+2. Print **02_Body** and **03_Tube**. For separate colored rings, substitute the two [color plates](Print/Two_color_tube/) for **03_Tube**. The illuminated build also uses **04_Light_wand_and_barricade**. The [barricade by itself](Print/Barricade/) uses one white print job.
+3. Follow the [assembly guide](NYC_Funnel_Assembly_Guide.pdf). Fasten the deck to the empty skirt while the tube is off, then reach up through the open skirt to fasten the tube. Install the electronics tray after checking the cup and seals.
 
 ## Design files and checks
 
 Each build contains Fusion, STEP, full-size USDZ, individual STLs and X1C print projects. The [PCB reference models](Battery_Kit_V0.4.1/) include the populated board and a fitted XIAO assembly. The illuminated build also includes an [editable Blender scene and on/off renders](Illuminated/Blender/), [barricade CAD](Illuminated/CAD/) and a [lighting-only sketch](Illuminated/Firmware/NoodsLight/).
 
-The [slice results](X1C_slice_results.csv) cover 28 Bambu Studio plate and material combinations on the X1 Carbon with a 0.4 mm nozzle and 0.16 mm layers. All passed the plate warning check. Times and deposited support masses are slicer estimates. Fit, leak tightness, mist output, light diffusion and snap life still require a physical build.
+The [slice results](X1C_slice_results.csv) cover 20 Bambu Studio plate and material combinations on the X1 Carbon with a 0.4 mm nozzle and 0.16 mm layers. All passed the plate warning check. Times and deposited support masses are slicer estimates. Fit, leak tightness, mist output, light diffusion and snap life still require a physical build.
 
 ![Comparison of the 28 mm and 34 mm orange tops](Top_Proportion_Comparison.png)
