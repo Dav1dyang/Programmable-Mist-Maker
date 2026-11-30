@@ -27,8 +27,7 @@ maker needs a very particular kind of pin to work at all.
       footprint — see [Using the Extension Kit](#using-the-extension-kit)
 - An Arduino Uno R3, Uno R4 (Minima or WiFi), Nano 33 IoT, or Nano 33 BLE
 - 4–10 male-to-male jumper wires
-- A USB cable to your laptop (a laptop port is fine at the default mist
-  level), or a USB wall charger
+- A USB data cable for uploading (optional 5 V USB wall charger for standalone use)
 - A small container of water for the disc
 - Arduino IDE with the **MistMaker** library v2.5.0 or newer (Library
   Manager → "MistMaker")
@@ -94,11 +93,11 @@ GND. The disc plugs into the DISC connector on the right._
 
 ### Note on Power
 
-At the default mist level the whole rig draws about 0.3 A — **a laptop USB
-port handles that fine**. If you push the mist level up with
-`setMaxDuty()` (the turbo setting quadruples the power), switch to a USB
-wall charger or the Uno's barrel jack: near peak drive the current can sag a
-weak port until the board resets.
+At the default mist level the rig draws about 0.3 A. If the laptop loses
+the serial port when mist starts, try another USB data cable first, then a
+self-powered USB hub if the dropout persists. For standalone
+use, choose a 5 V USB charger rated for 1 A or more at the default setting,
+or 2 A or more for turbo. [Extension Kit USB power](../boards/extension-kit.md#usb-power)
 
 ### Note on Heat
 
@@ -168,10 +167,9 @@ Try `mist.setLevel(80)` in place of `turnOn()` — mist dims like an LED, 0 to
 makes no visible mist. On the Battery Kit, check wire 4 (pin 7 → D3): the
 kit's drive rail boots OFF and stays off until the sketch raises that pin.
 
-**The Arduino resets every time mist starts.** The power source is sagging —
-usually a raised mist level, a worn cable, or a weak hub port. Try the
-default level first; for higher levels use a wall charger or the barrel
-jack.
+**The Arduino resets when mist starts.** Try another USB data cable in the
+same port. For standalone testing, use the charger rating in
+[Note on Power](#note-on-power).
 
 **The compiler stopped with a message about the mist pin.** Good — that's the
 library catching a pin that can't make 108.7 kHz. Move the mist wire and the

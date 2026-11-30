@@ -102,8 +102,19 @@ In library examples select the board with:
 MistMaker mist(MistMakerExtensionV01());
 ```
 
+## USB power
+
+If the serial port disappears when mist starts, **try another USB data cable
+in the same laptop port first**. On one M4 MacBook Air connected directly by
+USB-C, switching to a Thunderbolt cable resolved the dropout. The XIAO uses
+USB 2.0 data with either USB-A or USB-C on the laptop.
+
+If the dropout persists, try a self-powered USB data hub for Serial Monitor.
+The same kit also made mist on an external 5 V supply. For standalone use at
+the default setting, try a regulated **5 V USB charger rated for 1 A or more**.
+A 1.5 A charger gives extra headroom.
+[USB-IF power modes, slide 17](https://www.usb.org/sites/default/files/D1T1-2%20-%20USB%20Type-C%20System%20Overview.pdf)
+
 ## Notes
 
-- Power budget: a misting disc draws roughly 0.3–0.5 A from the 5 V USB rail — any
-  normal USB port or charger is fine.
 - Safety, cleaning, and known-issues notes live in [How It Works](../how-it-works.md).
