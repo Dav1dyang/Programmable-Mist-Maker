@@ -63,5 +63,5 @@ MistMaker mist(MistMakerExtensionV01());
 
 ## Notes
 
-- Power budget: a misting disc draws roughly 0.3–0.5 A from the 5 V USB rail — any normal USB port or charger is fine.
+- If laptop USB disconnects when mist starts, try a self-powered data hub or run the kit from a 5 V USB wall charger rated for 1 A or more at the default setting. [USB power guidance](../../docs/boards/extension-kit.md#usb-power)
 - Safety, cleaning, and known-issues notes live in the [root README](../../README.md).
