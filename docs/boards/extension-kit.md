@@ -104,16 +104,15 @@ MistMaker mist(MistMakerExtensionV01());
 
 ## USB power
 
-On one M4 MacBook Air connected directly by USB-C, `Blink` lost serial when mist
-started. Even `setLevel(64)` produced a small plume on one run and lost serial on
-another. The same kit ran `Blink` and made mist on an external 5 V supply.
-For standalone use at the default setting, try a regulated **5 V USB charger rated
-for 1 A or more**. A 1.5 A charger gives extra headroom.
+If the serial port disappears when mist starts, **try another USB data cable
+in the same laptop port first**. On one M4 MacBook Air connected directly by
+USB-C, switching to a Thunderbolt cable resolved the dropout. The XIAO uses
+USB 2.0 data with either USB-A or USB-C on the laptop.
 
-For Serial Monitor on a Mac or Windows laptop, use a data cable and try a
-self-powered USB hub if the port drops. The XIAO uses USB 2.0 data with either
-USB-A or USB-C on the laptop. Available current depends on the port and device,
-and a worn cable can cause a voltage drop under load.
+If the dropout persists, try a self-powered USB data hub for Serial Monitor.
+The same kit also made mist on an external 5 V supply. For standalone use at
+the default setting, try a regulated **5 V USB charger rated for 1 A or more**.
+A 1.5 A charger gives extra headroom.
 [USB-IF power modes, slide 17](https://www.usb.org/sites/default/files/D1T1-2%20-%20USB%20Type-C%20System%20Overview.pdf)
 
 ## Notes

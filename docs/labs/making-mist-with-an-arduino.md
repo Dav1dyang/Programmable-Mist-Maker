@@ -94,7 +94,8 @@ GND. The disc plugs into the DISC connector on the right._
 ### Note on Power
 
 At the default mist level the rig draws about 0.3 A. If the laptop loses
-the serial port when mist starts, try a self-powered USB hub. For standalone
+the serial port when mist starts, try another USB data cable first, then a
+self-powered USB hub if the dropout persists. For standalone
 use, choose a 5 V USB charger rated for 1 A or more at the default setting,
 or 2 A or more for turbo. [Extension Kit USB power](../boards/extension-kit.md#usb-power)
 
@@ -166,8 +167,8 @@ Try `mist.setLevel(80)` in place of `turnOn()` — mist dims like an LED, 0 to
 makes no visible mist. On the Battery Kit, check wire 4 (pin 7 → D3): the
 kit's drive rail boots OFF and stays off until the sketch raises that pin.
 
-**The Arduino resets when mist starts.** Try a known-good data cable and a
-self-powered hub. For standalone testing, use the charger rating in
+**The Arduino resets when mist starts.** Try another USB data cable in the
+same port. For standalone testing, use the charger rating in
 [Note on Power](#note-on-power).
 
 **The compiler stopped with a message about the mist pin.** Good — that's the
