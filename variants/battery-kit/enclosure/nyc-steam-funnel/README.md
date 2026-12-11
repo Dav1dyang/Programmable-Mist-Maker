@@ -17,13 +17,17 @@ Open your chosen **3MF as a project** in Bambu Studio. Select **X1 Carbon, 0.4 m
 
 | Plate | Spool | What to print |
 | --- | --- | --- |
-| 01 · Fit test | Orange | Short neck, three snap heads, a wick backplate and the correct length gauge for this build. |
-| 02 · Body | Orange | Skirt, deck, foot tray, bridge, plunger, cup, head, backplate and both piezo gland halves. Remove skirt supports before assembly. |
-| 03 · Tube parts | Orange | One base, three plain bands and one crown. Clear the local supports and drain. |
+| 01 · Fit test | Orange | Short neck, three snap heads, wick backplate and length gauge. Illuminated also includes a small sample of the production nOOd clips. |
+| 02 · Body | Orange | Skirt, deck, foot tray, bridge, plunger, cup, head, backplate and both piezo gland halves. Remove the small support under the USB opening. |
+| 03 · Tube parts | Orange | One base, three plain bands and one crown. Remove the two small supports in the base recesses and clear the drain. |
 | 04 · Rings | White | Four shouldered rings. Use translucent natural or milky white for Illuminated. |
-| 05 · Barricade | White | Two A-frames and one rail. Illuminated also includes the light wand. |
+| 05 · Barricade | White | Two A-frames and one rail. Illuminated also includes the one-piece snap-in light wand. |
 
-Use both colors in the same polymer. A single-spool printer needs one color change, after plate 03. With an AMS, map slot 1 to orange and slot 2 to white. For one of each build in PLA, the slicer estimates **175 g orange and 56 g white**, including the fit plates. Match the material presets to your actual spools and re-slice.
+Use both colors in the same polymer. A single-spool printer needs one color change, after plate 03. With an AMS, map slot 1 to orange and slot 2 to white. For one of each build in PLA, the slicer estimates **174 g orange and 56 g white**, including the fit plates. Match the material presets to your actual spools and re-slice.
+
+**Support settings.** Plates 01, 04 and 05 print support-free. Plates 02 and 03 keep support at the USB opening and two base recesses. The crown latch windows bridge about 6.5 mm. The four profiles deposit **0.25–0.26 g of support per enclosure**, about 67% less than the previous profiles. Check the bridges and remove the supports before fitting the head or USB cable.
+
+**Already printed the enclosure?** For the light upgrade, open the Illuminated project and print only `nOOd_snap_fit_coupon` on plate 01 using the white wand filament, then only `10_Snap_in_nOOd_wand` on plate 05. In Prepare, mark the other objects on that plate unprintable, select **Slice plate**, and check the preview. Both parts print flat without generated support. For a retrofit, power off, disconnect USB and the cell, remove the head and cup, and withdraw the electronics tray. Reach the two tube screws through the open skirt to lift the tube off the wand. If the previous light was bonded in place, free the RTV without pulling on the jacket or solder tabs.
 
 ## Assemble the head and tube
 
@@ -44,18 +48,21 @@ Use both colors in the same polymer. A single-spool printer needs one color chan
 
 ### Illuminated light and barricade
 
-![The single-ended filament runs up and back along the removable wand. The barricade rail slides through both end frames. Colors distinguish the pieces in these drawings.](Shared/wand-and-barricade.png)
+![CAD assembly and cross-section of the snap-in wand. Three clip pairs hold two legs of one filament. The coupon reproduces one pair and the deck detail shows the tongue orientation.](Shared/wand-and-barricade.png)
 
-**Illuminated only, during step 4.** Bench-fit one 300 mm single-ended warm-white nOOd on the white wand. Fold it along its easy bend axis over the smooth saddle, with both contacts at the deck end. Secure it with small dots of neutral-cure RTV at the saddle and crossbars. The four white rings act as diffusers. Test brightness through one ring before gluing the tube. [Adafruit filament handling](https://learn.adafruit.com/noods-uberguide?view=all)
+**Illuminated only, during step 4.**
 
-Seat the wand tongue in the blind socket. Feed the two insulated **28 AWG** light leads through the separate **Ø3.6 mm** bore and seal around them with RTV. The boss is Ø6.0 mm, leaving **1.2 mm of wall**. Check the actual insulation with a dry fit. Route the longer piezo lead around the inside perimeter so it can rise with the cap without snagging the light. Leave the solder joints strain-relieved in the dry base.
+1. Print the small clip coupon in the same spool and orientation as the wand. Support a straight part of the silicone jacket, hook one edge under the fixed lip and roll it past the flexible outer finger. It should stay seated when you turn the coupon over and release without tearing the jacket. If it slides out, needs force, or whitens the finger, stop and measure the jacket before printing the full wand.
+2. On the bench, fold **one 300 mm single-ended nOOd** over the smooth saddle along its easy bend axis. Bring its two straight legs down the open face of the wand. Starting at the saddle, seat each leg at all three clip pairs. The clips sit behind orange bands and the four white rings diffuse the light. Keep the terminal tabs clear of the clips. The purchased filament can vary in cross-section. [Adafruit #6154](https://www.adafruit.com/product/6154) · [Filament handling](https://learn.adafruit.com/noods-uberguide/physical-properties)
+3. Solder the two insulated leads to the two contacts at the **same end** of the filament. The tab with a small hole is positive. Heat-shrink each joint separately and leave a gentle bend before the deck entry. The other end of the filament is free. Seat the tongue in the blind socket and pass the insulated **28 AWG pair** through the adjacent **Ø3.6 mm** bore. Secure the insulation at the opening with the neutral-cure RTV already used for the piezo gland. The clips alone hold the jacket. Keep the resistor in the dry base and only pass insulated wire through the bore.
+4. Route the piezo leads along the tube perimeter. Lift the head through its full **45 mm** refill travel and check that the wire loops clear the outer fingers and the wand stays seated. Test brightness through a white ring and mist output on USB, with the wet wick installed and the cell disconnected, after the RTV cures and the leak test passes.
 
 | Light control | Wiring |
 | --- | --- |
-| Simple, low-brightness PWM | **D9 (J8 pin 3) → 470 Ω, ¼ W → nOOd anode. Cathode → GND (J8 pin 6).** One resistor is sufficient for this direct-pin trial. At 3.3 V it bounds the pulse current to 7 mA even before the LED voltage drop. Test the visible brightness with your ring. |
+| Two-wire direct PWM | **D9 (J8 pin 3) → 470 Ω, ¼ W → nOOd anode. Cathode → GND (J8 pin 6).** Use one resistor for this low-brightness wiring. At 3.3 V it bounds the pulse current to 7 mA even before the LED voltage drop. Test the visible brightness with one ring. With the 470 Ω direct wiring, you can raise `kLightDuty` toward 255 for a brighter test. |
 | Optional transistor drive | **3V3 (J8 pin 5) → 68 Ω, ¼ W → anode. Cathode → AO3400A drain.** Source to GND, D9 through 100 Ω to gate, 100 kΩ from gate to GND. Measure LED current, rail voltage and temperature while mist runs before increasing brightness. |
 
-The included [D9 PWM test sketch](Illuminated/NoodsLight/NoodsLight.ino) drives the light at 96/255 duty and holds the mist outputs off. Use it to test the light separately, then add D9 PWM to your mist firmware for combined operation. [Battery Kit firmware and pinout](https://github.com/Dav1dyang/Programmable-Mist-Maker/tree/enclosure/nyc-steam-funnel/variants/battery-kit)
+**Flash the Illuminated firmware.** Open [NoodsLight.ino](Illuminated/NoodsLight/NoodsLight.ino) in Arduino IDE. Select **XIAO_ESP32C6** from the Espressif ESP32 board package (verified with 3.3.10), select the USB port and upload. A short button press toggles mist and light together. The lamp uses D9 at 1 kHz and 96/255 duty. Holding the button for 1.5 seconds runs the kit self-test with the light off. The sketch reports battery and disc current over serial at 115200 baud. Stop misting before the wick dries. Standard uses the [stock Battery Kit firmware](https://github.com/Dav1dyang/Programmable-Mist-Maker/tree/enclosure/nyc-steam-funnel/variants/battery-kit/firmware/BatteryKit_BringUp).
 
 **Barricade, both builds.** Slide the rail through both A-frames and space them about **98 mm center to center**. All three pieces print together on plate 05. Add orange marker stripes to the rail if desired.
 
@@ -63,13 +70,13 @@ The included [D9 PWM test sketch](Illuminated/NoodsLight/NoodsLight.ino) drives 
 
 ## Parts to buy for both builds
 
-Quantities cover **one Standard, one Illuminated and two barricades** with glued tubes.
+Quantities cover **one Standard, one Illuminated and two barricades** with glued tubes. The snap wand and fit coupon use the existing filament. The light uses two wires and one series resistor in the direct-PWM setup.
 
 | Buy | Product | Quantity used |
 | --- | --- | --- |
 | 1 screw box | [Amazon · 750-piece Phillips pan-head assortment](https://www.amazon.com/dp/B09D93RW6L) | 4 × M1.6 × 5, 14 × M2 × 6, 4 × M2.5 × 5 |
 | 1 screw pack | [Amazon · 80 M2.5 × 8, 90° countersunk hex screws](https://www.amazon.com/dp/B0DKY65GFM) | 8 foot screws total |
-| 1 bottle + 1 tube | [Amazon · BSI Super-Gold+ medium, 1 oz](https://www.amazon.com/dp/B0000DD1QM) · [Amazon · ASI 388 clear neutral-cure RTV, 2.8 oz](https://www.amazon.com/dp/B0063U2RT8) | Glue for 16 tube seams. RTV for two piezo glands, one LED gland and one wand |
+| 1 bottle + 1 tube | [Amazon · BSI Super-Gold+ medium, 1 oz](https://www.amazon.com/dp/B0000DD1QM) · [Amazon · ASI 388 clear neutral-cure RTV, 2.8 oz](https://www.amazon.com/dp/B0063U2RT8) | Glue for 16 tube seams. RTV for two piezo glands and one LED wire opening |
 | 1 spool per color for PLA | [Amazon · ELEGOO orange PLA, 1 kg](https://www.amazon.com/dp/B0BS6T5LCH) · [Amazon · Panchroma translucent natural PLA, 1 kg](https://www.amazon.com/dp/B0H1MCGTJ8) | Both 1.75 mm. For PETG use matching PETG spools and the PETG projects |
 | 2 kits if starting from scratch | [ByProduct Lab · Battery Kit Maker Pack B](https://shop.byproductlab.com/kits/battery-kit) | 1 controller with XIAO, 1 piezo with silicone carrier and 1 wick per funnel |
 | 1 LED + 1 resistor pack | [Adafruit · #6154 warm-white single-ended nOOd](https://www.adafruit.com/product/6154) · [Adafruit · #2781, 25 × 470 Ω](https://www.adafruit.com/product/2781) | 1 filament and 1 resistor for direct PWM |
@@ -85,9 +92,9 @@ For USB-only operation, use an existing 5 V USB supply and cable, or buy up to t
 | Assembly | Fusion | STEP |
 | --- | --- | --- |
 | Standard · Fusion v12 | [Standard.f3d](Standard/Standard.f3d) | [Standard.step](Standard/Standard.step) |
-| Illuminated · Fusion v11 | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
+| Illuminated · Fusion v12, snap-in wand | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
 | Shared barricade | [Barricade.f3d](Shared/Barricade.f3d) | [Barricade.step](Shared/Barricade.step) |
 
-The two full assemblies contain the nine printed tube pieces and the rounded three-pad seat. The STEP solids were checked against the segmented tube source geometry. Bambu Studio sliced all **20 plates** with the specified filament slots and no plate warnings. The CAD tool-access review covered all 15 screw positions per build in the assembly order above. Printed fit, glue strength, water sealing, sustained mist output and light diffusion still need a physical build.
+The two full assemblies contain the nine printed tube pieces and the rounded three-pad seat. The STEP solids were checked against the segmented tube source geometry. Bambu Studio sliced all **20 plates** with the specified filament slots and no plate warnings. The CAD tool-access review covered all 15 screw positions per build in the assembly order above. The builder reported good fit on the previous full enclosure. The clip coupon and production wand have matching sliced throats of approximately 1.60–1.71 mm across the first two printed layers and a 2.30 mm seat for the nominal Ø1.8 mm filament. The deck and tube interfaces carry forward. The new wand clears the nominal tube by 5.48 mm and the closest modeled piezo lead by 1.02 mm. Its physical clip grip, repeated release, routing with real wires, waterproofing, brightness through the rings and sustained mist performance still need a bench check.
 
 Designed for the Programmable Mist Maker Battery Kit by David Yang and shuang cai, ByProduct Lab.
