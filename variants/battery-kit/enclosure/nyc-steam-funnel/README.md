@@ -1,60 +1,64 @@
 # NYC steam funnel
 
-A 224 mm tabletop enclosure for the ByProduct Lab Programmable Mist Maker Battery Kit V0.4.1. Choose **Standard** for the deeper reservoir or **Illuminated** for four glowing rings. Each Bambu Studio project prints one complete enclosure and one barricade.
+**Building one Standard and one Illuminated?** Open [Both · PLA](Shared/Both-PLA.3mf) or [Both · PETG](Shared/Both-PETG.3mf) in Bambu Studio. **Print 01 in orange, then 02 in white.** The two jobs include both funnels, both barricades, wick gauges, the light wand and a clip sample. The projects use one color per plate, with supports off. No AMS needed.
 
-| Build | PLA Basic · X1 Carbon | PETG HF · X1 Carbon | Soaked Ø5 mm wick | Working fill |
-| --- | --- | --- | ---: | ---: |
-| Standard | [Standard PLA project](Standard/Standard-PLA.3mf) | [Standard PETG project](Standard/Standard-PETG.3mf) | 43.9 mm | 8.64 mL |
-| Illuminated | [Illuminated PLA project](Illuminated/Illuminated-PLA.3mf) | [Illuminated PETG project](Illuminated/Illuminated-PETG.3mf) | 29.4 mm | 4.45 mL |
+[Download the complete ZIP](https://raw.githubusercontent.com/Dav1dyang/Programmable-Mist-Maker/refs/heads/enclosure/nyc-steam-funnel/variants/battery-kit/enclosure/nyc-steam-funnel/NYC-Steam-Funnel.zip) · [Assembly](#assemble-the-head-and-tube) · [Light wiring](#illuminated-light-and-barricade) · [Parts](#parts-to-buy-for-both-builds) · [CAD](#editable-cad-and-verification)
 
-**[Download the complete enclosure ZIP](https://raw.githubusercontent.com/Dav1dyang/Programmable-Mist-Maker/refs/heads/enclosure/nyc-steam-funnel/variants/battery-kit/enclosure/nyc-steam-funnel/NYC-Steam-Funnel.zip)** for the four projects, Fusion and STEP files, illustrations and this guide. [Parts to buy for both builds](#parts-to-buy-for-both-builds)
+| Choose one project | PLA Basic | PETG HF | Production plates |
+| --- | --- | --- | --- |
+| **Both funnels** | [8 h 55 min](Shared/Both-PLA.3mf) | [9 h 02 min](Shared/Both-PETG.3mf) | 01 orange → 02 white |
+| Standard only | [4 h 34 min](Standard/Standard-PLA.3mf) | [4 h 40 min](Standard/Standard-PETG.3mf) | 02 orange → 03 white |
+| Illuminated only | [4 h 40 min](Illuminated/Illuminated-PLA.3mf) | [4 h 42 min](Illuminated/Illuminated-PETG.3mf) | 02 orange → 03 white |
 
-![Matching cutaways show the deep standard reservoir and the shallow illuminated reservoir above the LED wand. Both have a removable wick and a separate battery tray.](Shared/section.png)
+Each funnel stands 224 mm tall and uses one ByProduct Lab Programmable Mist Maker Battery Kit V0.4.1. Standard has a deeper reservoir. Illuminated has four glowing rings and a removable light wand. Both use the same screws, tube adhesive and neutral-cure RTV as the previous build.
 
-## Print the five plates
+![Cutaways of the Standard and Illuminated funnels with reservoir, wick, light and dry tray.](Shared/section.png)
 
-Open your chosen **3MF as a project** in Bambu Studio. Select **X1 Carbon, 0.4 mm nozzle, textured PEI, 0.16 mm layers, 100% scale**. Select plate **01**, choose **Slice plate**, inspect the preview, then **Print plate**. Check the fit before starting plate 02. To reprint a part later, reopen the same project and select its plate.
+## Print in two colors
 
-| Plate | Spool | What to print |
-| --- | --- | --- |
-| 01 · Fit test | Orange | Short neck, three snap heads, wick backplate and length gauge. Illuminated also includes a small sample of the production nOOd clips. |
-| 02 · Body | Orange | Skirt, deck, foot tray, bridge, plunger, cup, head, backplate and both piezo gland halves. Remove the small support under the USB opening. |
-| 03 · Tube parts | Orange | One base, three plain bands and one crown. Remove the two small supports in the base recesses and clear the drain. |
-| 04 · Rings | White | Four shouldered rings. Use translucent natural or milky white for Illuminated. |
-| 05 · Barricade | White | Two A-frames and one rail. Illuminated also includes the one-piece snap-in light wand. |
+1. **Open as a project.** Use the saved X1 Carbon profile, 0.4 mm nozzle, textured PEI, 0.16 mm layers, 100% scale and supports off. Choose orange and white in the same polymer. Use milky or translucent white for the light. Match the presets to your spools. Leave the orientations and spacing as saved.
+2. **Choose the orange plate.** Select **Slice plate**, inspect the preview and choose **Print plate**. On the combined plate, keep Standard on the left and Illuminated on the right as you unload. The shorter cup and the deck with the extra wire opening belong to Illuminated.
+3. **Switch to white.** Slice and print the white plate. For an AMS, assign orange to filament 1 and white to filament 2. Each plate uses one spool throughout. The combined PLA project uses about **140 g orange and 56 g white**. PETG uses about **138 g orange and 55 g white**. Times above are slicer estimates and exclude optional tests.
 
-Use both colors in the same polymer. A single-spool printer needs one color change, after plate 03. With an AMS, map slot 1 to orange and slot 2 to white. For one of each build in PLA, the slicer estimates **174 g orange and 56 g white**, including the fit plates. Match the material presets to your actual spools and re-slice.
+**Already passed the fit test?** Go straight to production. Each single-funnel project includes an optional orange fit test on plate 01. If you need it, print that plate first. The production plates include the 2.88 mm head. If another test head fit better, keep that head and disable the matching production snap head in Prepare. You can also reuse a good backplate.
 
-**Support settings.** Plates 01, 04 and 05 print support-free. Plates 02 and 03 keep support at the USB opening and two base recesses. The crown latch windows bridge about 6.5 mm. The four profiles deposit **0.25–0.26 g of support per enclosure**, about 67% less than the previous profiles. Check the bridges and remove the supports before fitting the head or USB cable.
+![Combined plate map with Standard on the left and Illuminated on the right. Below, the skirt prints wide end up, the tube base has two screw pilots and the crown carries three rounded pads.](Shared/print-check.png)
 
-**Already printed the enclosure?** For the light upgrade, open the Illuminated project and print only `nOOd_snap_fit_coupon` on plate 01 using the white wand filament, then only `10_Snap_in_nOOd_wand` on plate 05. In Prepare, mark the other objects on that plate unprintable, select **Slice plate**, and check the preview. Both parts print flat without generated support. For a retrofit, power off, disconnect USB and the cell, remove the head and cup, and withdraw the electronics tray. Reach the two tube screws through the open skirt to lift the tube off the wand. If the previous light was bonded in place, free the RTV without pulling on the jacket or solder tabs.
+**Check before gluing.** Use the v14 deck and orange tube base as a pair. Dry-fit your cable with the tray seated. The USB opening is sized for a centered plug housing up to **13 × 8 mm**. The drain moved 45° away from USB. An older base will block the new channel. Keep the four sloped ribs in the skirt. Check the small spans at the drain, USB port and latch windows. If a bridge sags, review the [bridge settings](https://help.prusa3d.com/article/poor-bridging_1802) and reprint only that object.
+
+**Replacing a part?** In Prepare, mark all other objects on its plate unprintable. Slice that plate and check the preview. For a light upgrade on an older Illuminated enclosure, print only the wand and white test clip from the white plate. Power down, unplug USB and disconnect the cell. Remove the head and cup, withdraw the tray and undo the two tube screws from below. Lift the tube off the wand. If the previous light was bonded in place, free the RTV without pulling on the jacket or solder tabs.
 
 ## Assemble the head and tube
 
+| Build | Wet Ø5 mm cotton wick | Working fill |
+| --- | ---: | ---: |
+| Standard | 43.9 mm | 8.64 mL |
+| Illuminated | 29.4 mm | 4.45 mL |
+
 ![Exploded head with piezo, wick guide and cotton. Top view of the three reservoir supports. Separated orange and white tube parts show their mating shoulders.](Shared/head-and-tube.png)
 
-1. **Choose a head on plate 01.** Try the actual piezo in its silicone carrier, then check both snap tabs in the short neck. The three axial gaps are **2.88, 3.04 and 3.20 mm**. The first two bores are Ø20.00 mm and the widest is Ø20.20 mm. Start with 2.88 mm. Choose the head that holds the rubber gently, releases cleanly and produces stable mist.
+1. **Check the head.** Try the actual piezo in its silicone carrier, then check both snap tabs in the crown or the optional short test neck. The optional fit plate offers three gaps of **2.88, 3.04 and 3.20 mm**. The first two bores are Ø20.00 mm and the widest is Ø20.20 mm. Start with 2.88 mm. Choose the head that holds the rubber gently, releases cleanly and produces stable mist.
 2. **Set the wick.** Cut Ø5 mm cotton square, soak it and check its wet length against the build’s gauge. Feed it through the backplate fingers. Rest the two gauge pads on the annular land and advance the wick until its tip just touches the bridge, **1.2 mm proud**. Remove the gauge, put the piezo lead in the side slot and seat the rubber in the head. Tighten **2 × M1.6 × 5** evenly to the backplate stops with a driver shaft **≤3 mm**. Check that the wet wick touches the mesh gently and lifts out with the head.
-3. **Glue the nine tube pieces on the bench.** Dry-stack from the bottom. **orange base → white → orange → white → orange → white → orange → white → orange crown**. Seat the tube on the deck, check the drain and latch orientation and mark alignment. Lift the tube off again. Apply a thin film of non-fogging superglue to one hidden flat per joint and seat each shoulder flush. Leave the rod holes and nut pockets empty. Keep glue off the cup, the three rounded support pads, the release windows and the deck. Allow the glue to reach full strength before cycling the head. [Glue application and cure time](https://www.bsi-inc.com/hobby/super_gold_plus.html)
+3. **Glue the nine tube pieces on the bench.** Dry-stack the parts from the bottom up in this order. **Orange base → white → orange → white → orange → white → orange → white → orange crown**. Set the base on the deck. Line up the base notch with the sloped channel between the two raised rails. Look through the outlet to check the path is clear. Align the crown’s wire notch over the piezo gland, check the head tabs and mark the stack before separating it. Lift the stack off the deck. Apply a thin film of non-fogging superglue to one hidden flat per joint and seat each shoulder flush. The two small holes underneath receive the deck screws in step 5. Keep glue out of both holes and off the cup, the three rounded support pads, the release windows and the deck. Allow the glue to reach full strength before cycling the head. [Glue application and cure time](https://www.bsi-inc.com/hobby/super_gold_plus.html)
 
 ## Assemble the base
 
-![Exploded skirt and deck show the screw installation order. Top view identifies the illuminated wire bore and wand socket. Exploded dry tray shows the board, bridge, pouch and foot.](Shared/base-and-light.png)
+![Exploded skirt and deck, drain alignment and electronics tray. The top view marks the drain, the LED wire bore and the blind socket.](Shared/base-and-light.png)
 
 4. **Fasten the deck first.** Insert the button plunger from below. With the tube off and the skirt empty, install **3 × M2 × 6** through the deck from above. Feed the piezo lead through the loose tube. Place the lead in the split gland, then seal the wire grooves, mating seam and flange with electronics-grade neutral-cure RTV. Leave the spill outlet open and at least **45 mm of head-lift travel**. Keep any insulated extension splice below the gland. On Illuminated, [install the light](#illuminated-light-and-barricade) before lowering the tube.
-5. **Fasten the tube from below.** Lower the cured tube onto the deck. Reach up through the empty skirt to drive **2 × M2 × 6** into the tube base. A straight driver with **35 mm of exposed shaft** and a shaft diameter **≤5 mm** clears these screws. Use the matching Phillips or hex tip. Tie a short 0.3 mm nylon loop through the cup eyelets so you can lift it out.
+5. **Fasten the tube from below.** Lower the cured tube onto the deck. Reach up through the empty skirt to drive **2 × M2 × 6** into the tube base. A straight driver with **35 mm of exposed shaft** and a shaft diameter **≤5 mm** clears these screws. Use the tip that matches the screw head. Tie a short loop of 0.3 mm nylon through the cup eyelets so you can lift it out.
 6. **Leak-test before adding electronics.** Let the RTV cure fully. Leave the filled cup on dry paper for an hour and test the deck passages separately with the electronics out. Check the outlet drains freely. Seat the cup lip on the three pads, align the head’s index rib with the wire-side notch and snap it home. Lift and refit the wet head 30 times and inspect both hooks, all eight tube seams and the lead insulation.
-7. **Build and install the dry tray.** Lay the disconnected pouch flat in the foot with its leads clear of screw tips. Fasten the bridge to the tray with **2 × M2 × 6**, then the PCB to the bridge with **2 × M2.5 × 5**. Use a **≤4 mm driver shaft** beside the board components. Face USB toward the opening. Connect the piezo to **J3** and check button return and mist on USB with a wet wick and the cell disconnected. Meter the battery plug before connecting it to **J2** (pin 1 positive, pin 2 negative). Slide the tray into the skirt and install **4 × M2.5 × 8, 90° countersunk** from underneath. These lengths include the screw head.
+7. **Build and install the dry tray.** Lay the disconnected pouch flat in the foot with its leads clear of screw tips. Fasten the bridge to the tray with **2 × M2 × 6**, then the PCB to the bridge with **2 × M2.5 × 5**. Use a **≤4 mm driver shaft** beside the board components. Face USB toward the opening. Connect the piezo to **J3** and check button return and mist on USB with a wet wick and the cell disconnected. On Illuminated, connect the [light leads](#illuminated-light-and-barricade) with power off and load the [light firmware](Illuminated/NoodsLight/NoodsLight.ino) over USB before testing. Meter the battery plug before connecting it to **J2** (pin 1 positive, pin 2 negative). Slide the tray into the skirt and install **4 × M2.5 × 8, 90° countersunk** from underneath. These lengths include the screw head.
 
 ### Illuminated light and barricade
 
 ![CAD assembly and cross-section of the snap-in wand. Three clip pairs hold two legs of one filament. The coupon reproduces one pair and the deck detail shows the tongue orientation.](Shared/wand-and-barricade.png)
 
-**Illuminated only, during step 4.**
+**Illuminated only.** Fit the wand during step 4. Run the powered test after steps 6 and 7.
 
-1. Print the small clip coupon in the same spool and orientation as the wand. Support a straight part of the silicone jacket, hook one edge under the fixed lip and roll it past the flexible outer finger. It should stay seated when you turn the coupon over and release without tearing the jacket. If it slides out, needs force, or whitens the finger, stop and measure the jacket before printing the full wand.
+1. Use the small white test clip printed beside the wand. Support a straight part of the silicone jacket, hook one edge under the fixed lip and roll it past the flexible outer finger. It should stay seated when you turn the coupon over and release without tearing the jacket. If it slides out, needs force, or whitens the finger, stop and check the jacket size before fitting the wand.
 2. On the bench, fold **one 300 mm single-ended nOOd** over the smooth saddle along its easy bend axis. Bring its two straight legs down the open face of the wand. Starting at the saddle, seat each leg at all three clip pairs. The clips sit behind orange bands and the four white rings diffuse the light. Keep the terminal tabs clear of the clips. The purchased filament can vary in cross-section. [Adafruit #6154](https://www.adafruit.com/product/6154) · [Filament handling](https://learn.adafruit.com/noods-uberguide/physical-properties)
-3. Solder the two insulated leads to the two contacts at the **same end** of the filament. The tab with a small hole is positive. Heat-shrink each joint separately and leave a gentle bend before the deck entry. The other end of the filament is free. Seat the tongue in the blind socket and pass the insulated **28 AWG pair** through the adjacent **Ø3.6 mm** bore. Secure the insulation at the opening with the neutral-cure RTV already used for the piezo gland. The clips alone hold the jacket. Keep the resistor in the dry base and only pass insulated wire through the bore.
+3. Solder the two insulated leads to the two contacts at the **same end** of the filament. The tab with a small hole is positive. Heat-shrink each joint separately and leave a gentle bend before the deck entry. The other end of the filament is free. Seat the tongue in the blind socket and pass the insulated **28 AWG pair** through the adjacent **Ø3.6 mm** bore. Secure the insulation at the opening with the neutral-cure RTV already used for the piezo gland. The clips alone hold the jacket. Keep the joint and exposed tabs out of the wet path. Keep the resistor in the dry base.
 4. Route the piezo leads along the tube perimeter. Lift the head through its full **45 mm** refill travel and check that the wire loops clear the outer fingers and the wand stays seated. Test brightness through a white ring and mist output on USB, with the wet wick installed and the cell disconnected, after the RTV cures and the leak test passes.
 
 | Light control | Wiring |
@@ -62,9 +66,9 @@ Use both colors in the same polymer. A single-spool printer needs one color chan
 | Two-wire direct PWM | **D9 (J8 pin 3) → 470 Ω, ¼ W → nOOd anode. Cathode → GND (J8 pin 6).** Use one resistor for this low-brightness wiring. At 3.3 V it bounds the pulse current to 7 mA even before the LED voltage drop. Test the visible brightness with one ring. With the 470 Ω direct wiring, you can raise `kLightDuty` toward 255 for a brighter test. |
 | Optional transistor drive | **3V3 (J8 pin 5) → 68 Ω, ¼ W → anode. Cathode → AO3400A drain.** Source to GND, D9 through 100 Ω to gate, 100 kΩ from gate to GND. Measure LED current, rail voltage and temperature while mist runs before increasing brightness. |
 
-**Flash the Illuminated firmware.** Open [NoodsLight.ino](Illuminated/NoodsLight/NoodsLight.ino) in Arduino IDE. Select **XIAO_ESP32C6** from the Espressif ESP32 board package (verified with 3.3.10), select the USB port and upload. A short button press toggles mist and light together. The lamp uses D9 at 1 kHz and 96/255 duty. Holding the button for 1.5 seconds runs the kit self-test with the light off. The sketch reports battery and disc current over serial at 115200 baud. Stop misting before the wick dries. Standard uses the [stock Battery Kit firmware](https://github.com/Dav1dyang/Programmable-Mist-Maker/tree/enclosure/nyc-steam-funnel/variants/battery-kit/firmware/BatteryKit_BringUp).
+**Illuminated firmware for the USB test.** Open [NoodsLight.ino](Illuminated/NoodsLight/NoodsLight.ino) in Arduino IDE. Select **XIAO_ESP32C6** from the Espressif ESP32 board package (verified with 3.3.10), select the USB port and upload. A short button press toggles mist and light together. The lamp uses D9 at 1 kHz and 96/255 duty. Holding the button for 1.5 seconds runs the kit self-test with the light off. The sketch reports battery and disc current over serial at 115200 baud. Stop misting before the wick dries. Standard uses the [stock Battery Kit firmware](https://github.com/Dav1dyang/Programmable-Mist-Maker/tree/enclosure/nyc-steam-funnel/variants/battery-kit/firmware/BatteryKit_BringUp).
 
-**Barricade, both builds.** Slide the rail through both A-frames and space them about **98 mm center to center**. All three pieces print together on plate 05. Add orange marker stripes to the rail if desired.
+**Barricade, both builds.** Slide the rail through both A-frames and space them about **98 mm center to center**. Each barricade uses two white frames and one white rail. Add orange marker stripes to the rail if desired.
 
 **Refill.** Power down, press both release tabs, lift the head and wet wick, then remove the cup by its loop. Fill the cup away from the base using the working volume above. The fill ridge corresponds to the installed wick and guide. Return the cup and head with the lead in its notch. Keep the funnel upright and stop misting before the wick dries.
 
@@ -91,10 +95,12 @@ For USB-only operation, use an existing 5 V USB supply and cable, or buy up to t
 
 | Assembly | Fusion | STEP |
 | --- | --- | --- |
-| Standard · Fusion v12 | [Standard.f3d](Standard/Standard.f3d) | [Standard.step](Standard/Standard.step) |
-| Illuminated · Fusion v12, snap-in wand | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
+| Standard · Fusion v14 | [Standard.f3d](Standard/Standard.f3d) | [Standard.step](Standard/Standard.step) |
+| Illuminated · Fusion v14, snap-in wand | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
 | Shared barricade | [Barricade.f3d](Shared/Barricade.f3d) | [Barricade.step](Shared/Barricade.step) |
 
-The two full assemblies contain the nine printed tube pieces and the rounded three-pad seat. The STEP solids were checked against the segmented tube source geometry. Bambu Studio sliced all **20 plates** with the specified filament slots and no plate warnings. The CAD tool-access review covered all 15 screw positions per build in the assembly order above. The builder reported good fit on the previous full enclosure. The clip coupon and production wand have matching sliced throats of approximately 1.60–1.71 mm across the first two printed layers and a 2.30 mm seat for the nominal Ø1.8 mm filament. The deck and tube interfaces carry forward. The new wand clears the nominal tube by 5.48 mm and the closest modeled piezo lead by 1.02 mm. Its physical clip grip, repeated release, routing with real wires, waterproofing, brightness through the rings and sustained mist performance still need a bench check.
+**Verified digitally.** Each Fusion v14 assembly retains the three rounded cup pads, all 15 screw locations and the original head and cup fits. The 14.6 × 9.6 mm USB port has 2 mm corner radii and a 0.42 mm chamfer. A centered 13 × 8 mm plug body clears the closest rounded corners by about 0.30 mm. The orange base and crown no longer have threaded-rod mounts. The two deck pilots remain. The STEP checks covered tray insertion, screw access and cup travel. Bambu Studio 2.9.2.65 sliced all 16 plates across six projects with no plate warnings or support extrusion. The paired projects match the individual production parts in geometry, orientation, color and quantity.
+
+**Check on the bench.** The earlier enclosure passed a physical fit test. The new parts have only been checked digitally. Dry-fit the new skirt with your USB cable, tray and screws. Test the drain, head release and cup seal before powering up. The Illuminated wand clears the tube by 5.48 mm in CAD. Test the clip grip on your actual nOOd, then check wire travel, brightness behind a ring and sustained mist output. Keep the base dry.
 
 Designed for the Programmable Mist Maker Battery Kit by David Yang and shuang cai, ByProduct Lab.
