@@ -7,7 +7,7 @@
 | Choose one project | PLA Basic | PETG HF | Production plates |
 | --- | --- | --- | --- |
 | **Both funnels** | [8 h 55 min](Shared/Both-PLA.3mf) | [9 h 02 min](Shared/Both-PETG.3mf) | 01 orange → 02 white |
-| Standard only | [4 h 34 min](Standard/Standard-PLA.3mf) | [4 h 40 min](Standard/Standard-PETG.3mf) | 02 orange → 03 white |
+| Standard only | [4 h 33 min](Standard/Standard-PLA.3mf) | [4 h 40 min](Standard/Standard-PETG.3mf) | 02 orange → 03 white |
 | Illuminated only | [4 h 40 min](Illuminated/Illuminated-PLA.3mf) | [4 h 42 min](Illuminated/Illuminated-PETG.3mf) | 02 orange → 03 white |
 
 Each funnel stands 224 mm tall and uses one ByProduct Lab Programmable Mist Maker Battery Kit V0.4.1. Standard has a deeper reservoir. Illuminated has four glowing rings and a removable light wand. Both use the same screws, tube adhesive and neutral-cure RTV as the previous build.
@@ -24,7 +24,7 @@ Each funnel stands 224 mm tall and uses one ByProduct Lab Programmable Mist Make
 
 ![Combined plate map with Standard on the left and Illuminated on the right. Below, the skirt prints wide end up, the tube base has two screw pilots and the crown carries three rounded pads.](Shared/print-check.png)
 
-**Check before gluing.** Use the v14 deck and orange tube base as a pair. Dry-fit your cable with the tray seated. The USB opening is sized for a centered plug housing up to **13 × 8 mm**. The drain moved 45° away from USB. An older base will block the new channel. Keep the four sloped ribs in the skirt. Check the small spans at the drain, USB port and latch windows. If a bridge sags, review the [bridge settings](https://help.prusa3d.com/article/poor-bridging_1802) and reprint only that object.
+**Check before gluing.** Use the v15 deck and orange tube base as a pair. Dry-fit your cable with the tray seated. The USB opening is sized for a centered plug housing up to **13 × 8 mm**. The drain sits 45° away from USB. A tube base from before v14 will block this channel. Keep the four sloped ribs in the skirt. Check that the drain, USB port and latch windows printed cleanly. The top of the USB opening as printed spans about 11.4 mm. Both combined projects slow this section to 10 mm/s. If a bridge sags, review the [bridge settings](https://help.prusa3d.com/article/poor-bridging_1802) and reprint only that object.
 
 **Replacing a part?** In Prepare, mark all other objects on its plate unprintable. Slice that plate and check the preview. For a light upgrade on an older Illuminated enclosure, print only the wand and white test clip from the white plate. Power down, unplug USB and disconnect the cell. Remove the head and cup, withdraw the tray and undo the two tube screws from below. Lift the tube off the wand. If the previous light was bonded in place, free the RTV without pulling on the jacket or solder tabs.
 
@@ -43,7 +43,7 @@ Each funnel stands 224 mm tall and uses one ByProduct Lab Programmable Mist Make
 
 ## Assemble the base
 
-![Exploded skirt and deck, drain alignment and electronics tray. The top view marks the drain, the LED wire bore and the blind socket.](Shared/base-and-light.png)
+![Exploded skirt and deck, drain alignment and electronics tray. The top view marks the drain, LED wire bore and socket. The close-up shows the centered USB-C connector.](Shared/base-and-light.png)
 
 4. **Fasten the deck first.** Insert the button plunger from below. With the tube off and the skirt empty, install **3 × M2 × 6** through the deck from above. Feed the piezo lead through the loose tube. Place the lead in the split gland, then seal the wire grooves, mating seam and flange with electronics-grade neutral-cure RTV. Leave the spill outlet open and at least **45 mm of head-lift travel**. Keep any insulated extension splice below the gland. On Illuminated, [install the light](#illuminated-light-and-barricade) before lowering the tube.
 5. **Fasten the tube from below.** Lower the cured tube onto the deck. Reach up through the empty skirt to drive **2 × M2 × 6** into the tube base. A straight driver with **35 mm of exposed shaft** and a shaft diameter **≤5 mm** clears these screws. Use the tip that matches the screw head. Tie a short loop of 0.3 mm nylon through the cup eyelets so you can lift it out.
@@ -95,11 +95,11 @@ For USB-only operation, use an existing 5 V USB supply and cable, or buy up to t
 
 | Assembly | Fusion | STEP |
 | --- | --- | --- |
-| Standard · Fusion v14 | [Standard.f3d](Standard/Standard.f3d) | [Standard.step](Standard/Standard.step) |
-| Illuminated · Fusion v14, snap-in wand | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
+| Standard · Fusion v15 | [Standard.f3d](Standard/Standard.f3d) | [Standard.step](Standard/Standard.step) |
+| Illuminated · Fusion v15, snap-in wand | [Illuminated.f3d](Illuminated/Illuminated.f3d) | [Illuminated.step](Illuminated/Illuminated.step) |
 | Shared barricade | [Barricade.f3d](Shared/Barricade.f3d) | [Barricade.step](Shared/Barricade.step) |
 
-**Verified digitally.** Each Fusion v14 assembly retains the three rounded cup pads, all 15 screw locations and the original head and cup fits. The 14.6 × 9.6 mm USB port has 2 mm corner radii and a 0.42 mm chamfer. A centered 13 × 8 mm plug body clears the closest rounded corners by about 0.30 mm. The orange base and crown no longer have threaded-rod mounts. The two deck pilots remain. The STEP checks covered tray insertion, screw access and cup travel. Bambu Studio 2.9.2.65 sliced all 16 plates across six projects with no plate warnings or support extrusion. The paired projects match the individual production parts in geometry, orientation, color and quantity.
+**Verified digitally.** Each Fusion v15 assembly retains the three rounded cup pads, all 15 screw locations and the original head and cup fits. The 14.7 × 9.7 mm USB port has 2.15 mm corner radii and a 0.42 mm chamfer. The port is centered on the XIAO connector face. A 13 × 8 mm plug body clears the closest corners by 0.31 mm along its insertion path. The orange base and crown no longer have threaded-rod mounts. The two deck pilots remain. The STEP checks covered tray insertion, screw access and cup travel. Bambu Studio 2.9.2.65 sliced all 16 plates across six projects with no plate warnings or support extrusion. The paired projects match the individual production parts in geometry, orientation, color and quantity.
 
 **Check on the bench.** The earlier enclosure passed a physical fit test. The new parts have only been checked digitally. Dry-fit the new skirt with your USB cable, tray and screws. Test the drain, head release and cup seal before powering up. The Illuminated wand clears the tube by 5.48 mm in CAD. Test the clip grip on your actual nOOd, then check wire travel, brightness behind a ring and sustained mist output. Keep the base dry.
 
