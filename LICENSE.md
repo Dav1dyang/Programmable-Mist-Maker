@@ -17,7 +17,7 @@ the board does not have to be open.
 
 ## Hardware notice
 
-Copyright David Yang and shuang cai 2025-2026.
+Copyright Power Plane LLC 2025-2026.
 
 This source describes Open Hardware and is licensed under the CERN-OHL-W v2.
 
@@ -39,7 +39,7 @@ says you changed them and when, as section 3.3 of the license asks.
 
 ## Firmware and code
 
-Copyright (c) 2025-2026 David Yang and shuang cai. Released under the
+Copyright (c) 2025-2026 Power Plane LLC. Released under the
 [MIT License](LICENSES/MIT.txt).
 
 The [MistMaker Arduino library](https://github.com/owochel/MistMaker) lives in its own
@@ -47,7 +47,7 @@ repository and carries its own license.
 
 ## Documentation
 
-Copyright David Yang and shuang cai 2025-2026. Released under
+Copyright Power Plane LLC 2025-2026. Released under
 [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
 Credit "Programmable Mist Maker by shuang cai and David Yang, ByProduct Lab" with a
 link to https://docs.byproductlab.com/.
