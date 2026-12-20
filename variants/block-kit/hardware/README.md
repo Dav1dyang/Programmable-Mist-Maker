@@ -41,3 +41,10 @@ Document the actual rework with a photo in the next commit.
 - Battery voltage divider: 1 MΩ + 1 MΩ from `VBAT` to a freed ADC pin so firmware can warn at ~3.5 V and gracefully stop at ~3.3 V. Freeing a pin likely means moving the reed switch to an I2C IO expander.
 - Optional: raise the INA180 RC filter corner from ~159 Hz to ~400 Hz (drop the 1 µF cap to ~0.4 µF, or drop the 1 kΩ resistor to ~400 Ω) if Phase A bench data shows the current variance signal is weak.
 - Split-wire the reed and button properly in the schematic (no blue-wire rework needed).
+
+## License
+
+Hardware design files in this folder are licensed under the
+[CERN-OHL-W v2](../../../LICENSES/CERN-OHL-W-2.0.txt). Source location:
+https://github.com/Dav1dyang/Programmable-Mist-Maker. See
+[`LICENSE.md`](../../../LICENSE.md) for the full notice.

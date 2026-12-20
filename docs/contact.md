@@ -20,6 +20,18 @@ Bug reports, build photos, and pull requests are all welcome — open an
 
 ## License
 
-Open source under the MIT License, certified open source hardware
+Open source, and certified open source hardware
 ([OSHWA US002742](https://certification.oshwa.org/us002742.html)). Build it, hack it,
 teach with it, sell your own — that's the point.
+
+| What | License |
+|---|---|
+| Hardware design files | [CERN-OHL-W v2](https://github.com/Dav1dyang/Programmable-Mist-Maker/blob/main/LICENSES/CERN-OHL-W-2.0.txt) |
+| Firmware and code | [MIT](https://github.com/Dav1dyang/Programmable-Mist-Maker/blob/main/LICENSES/MIT.txt) |
+| Documentation and photos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+If you share or sell a modified board, publish your changes to that board under the
+same license. A larger product that only contains the board does not have to be open.
+The names ByProduct Lab and Programmable Mist Maker and our logos are not part of
+the license. Details, including the Legacy V1.4 board, are in
+[`LICENSE.md`](https://github.com/Dav1dyang/Programmable-Mist-Maker/blob/main/LICENSE.md).
