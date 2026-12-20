@@ -15,3 +15,5 @@ Contents:
 - `EnclosureDesignMaterials/` — STEP/STL/DXF files for the 3D-printed shell.
 
 Safety, cleaning, and known-issues guidance still lives in the root `README.md`.
+
+The V1.4 hardware files stay under CC BY-SA 4.0, as certified with OSHWA (US002742). See [`LICENSE.md`](../../LICENSE.md).

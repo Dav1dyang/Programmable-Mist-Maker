@@ -84,8 +84,11 @@ verified alternative circuit — is at
 
 ## License & credits
 
-Open source under the **MIT License**, certified open source hardware
-([OSHWA US002742](https://certification.oshwa.org/us002742.html)). Designed and
+Open source, and certified open source hardware
+([OSHWA US002742](https://certification.oshwa.org/us002742.html)). Hardware design
+files are under **CERN-OHL-W v2**, firmware under **MIT**, and documentation under
+**CC BY-SA 4.0**. [`LICENSE.md`](LICENSE.md) says which files each one covers, and
+how our name and logos may be used. Designed and
 tested by [David Yang](https://davidyang.work/) and
 [shuang cai](https://shuangcai.cargo.site/), inspired by community
 reverse-engineering and YouTube teardowns — full reference list in the

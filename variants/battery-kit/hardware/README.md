@@ -77,3 +77,10 @@ opens standalone).
 - [UCC27511A](https://www.ti.com/lit/ds/symlink/ucc27511a.pdf) — gate driver
 - [DMT10H009LCG](https://www.diodes.com/assets/Datasheets/DMT10H009LCG.pdf) — MOSFET
 - [Seeed XIAO ESP32-C6](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/)
+
+## License
+
+Hardware design files in this folder are licensed under the
+[CERN-OHL-W v2](../../../LICENSES/CERN-OHL-W-2.0.txt). Source location:
+https://github.com/Dav1dyang/Programmable-Mist-Maker. See
+[`LICENSE.md`](../../../LICENSE.md) for the full notice.
