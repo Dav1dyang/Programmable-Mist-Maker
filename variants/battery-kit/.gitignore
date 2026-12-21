@@ -1,0 +1,14 @@
+# Keep credentials and per-device setup material out of all kit folders.
+Steam-Funnel-Private/
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+.vercel/
+Pair-Phone.*
+Join-Funnel.*
+USB-Update/
+node_modules/
+__pycache__/
+*.pyc

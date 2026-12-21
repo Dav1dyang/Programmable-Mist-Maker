@@ -1,4 +1,6 @@
-# NYC steam funnel
+# NYC steam funnel · Standard and Illuminated
+
+**For the latest prototype, use the [Nested C guide](Nested-C/).** The instructions below cover the earlier screw-fastened builds. See the [hardware and software handoff](../../STEAM-FUNNEL.md) for the matching firmware, or the [design archive](Archive/) for earlier tool-free prototypes.
 
 **Building one Standard and one Illuminated?** Open [Both · PLA](Shared/Both-PLA.3mf) or [Both · PETG](Shared/Both-PETG.3mf) in Bambu Studio. **Print 01 in orange, then 02 in white.** The two jobs include both funnels, both barricades, wick gauges, the light wand and a clip sample. The projects use one color per plate, with supports off. No AMS needed.
 

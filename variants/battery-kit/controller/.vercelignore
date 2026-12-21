@@ -1,0 +1,15 @@
+.env*
+.vercel/
+.playwright-cli/
+output/
+dist/
+node_modules/
+tests/
+checks/
+preview/
+setup/
+tools/
+*.key
+*.pem
+*.bin
+*.log

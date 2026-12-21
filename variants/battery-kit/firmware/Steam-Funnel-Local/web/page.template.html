@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#94dfef">
+<title>Steam Funnel · Direct Wi-Fi</title>
+<link rel="icon" href="data:,">
+<style>
+/*FONT_SUBSETS*/
+:root{
+  --ink:#0c4a61;--soft:#326375;--paper:#edfaff;--line:#b0deed;--track:#bce7f3;--sun:#ffc831;
+  --warning:#982e12;--ok:#076357;--display:"Young Serif",Georgia,serif;
+  color:var(--ink);font:16px/1.4 system-ui,sans-serif;background:#2596be;color-scheme:light;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{margin:0;background:linear-gradient(#a9e8f4,#60cce2 40%,#2094b8);min-height:100vh;min-height:100svh;
+  padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+main{display:flex;flex-direction:column;max-width:456px;min-height:calc(100svh - max(12px,env(safe-area-inset-top)) - max(16px,env(safe-area-inset-bottom)));margin:auto}
+header,.row,.pair,.readout,.actions,summary{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{min-height:44px}
+.brand{font:400 clamp(16px,4.8vw,21px) Knewave,cursive;transform:rotate(-2deg)}
+#link{background:var(--paper);padding:10px 14px;border-radius:24px;font-weight:650;font-size:14px;display:flex;gap:7px;align-items:center;box-shadow:0 3px 12px #00314d1a}
+svg.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+#link svg{width:18px}
+h1,h2,output,p{margin:0}
+h1,h2,output{font:400 1.5rem/1.15 var(--display);letter-spacing:-.025em}
+h1{font-size:clamp(33px,11vw,51px);text-align:center;margin-top:10px}
+.stage{flex:1;display:flex;justify-content:center;align-items:center;position:relative;min-height:176px;margin:2px 0}
+.stage>svg{display:block;position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:540px}
+#plume{opacity:0;transform-origin:153px 85px;transition:opacity .2s,transform .18s}
+#plume path{stroke:white;fill:none;stroke-linecap:round;animation:float 2.6s ease-in-out infinite alternate;transform-origin:153px 85px}
+#plume path:nth-child(2){animation-delay:-1.3s}
+#plume path:nth-child(3){animation-delay:-.7s}
+@keyframes float{from{transform:skewX(-9deg) scaleY(.88)}to{transform:skewX(12deg) scaleY(1.04)}}
+#lit{opacity:0;transition:opacity .12s}
+.grip{fill:transparent;touch-action:none;cursor:ns-resize}
+#hint{text-align:center;font-size:14px;font-weight:550;padding:8px 16px;align-self:center;margin:0 0 12px;border-radius:24px;background:var(--paper)}
+.panel,dialog{background:var(--paper);border-radius:24px;box-shadow:0 14px 28px #00365026;padding:16px 21px 12px;color:inherit}
+button,input,select{font:inherit;min-height:44px;margin:0;color:inherit;cursor:pointer;touch-action:manipulation}
+button,input{border:0;background:none;padding:0}
+button,summary{font-weight:650}
+button:disabled,input:disabled{cursor:default;opacity:.62}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.row{font-size:18px;font-weight:650}
+.pair{justify-content:flex-start;font-size:18px;font-weight:650}
+.pair:after{content:"";margin-left:5px;display:block;width:43px;height:25px;border-radius:16px;background:radial-gradient(circle at 12.5px center,#fff 9px,transparent 10px),#638997}
+.pair[aria-checked=true]:after{background:radial-gradient(circle at 30.5px center,var(--sun) 9px,transparent 10px),#0c4a61}
+output{font-size:25px;font-variant-numeric:tabular-nums}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;display:block;margin:-4px 0 0;touch-action:pan-y;--pos:0%;--bar:linear-gradient(to right,var(--ink) var(--pos),var(--track) var(--pos))}
+input::-webkit-slider-runnable-track{height:9px;background:var(--bar);border-radius:12px}
+input::-moz-range-track{height:9px;background:var(--bar);border-radius:12px}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;margin-top:-9px;width:27px;height:27px;border:3px solid #0c4a61;border-radius:50%;background:var(--sun);box-shadow:0 2px 5px #0a445333}
+input::-moz-range-thumb{width:22px;height:22px;border:3px solid #0c4a61;border-radius:50%;background:var(--sun)}
+details,.actions{border-top:1px solid var(--line)}
+summary{min-height:44px;list-style:none;cursor:pointer;font-size:15px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin:0 5px 0 3px}
+details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+#probe{margin-left:auto;color:var(--soft);font-size:14px}
+.readout{font-size:14px;color:var(--soft);padding:2px 0}
+.readout b{color:var(--ink)}
+.actions{padding-top:9px;gap:12px}
+.actions button{display:flex;align-items:center;justify-content:center;gap:6px;flex:1;border-radius:14px;background:var(--track);font-size:15px}
+button#off,#start{background:var(--sun);color:#0c3444}
+.actions button:active,#start:active{transform:translateY(1px)}
+small,#message,.explain{display:block;color:var(--soft);font-size:14px;line-height:1.35}
+#message{margin:0 0 10px;font-weight:550}
+#message.warn{color:var(--warning)}
+small{margin:6px 0 13px}
+dialog{border:0;padding:20px;width:min(390px,100vw - 28px);max-height:calc(100svh - 30px);overflow:auto}
+dialog::backdrop{background:#031f32a8}
+#close{font-size:26px;width:44px;border-radius:50%}
+dialog label{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:600;border-top:1px solid var(--line);min-height:60px}
+dialog label span{position:relative}
+dialog label span:after{content:"";width:7px;height:7px;position:absolute;top:16px;right:16px;transform:rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0;pointer-events:none}
+select{appearance:none;-webkit-appearance:none;border:none;background:var(--track);border-radius:12px;width:116px;padding:8px 32px 8px 13px}
+#start:disabled{color:var(--soft);background:var(--track);opacity:1}
+#start{width:100%;border-radius:12px;min-height:48px}
+#condition{font-size:15px;justify-content:start;line-height:1.35;font-weight:500;margin-bottom:8px}
+#confirm{min-width:21px;height:21px}
+.explain{margin:4px 0 13px}
+@media(max-width:355px),(max-height:712px){
+  h1{font-size:33px;margin-top:4px}
+  .panel{padding:9px 15px 10px;border-radius:19px}
+  .stage{min-height:128px}
+  #hint{font-size:13px;margin-bottom:8px;padding:5px 13px}
+  .actions{padding-top:6px}
+  .actions button{font-size:14px}
+  output{font-size:22px}
+  #link{font-size:13px;padding:8px 11px}
+}
+@media(min-width:740px) and (orientation:landscape),(min-width:540px) and (max-height:500px){
+  body{display:grid;align-items:center;padding-inline:max(4vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+  main{width:100%;max-width:1070px;display:grid;grid-template-columns:minmax(280px,44%) 1fr;grid-template-rows:auto 1fr auto minmax(56px,1fr);column-gap:3vw;min-height:min(89svh,810px)}
+  header{grid-column:1/3}
+  h1{grid-area:2/1;align-self:end;font-size:min(5.3vw,62px);margin:16px 0 22px}
+  .panel{grid-area:3/1;align-self:center}
+  .stage{grid-area:2/2/4/3;min-height:min(56svh,510px)}
+  #hint{grid-area:4/2;justify-self:center;align-self:start;margin:6px 0;font-size:14px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  main{grid-template-rows:auto auto 1fr;min-height:0;padding-bottom:0}
+  .stage{grid-area:2/2/4/3;min-height:220px}
+  h1{font-size:26px;margin:3px 0 8px}
+  .panel{grid-area:3/1;align-self:center}
+  #hint{display:none}
+  .row{font-size:16px}
+  input[type=range]{margin-top:-10px}
+  header{min-height:32px}#link{padding-block:5px}h1{margin-bottom:3px}
+}
+@media(max-height:620px) and (orientation:portrait){
+  body{padding-block:8px}main{min-height:calc(100svh - 16px)}
+  #hint{display:none}.stage{min-height:120px}
+  .panel{padding-block:7px}input[type=range]{margin-top:-8px}
+}
+@media(prefers-color-scheme:dark){
+  :root{--ink:#e1f8ff;--soft:#adcedc;--paper:#102f42;--track:#245069;--line:#355a72;--warning:#ffb696;--ok:#83e6d0;color-scheme:dark;background:#061925}
+  body{background:linear-gradient(#061925,#0a344e 48%,#155067 76%,#082232)}
+  .pair[aria-checked=true]:after{background-color:#39718c}
+}
+@media(prefers-reduced-motion:reduce){#plume path{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">ByProduct Lab</span><span id="link" role="status"><svg class="icon" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M9 16a5 5 0 0 1 6 0M12 20h.01"/></svg><span id="status">Connecting…</span></span></header>
+<h1>Steam Funnel</h1>
+<div class="stage">
+<!--ILLUSTRATION-->
+</div>
+<p id="hint">Drag the mist or light bands up and down</p>
+<section class="panel" aria-label="Funnel controls">
+<div class="row">
+<button class="pair" id="mistSwitch" role="switch" aria-checked="false" disabled><svg class="icon" viewBox="0 0 24 24"><path d="M5 21C-2 14 11 12 5 5M12 21C5 14 18 10 12 3M19 21C12 14 25 12 19 5"/></svg>Mist</button>
+<output id="mistValue" for="mist">—</output>
+</div>
+<input id="mist" aria-label="Mist level" type="range" min="0" max="100" value="0" disabled>
+<div class="row">
+<button class="pair" id="lightSwitch" role="switch" aria-checked="false" disabled><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2M4 20l2-2M4 4l2 2M18 18l2 2"/></svg>Light</button>
+<output id="lightValue" for="light">—</output>
+</div>
+<input id="light" aria-label="Light brightness" type="range" min="0" max="100" value="0" disabled>
+<p id="message" role="status">Reading the funnel…</p>
+<details><summary>Wick <span id="probe">—</span></summary>
+<div class="readout">Power <b id="power">—</b></div>
+<div class="readout">Warn below <b id="warning">—</b></div>
+<div class="readout">Wet reference <b id="wet">—</b></div>
+<small>Disc current estimates wick contact. It can’t measure how much water is left. The funnel checks about every 5 seconds while misting.</small>
+</details>
+<div class="actions"><button id="timer" disabled><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="8.3"/><path d="M10 2h4m-2 0v3m6.3 2.8 1.9-1.9M12 13.5l3-4.2"/></svg><span id="timeLabel">Timer</span></button><button id="off" disabled>Stop all</button></div>
+</section>
+</main>
+<dialog id="plan" aria-labelledby="title">
+<div class="row"><h2 id="title">Mist timer</h2><button id="close" aria-label="Close">×</button></div>
+<p class="explain" id="description"></p>
+<label>Mist for<span><select id="duration"></select></span></label>
+<label>Repeat every<span><select id="interval"></select></span></label>
+<label>Stop after<span><select id="session"></select></span></label>
+<label id="condition"><input type="checkbox" id="confirm">I’ve filled the cup, soaked the wick and will stay nearby.</label>
+<button id="start" disabled>Start timer</button>
+</dialog>
+<script>
+/*SCRIPT*/
+</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#58c4e0"><title>Steam Funnel · Direct Wi-Fi</title>
+<style>
+@font-face{font-family:"Young Serif";src:url(/fonts/young-serif.woff2)}
+@font-face{font-family:Inter;src:url(/fonts/inter-var.woff2);font-weight:400 800}
+@font-face{font-family:Knewave;src:url(/fonts/knewave.woff2)}
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:light;--mist:#edfaff;--ink:#0c4a61;--soft:#3a6b7e;--sun:#ffc831;--blue:#6fcfe8;--display:"Young Serif",Georgia,serif;color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;background:#58c4e0}
+body{--edge:clamp(16px,5vw,28px);--pad:clamp(18px,6vw,28px);margin:0;padding:max(18px,env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left));min-height:100svh;background:linear-gradient(#8edcee,#58c4e0 44%,#2596be)}
+main{max-width:420px;margin:auto} header,.line,.toggle,.input,.tools{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{margin:0 2px 16px;font-size:14px;font-weight:650;min-height:32px}header span{display:flex;align-items:center;gap:6px}
+.brand{font:400 18px/1.2 Knewave,cursive;transform:rotate(-2deg)}
+#mode svg{width:20px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex-shrink:0}
+section{background:var(--mist);border-radius:24px;box-shadow:0 12px 26px #0c4a6138;padding:var(--pad) var(--pad) 14px}
+#test,form{min-width:0}
+#hint{margin:6px 0 12px}
+h1,h2,p{margin:0}h1,h2,output{font:400 32px/1.2 var(--display);letter-spacing:-.025em}
+h2{font-size:23px} p{font-size:14px;color:var(--soft);margin-top:5px;line-height:1.45}
+input,button,select{font:inherit;color:inherit;min-height:44px;appearance:none;border:0;border-radius:12px;margin:0;background:none}
+button,select,input[type=range]{cursor:pointer}button{padding:0;font-weight:650;touch-action:manipulation}
+button:disabled,input:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #16718f;outline-offset:3px}
+.line{margin-top:8px}.toggle{display:grid;grid-template-columns:22px 52px 42px;font-size:18px;font-weight:700;gap:10px;text-align:left}
+.toggle:after{content:"";width:42px;height:25px;border-radius:16px;background:radial-gradient(circle at 12.5px 50%,white 9px,transparent 10px),#668b99}
+.toggle[aria-checked=true]:after{background:radial-gradient(circle at 29.5px 50%,#ffc831 9px,transparent 10px),var(--ink)}
+output{font-size:24px}
+input[type=range]{display:block;--pos:0%;width:100%;height:44px;touch-action:pan-y;padding:0;margin:-4px 0 0;--track:linear-gradient(to right,var(--ink) var(--pos),#bce7f3 var(--pos))}
+input::-webkit-slider-runnable-track{height:10px;background:var(--track);border-radius:12px}
+input::-moz-range-track{height:10px;background:var(--track);border-radius:12px}
+input::-webkit-slider-thumb{-webkit-appearance:none;margin-top:-9px;width:28px;height:28px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);box-shadow:0 3px 5px #0c4a6130}
+input::-moz-range-thumb{width:24px;height:24px;background:var(--sun);border:3px solid var(--ink);border-radius:50%}
+form{margin-top:20px;padding-top:14px;border-top:1px solid #afdbe7}
+.tools button,.input button,#cancel{font-size:14px;min-width:54px}
+.tools button{display:flex;align-items:center;justify-content:flex-end;gap:5px}
+.tools svg{width:16px;height:16px}
+label{font-weight:650;font-size:14px;margin:16px 0 7px;display:block}
+label[for=nets]{margin-top:10px}
+select,.input,#manual{width:100%;border:2px solid var(--blue);border-radius:12px;background:white;min-height:50px;padding:0 14px}
+.picker{position:relative}.picker svg,.input svg{width:20px;height:20px;pointer-events:none;flex:none}
+.picker svg{position:absolute;top:calc(50% - 10px);left:14px}
+.picker svg:last-child{left:auto;right:13px;stroke-width:2.4}
+select{-webkit-appearance:none;appearance:none;height:50px;padding-inline:42px 38px;text-overflow:ellipsis;white-space:nowrap}
+.input{gap:8px;padding-right:4px}#manual{margin-top:10px}
+.input input{flex:1;width:0;min-width:0;border-radius:0;outline:none;padding:0}
+.input button{padding:0 10px;min-width:60px}
+.input:focus-within,#manual:focus-visible,select:focus-visible{border-color:var(--ink);outline:3px solid #6fcfe866;outline-offset:0}
+#save,.next{width:100%;min-height:52px;background:var(--sun);border-radius:12px;font-size:17px;margin-top:22px}
+#cancel{width:100%;margin-top:6px}#issue,.error{color:#983821;font-weight:600}#issue:empty{display:none}
+#scan-note:empty{display:none}
+#save:active,.next:active{background:#ffdb71}
+#result{padding:28px 22px}#result p{font-size:16px;margin-top:14px}
+.next{display:flex;text-decoration:none;color:inherit;align-items:center;justify-content:center;font-weight:700}
+@media(max-width:355px),(max-height:720px){body{--edge:14px;--pad:17px;padding-top:max(12px,env(safe-area-inset-top))}header{margin-bottom:10px}.brand{font-size:16px}section{padding-bottom:10px}h1{font-size:28px}h2{font-size:21px}#hint{margin:4px 0 7px}.line{margin:2px 0}form{margin-top:14px;padding-top:8px}label{margin:12px 0 6px}label[for=nets]{margin-top:6px}#save{margin-top:16px}.tools svg{display:none}}
+@media(min-width:740px) and (orientation:landscape){main{max-width:846px}#panel{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding:var(--pad)}form{margin:0;border-top:0;border-left:1px solid #afdbe7;padding:0 0 0 var(--pad)}#test{align-self:center}.tools{margin-top:-8px}#result{max-width:440px;margin:auto}}
+@media(min-width:740px) and (orientation:landscape) and (max-height:445px){
+  body{padding-block:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-bottom))}
+  header{margin-bottom:6px;min-height:26px}
+  #panel{padding-block:14px}
+  label,label[for=nets]{margin:6px 0 4px}
+  #save{min-height:48px;margin-top:12px}#cancel{margin-top:1px}
+}
+</style></head><body>
+<main>
+<header><span class="brand">ByProduct Lab</span>
+<span id="mode"><svg viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M9 16a5 5 0 0 1 6 0M12 20h.01"/></svg>Direct Wi-Fi</span></header>
+<section id="panel">
+<div id="test">
+<h1>Steam Funnel</h1>
+<p id="hint" role="status">Reading the funnel…</p>
+<div class="line"><button class="toggle" id="lightSwitch" role="switch" aria-checked="false" disabled><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>Light</button><output for="light">-</output></div>
+<input type="range" id="light" min="0" max="100" value="0" aria-label="Light brightness" disabled>
+<div class="line"><button class="toggle" id="mistSwitch" role="switch" aria-checked="false" disabled><svg viewBox="0 0 24 24"><path d="M5 21C-2 14 11 12 5 5M12 21C5 14 18 10 12 3M19 21C12 14 25 12 19 5"/></svg>Mist</button><output for="mist">-</output></div>
+<input type="range" id="mist" min="0" max="100" value="0" aria-label="Mist level" disabled>
+<p id="water" role="status">Wet the wick before testing mist.</p>
+</div>
+<form id="wifi" method="post" action="/join" autocomplete="off">
+<div class="tools"><h2>Connect to Wi-Fi</h2><button type="button" id="refresh"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8.5 8.5 0 1 0-.8 6M20 4v6h-6"/></svg><span id="scan-label">Rescan</span></button></div>
+<p id="issue" role="alert"></p>
+<label for="nets">Network · 2.4 GHz</label>
+<div class="picker">
+<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 8a17 17 0 0 1 22 0M4.5 12a12 12 0 0 1 15 0M8 16a7 7 0 0 1 8 0"/><circle cx="12" cy="20" r="1.5" fill="currentColor" stroke="none"/></svg>
+<select id="nets" required aria-describedby="scan-note"><option value="">Scanning…</option><option value="manual">Enter network name</option></select>
+<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>
+</div>
+<p id="scan-note" role="status"></p>
+<input id="manual" aria-label="Network name" placeholder="Network name" maxlength="32" autocapitalize="none" spellcheck="false" autocorrect="off" hidden>
+<label for="pass">Wi-Fi password</label>
+<div class="input"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 15v2"/></svg><input id="pass" type="password" required minlength="8" maxlength="63" autocomplete="new-password" autocapitalize="none" spellcheck="false" autocorrect="off"><button id="reveal" type="button" aria-controls="pass" aria-label="Show password">Show</button></div>
+<button id="save" disabled>Save &amp; connect</button>
+<button type="button" id="cancel">Finish without saving</button>
+</form></section>
+<section id="result" hidden aria-live="polite"><h1 id="endTitle">Joining Wi-Fi…</h1><p id="endText"></p><p id="again">If Steam-Funnel-C6 returns in 20 seconds, rejoin it and check your password.</p><a class="next" href="https://steam-funnel.vercel.app/" rel="noreferrer">Open controller</a></section>
+</main>
+<script>
+const demo=location.hostname!=='192.168.4.1';
+const $=id=>document.getElementById(id);
+const names=['mist','light'], last={mist:30,light:65};
+const faults={'check-wick':'Refill the cup and reseat the wet wick.','check-disc':'Check the disc and its plug.','high-current':'Power down and check the disc.',battery:'Low battery. Connect USB power.','water-stop':'Mist stopped after two minutes of low readings. Check the wick and water.'};
+let nonce='', state=null, busy=false, closing=false, alive=false, retryTimer, touch=false;
+let queued={}, timer, choices=[];
+const fake={revision:1,mist:0,light:0,notice:'ready'};
+if(demo){
+  $('mode').textContent='Setup preview';
+  $('pass').placeholder='Use a sample password';
+  document.querySelector('.next').href=location.protocol==='file:'?'Steam-Funnel-Preview.html':'/';
+}
+function paint(name,n){
+  const el=$(name);
+  el.value=n;el.style.setProperty('--pos',n+'%');el.setAttribute('aria-valuetext',n+' percent');
+  $(name+'Switch').setAttribute('aria-checked',String(n>0));
+  document.querySelector('output[for='+name+']').textContent=n+'%';
+}
+function render(){
+  for(const k of names){
+    $(k).disabled=$(k+'Switch').disabled=!alive||closing;
+    if(state) paint(k,queued[k]??state[k]);
+    if(state?.[k])last[k]=state[k];
+  }
+  const running=state?.mist>0||queued.mist>0;
+  const low=state?.notice==='water-low';
+  $('water').textContent=!alive&&running?'If mist is still running, tap the kit button once to stop both outputs.':
+    low?'Check water now. Mist stops in '+state.lowSeconds+' s if readings stay low.':
+    faults[state?.notice]||(running?'Mist continues offline. Stay nearby and stop mist before connecting.':'Wet the wick before testing mist.');
+  $('water').classList.toggle('error',!!faults[state?.notice]||low||(!alive&&running));
+  $('save').disabled=!alive||closing||running||Object.keys(queued).length>0;
+  $('cancel').disabled=closing||!alive;
+  $('cancel').textContent=running?'Stop mist & finish without saving':'Finish without saving';
+  $('hint').textContent=!alive?'Rejoin Steam-Funnel-C6 to continue.':demo?'Preview only. Try the sliders and sample Wi-Fi.':'Test now without internet.';
+}
+async function api(route,fields={}){
+  if(demo){
+    await new Promise(r=>setTimeout(r,90));
+    if(route==='scan')return ['Studio Wi-Fi','Workshop','Guest'];
+    if(route==='info')return {nonce:'preview'};
+    if(fields.set){
+      const [name,val]=fields.set.split(' ');
+      fake[name]=+val;fake.revision++;
+    }
+    return {...fake};
+  }
+  const res=await fetch('/'+route,{method:route==='info'?'GET':'POST',cache:'no-store',
+    body:route==='info'?undefined:new URLSearchParams({nonce,...fields}),signal:AbortSignal.timeout(5000)});
+  if(res.status===202)return null;
+  const data=await res.json();
+  if(!res.ok && !(route==='state'&&res.status===409&&data.revision))throw Error(String(res.status));
+  if(res.status===409)data.conflict=true;
+  return data;
+}
+async function sync(){
+  if(busy||closing||document.hidden)return;
+  busy=true;
+  let sending;
+  try{
+    if(!nonce){
+      const info=await api('info');nonce=info.nonce;
+      if(info.retry)$('issue').textContent='Couldn’t join. Check the network and password, then try again.';
+      scan();
+    }
+    const name=Object.keys(queued)[0];
+    const payload={revision:state?.revision||0,touch:touch?1:0};
+    touch=false;
+    if(name){sending=queued[name];payload.set=name+' '+sending}
+    const prev=state;
+    state=await api('state',payload);
+    alive=true;
+    if(state.conflict || (prev && prev.revision!==state.revision && (prev.mist&&!state.mist || faults[state.notice]))) queued={};
+    if(name && queued[name]===sending)delete queued[name];
+  }catch{alive=false;queued={};nonce=''}
+  finally{
+    busy=false;render();clearTimeout(retryTimer);
+    retryTimer=setTimeout(sync,Object.keys(queued).length?60:1600);
+  }
+}
+function send(k,val,slow){
+  if(!alive||closing)return;
+  queued[k]=val;paint(k,val);$('save').disabled=true;
+  clearTimeout(timer);timer=setTimeout(sync,slow?150:0);
+}
+for(const k of names){
+  $(k).oninput=()=>send(k,+$(k).value,true);
+  $(k).onchange=()=>send(k,+$(k).value,false);
+  $(k+'Switch').onclick=()=>send(k,+$(k).value?0:last[k],false);
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)queued={};else sync()});
+$('nets').onchange=()=>{
+  $('manual').hidden=$('nets').value!=='manual';$('manual').required=!$('manual').hidden;
+  if(!$('manual').hidden)$('manual').focus();
+};
+async function scan(refresh=false){
+  if($('refresh').disabled)return;
+  $('refresh').disabled=true;$('scan-label').textContent='Scanning…';
+  $('scan-note').textContent='';
+  try{
+    let nets=await api('scan',{refresh:refresh?1:0});
+    for(let i=0;nets===null && i<9;i++){await new Promise(r=>setTimeout(r,500));nets=await api('scan')}
+    const prev=$('nets').value, selected=choices[+prev];
+    choices=[...new Set(nets||[])];
+    if(!choices.length)$('scan-note').textContent='No networks found. Type the name or rescan.';
+    $('nets').replaceChildren(new Option('Choose a network',''),...choices.map((n,i)=>new Option(n,i)),new Option('Enter network name','manual'));
+    if(prev==='manual'||!choices.length)$('nets').value='manual';
+    else if(prev && choices.includes(selected))$('nets').value=String(choices.indexOf(selected));
+    $('manual').hidden=$('nets').value!=='manual';$('manual').required=!$('manual').hidden;
+  }catch{
+    $('nets').options[0].text='Choose a network';
+    $('scan-note').textContent='Scan failed. Type the name or rescan.';
+    if(!choices.length){$('nets').value='manual';$('manual').hidden=false;$('manual').required=true}
+  }
+  finally{$('refresh').disabled=false;$('scan-label').textContent='Rescan'}
+}
+$('refresh').onclick=()=>scan(true);
+$('reveal').onclick=()=>{
+  const show=$('pass').type==='password';
+  $('pass').type=show?'text':'password';
+  $('reveal').textContent=show?'Hide':'Show';
+  $('reveal').setAttribute('aria-label',show?'Hide password':'Show password');
+};
+$('wifi').oninput=()=>{touch=true};
+async function finish(cancel){
+  if(closing||!alive||(!cancel&&($('save').disabled||busy&&Object.keys(queued).length)))return;
+  closing=true;queued={};render();
+  $('issue').textContent='';
+  if(!cancel)$('save').textContent='Connecting…';
+  const ssid=$('nets').value==='manual'?$('manual').value:choices[+$('nets').value];
+  try{
+    await api(cancel?'cancel':'join',cancel?{}:{ssid,pass:$('pass').value});
+    $('pass').value='';$('panel').hidden=true;$('result').hidden=false;
+    if(cancel){$('endTitle').textContent='Setup closed';$('again').hidden=true}
+    $('endText').textContent=cancel?'Your saved network is unchanged. The light keeps its setting.':demo?'This is a preview. No network was saved.':'Rejoin your usual Wi-Fi. Scan code 2 on the pairing card the first time. On a paired phone, open the controller.';
+    if(demo)$('again').hidden=true;
+    window.scrollTo(0,0);
+  }catch(e){
+    closing=false;$('save').textContent='Save & connect';
+    $('issue').textContent=e.message==='409'?'Stop mist first and try again.':e.message==='422'?'Check the network name and password length.':'Check your Wi-Fi connection. If setup closed, try the controller.';
+    render();sync();
+  }
+}
+$('wifi').onsubmit=e=>{e.preventDefault();finish(false)};
+$('cancel').onclick=()=>finish(true);
+sync();
+</script></body></html>

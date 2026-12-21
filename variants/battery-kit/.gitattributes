@@ -1,0 +1,7 @@
+# Keep embedded assets reproducible. Review the editable HTML, JS and SVG sources.
+controller/public/funnel.glb binary
+controller/tools/v2-meshes/*.stl binary
+controller/preview/*.html text eol=lf -diff linguist-generated=true
+firmware/SteamFunnel/PortalPage.h text eol=lf linguist-generated=true
+firmware/Steam-Funnel-Local/SteamFunnelLocal/LocalPage.h text eol=lf linguist-generated=true
+firmware/Steam-Funnel-Local/web/index.html text eol=lf linguist-generated=true

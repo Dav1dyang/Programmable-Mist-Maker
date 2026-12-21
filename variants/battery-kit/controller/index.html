@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#58c4e0">
+  <title>Steam Funnel · ByProduct Lab</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/fonts/young-serif.woff2" as="font" crossorigin>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://byproductlab.com/" target="_blank" rel="noopener noreferrer" aria-label="ByProduct Lab website, opens in a new tab">ByProduct Lab</a>
+    <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 14a9.2 9.2 0 0 1-10.8-11A9.2 9.2 0 1 0 20.9 14Z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+    </button>
+    <button id="link" aria-haspopup="dialog" title="Device connection">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8a16 16 0 0 1 20 0M5.5 12a10.5 10.5 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="20" r="1.35" fill="currentColor" stroke="none"/></svg>
+      <span>Connect</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+  </header>
+  <main>
+    <h1>Steam <br>Funnel</h1>
+    <section class="stage" aria-label="Interactive steam funnel">
+      <div class="scene">
+        <canvas aria-hidden="true"></canvas>
+        <div id="plume" role="slider" tabindex="0" aria-label="Mist strength" aria-orientation="vertical"
+          aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-describedby="instruction" hidden>
+          <span class="mist-bubble" aria-hidden="true"></span>
+        </div>
+        <div class="fallback" hidden aria-hidden="true"><div class="vapor"></div><div class="tower"></div><div class="base"></div></div>
+        <button class="part" id="vent" aria-label="Zoom in on the funnel opening" title="Tap to zoom · Drag vertically to adjust mist" aria-describedby="instruction" hidden></button>
+        <div class="part" id="bands" tabindex="0" role="slider" aria-label="Light intensity" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" aria-describedby="instruction" hidden><span class="light-glint" aria-hidden="true"></span></div>
+        <button class="part" id="model" aria-label="Toggle mist at the funnel base" title="Toggle mist" aria-pressed="true" hidden></button>
+        <div class="part" id="barrier" role="group" tabindex="0" aria-label="Barrier. Drag and release to toss, or use the arrow keys." title="Toss the barrier" hidden></div>
+      </div>
+      <div class="scene-tools">
+        <p id="instruction">Tap the top to zoom · Drag to move</p>
+        <button id="reset-view" title="Reset view and positions" aria-label="Reset view and positions" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 1.2 7"/></svg>
+        </button>
+      </div>
+    </section>
+    <section class="controls" aria-label="Controls">
+      <div id="welcome" hidden>
+        <h2>Pair your funnel</h2>
+        <p>Start with code 1 on your pairing card. Already on Wi-Fi? Scan code 2.</p>
+        <button id="guide" class="primary" aria-haspopup="dialog">Set up Wi-Fi</button>
+        <button id="demo-now" class="plain">Try the 3D preview</button>
+      </div>
+      <div id="outputs">
+        <div class="dock">
+          <button id="mist" role="switch" aria-checked="true">
+            <span class="name"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 29C-5 16 17 16 6 4M16 29C4 16 26 16 15 3M25 29C13 16 35 16 24 4"/></svg>Mist</span>
+            <span class="value"><span id="mistLevel">30%</span><span class="switch"></span></span>
+          </button>
+          <button id="light" role="switch" aria-checked="true">
+            <span class="name"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="7.7"/><path d="M16 1v4M16 27v4M1 16h4M27 16h4M5.4 5.4l2.9 2.9M23.7 23.7l2.9 2.9M5.4 26.6l2.9-2.9M23.7 8.3l2.9-2.9"/></svg>Light</span>
+            <span class="value"><span id="brightness">65%</span><span class="switch"></span></span>
+          </button>
+          <button type="button" id="timer" aria-haspopup="dialog" aria-controls="timer-dialog" hidden>
+            <span class="name"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="8.3"/><path d="M10 2h4m-2 0v3m6.3 2.8 1.9-1.9M12 13.5l3-4.2"/></svg>Timer</span>
+            <span class="value"><span id="timer-value">Off</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></span>
+          </button>
+        </div>
+      <button type="button" id="wick" aria-haspopup="dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12Z"/><path d="M8.5 14a3.5 3.5 0 0 0 3.5 3.5"/></svg>
+        <strong>Wick</strong><span id="wick-label"></span>
+        <span id="wick-value"></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </button>
+      </div>
+      <p id="notice" role="status"></p>
+    </section>
+  </main>
+  <dialog aria-labelledby="dialogTitle">
+    <div id="pair">
+      <button type="button" class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <h2 id="dialogTitle" tabindex="-1" autofocus>Connect your funnel</h2>
+      <p id="about"></p>
+      <ol id="steps" hidden>
+        <li><b>Join the funnel</b>Scan code 1 and join <strong>Steam-Funnel-C6</strong>. Stay connected without internet.</li>
+        <li><b>Test and connect</b>Try the sliders at <a href="http://192.168.4.1/" rel="noreferrer" target="_blank">192.168.4.1</a>. Stop mist, choose your 2.4 GHz Wi-Fi and tap <strong>Save &amp; connect</strong>.</li>
+        <li><b>Pair this phone</b>Rejoin your usual Wi-Fi and scan code 2. This browser will remember you for up to 90 days.</li>
+      </ol>
+      <details id="help" hidden>
+        <summary>Can’t find the setup network?</summary>
+        <p>Setup closes after 10 minutes of inactivity. Hold the kit button while pressing Reset on the XIAO, then release. The lamp will switch off when you reset.</p>
+      </details>
+      <p id="reading"></p>
+      <button id="water-menu" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12Z"/><path d="M8.5 14a3.5 3.5 0 0 0 3.5 3.5"/></svg>
+        <span>Calibrate water detection<small id="water-source"></small></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+      </button>
+      <section id="water-panel" hidden aria-label="Water detection">
+        <div id="wick-detail" hidden>
+          <div class="probe-line"><span id="probe-caption"></span><strong id="probe-value"></strong></div>
+          <div id="probe-scale" hidden>
+            <i aria-hidden="true"></i>
+            <input type="range" id="warning" aria-label="Warn below" aria-describedby="warning-help" min="130" step="1" hidden>
+          </div>
+          <div id="probe-note"></div>
+          <div id="warning-tools" hidden>
+            <span id="warning-help" role="status"></span>
+            <button type="button" id="warning-reset">Reset</button>
+          </div>
+        </div>
+        <dl id="wet-summary" hidden>
+          <div><dt>Warn below</dt><dd id="wet-limit"></dd></div>
+          <div><dt>Wet reference</dt><dd id="wet-value"></dd></div>
+        </dl>
+        <p id="water-copy"></p>
+        <div id="wet-track" hidden aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="water-status" role="status"></div>
+        <label id="wet-ready"><input type="checkbox" id="wet-confirm">The cup is full, the wick is soaked and the funnel is upright.</label>
+        <button type="button" class="primary" id="wet-action">Start calibration</button>
+        <button type="button" class="plain" id="wet-back">Back</button>
+      </section>
+      <button id="change-network" type="button" hidden>Change Wi-Fi</button>
+      <section id="network" hidden>
+        <p id="network-note"></p>
+        <ol id="switch-steps" hidden>
+          <li><b>Join Steam-Funnel-C6</b>Stay connected without internet. You can also scan code 1.</li>
+          <li><b>Choose the new Wi-Fi</b>Open <a href="http://192.168.4.1/" rel="noopener noreferrer" target="_blank">192.168.4.1</a>, pick a 2.4 GHz network and tap <strong>Save &amp; connect</strong>.</li>
+          <li><b>Return here</b>Rejoin your usual Wi-Fi. The funnel keeps its previous network if it can’t connect.</li>
+        </ol>
+        <button type="button" id="copy-pin" hidden>Copy setup password</button>
+        <button id="start-network" type="button" class="start-setup">Start Wi-Fi setup</button>
+      </section>
+
+      <p id="pairError" role="alert"></p>
+
+      <button id="try-demo" type="button" hidden>Try the 3D preview</button>
+      <button class="plain" id="disconnect" type="button" hidden>Forget this phone</button>
+      <div id="forget-check" hidden>
+        <p>You’ll need to scan code 2 to pair again. The funnel’s saved Wi-Fi won’t change.</p>
+        <button type="button" class="plain" id="confirm-forget">Forget this phone</button>
+        <button type="button" class="primary" id="keep-phone">Stay paired</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="timer-dialog" aria-labelledby="timer-heading">
+    <button type="button" class="close" id="timer-close" aria-label="Close timer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <h2 id="timer-heading">Mist timer</h2>
+    <p id="timing-description">Preview a repeating burst of mist.</p>
+    <div class="burst-line" aria-hidden="true"></div>
+    <div class="timer-fields">
+      <label>Mist for <select id="duration"></select></label>
+      <label>Repeat every <select id="interval"></select></label>
+      <label>Stop after <select id="session"></select></label>
+    </div>
+    <p id="schedule-summary" aria-live="polite"></p>
+    <label id="timer-ready" hidden><input type="checkbox" id="timer-check">The cup is full, the wick is wet and I’ll stay nearby.</label>
+    <button type="button" id="timer-start" class="primary">Start timer</button>
+    <button type="button" id="timer-stop" class="plain" hidden>Stop timer</button>
+  </dialog>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

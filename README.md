@@ -1,5 +1,7 @@
 # Programmable Mist Maker
 
+**[NYC Steam Funnel build and software](variants/battery-kit/STEAM-FUNNEL.md)** · [Nested C CAD and print files](variants/battery-kit/enclosure/nyc-steam-funnel/Nested-C/) · [Hosted controller](variants/battery-kit/controller/) · [Direct Wi-Fi](variants/battery-kit/firmware/Steam-Funnel-Local/)
+
 **Open-source, programmable ultrasonic mist maker kits** — by
 [shuang cai](https://shuangcai.cargo.site/) & [David Yang](https://davidyang.work/) at ByProduct Lab.
 

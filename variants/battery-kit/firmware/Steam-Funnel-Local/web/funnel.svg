@@ -1,0 +1,43 @@
+<svg viewBox="0 0 334 375" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="orange"><stop stop-color="#ff5716"/><stop offset=".17" stop-color="#ff7824"/><stop offset=".5" stop-color="#ef5008"/><stop offset=".86" stop-color="#ab3305"/><stop offset="1" stop-color="#df5410"/></linearGradient>
+<linearGradient id="glass"><stop stop-color="#d8c6a9"/><stop offset=".23" stop-color="#fff7de"/><stop offset=".75" stop-color="#f4ebda"/><stop offset="1" stop-color="#c4b6a3"/></linearGradient>
+<linearGradient id="lamp"><stop stop-color="#ffbc54"/><stop offset=".14" stop-color="#ffe89b"/><stop offset=".32" stop-color="#ffffc0"/><stop offset=".78" stop-color="#fffbbb"/><stop offset="1" stop-color="#ffcb71"/></linearGradient>
+<linearGradient id="vapor" x2="0" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="haze" x="-120%" y="-80%" width="340%" height="260%"><feGaussianBlur stdDeviation="2.7"/></filter>
+<mask id="dissolve"><rect width="334" height="90" fill="url(#vapor)"/></mask>
+<path id="band" d="M132 0c0 7 42 7 42 0v27c0 7-42 7-42 0Z"/>
+<g id="stack"><use href="#band" y="129"/><use href="#band" y="177"/><use href="#band" y="225"/><use href="#band" y="273"/></g>
+<pattern id="stripe" width="22" height="16" patternUnits="userSpaceOnUse" patternTransform="skewX(-34)"><rect width="22" height="16" fill="#fff"/><rect width="11" height="16" fill="#ff6118"/></pattern>
+</defs>
+<g fill="#002331" opacity=".56" filter="url(#blur)"><ellipse cx="121" cy="355" rx="86" ry="8"/><ellipse cx="237" cy="358" rx="54" ry="5"/></g>
+<g transform="translate(109 0)">
+<path d="M86 277l-4 78m1-63 6 59m-6-12 6-4m89-60-5 79m3-63 5 58m-7-11 6-4" fill="none" stroke="#a1aeb4" stroke-width="5"/>
+<path d="M85 276l-4 79m96-80-5 79" stroke="white" stroke-width="3.5"/>
+<path d="M76 278l109-3v13L76 291Z" fill="url(#stripe)"/>
+<path d="M76 290l109-3" stroke="#c2c9d0"/>
+</g>
+<g transform="translate(-31 0)">
+<path d="M120 307c-1 14-9 32-14 41v6c0 14 94 14 94 0v-6c-5-9-13-27-14-41Z" fill="#a83408"/>
+<path d="M120 307c-1 14-9 32-14 41 0 15 94 15 94 0-5-9-13-27-14-41Z" fill="url(#orange)"/>
+<path d="M107 347c0 14 92 14 92 0" fill="none" stroke="#f87326" stroke-width="2"/>
+<ellipse cx="153" cy="310" rx="34" ry="7" fill="#be400b"/>
+<ellipse cx="153" cy="307" rx="34" ry="7" fill="#ff7b25"/>
+<path d="M132 84v220c0 10 42 10 42 0V84Z" fill="url(#orange)"/>
+<use href="#stack" fill="url(#glass)"/>
+<g id="lit"><use href="#stack" fill="#ffe48c" filter="url(#blur)"/><use href="#stack" fill="url(#lamp)"/></g>
+<path d="M132 94c0 7 42 7 42 0" fill="none" stroke="#803413" opacity=".3"/>
+<path d="M142 106h10v7h-10zm1 217h12v7h-12z" fill="#ce4006" stroke="#963506"/>
+<ellipse cx="153" cy="84" rx="21" ry="5.5" fill="#ff8129"/>
+<ellipse cx="151" cy="84" rx="6.5" ry="2.7" fill="#e44b0e"/>
+<ellipse cx="151" cy="85" rx="5" ry="1.8" fill="#742300"/>
+<g mask="url(#dissolve)"><g id="plume" filter="url(#haze)">
+<path d="M151 85C152 56 121 63 145 39S175 22 155 4" stroke-width="8" opacity=".73"/>
+<path d="M152 86C152 68 176 58 155 40S126 23 164 5" stroke-width="10" opacity=".5"/>
+<path d="M150 84C157 56 139 59 160 31S122 26 130 5" stroke-width="4"/>
+</g></g>
+<rect class="grip" id="top" x="104" y="8" width="98" height="115"/>
+<rect class="grip" id="bands" x="117" y="125" width="72" height="181"/>
+</g>
+</svg>
