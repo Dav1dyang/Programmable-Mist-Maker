@@ -1,0 +1,1458 @@
+{
+ "C-Button-PETG.3mf": {
+  "plates": [
+   "01 White - tray and button",
+   "02 Orange - matching skirt"
+  ],
+  "objects": [
+   2,
+   1
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 13,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   22.76,
+   3.8,
+   35.599998
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 34.25,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 5.85
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 44.865474700927734,
+     "Bridge": 3.8798470497131348,
+     "Custom": 450.3297119140625,
+     "Flush": 29.0,
+     "Gap infill": 2.0212490558624268,
+     "Inner wall": 460.3747253417969,
+     "Internal solid infill": 312.227294921875,
+     "Outer wall": 476.198974609375,
+     "Overhang wall": 0.5110505819320679,
+     "Sparse infill": 14.335208892822266,
+     "Top surface": 43.7252082824707,
+     "Travel": 232.72927856445312,
+     "Undefined": 217.2999267578125
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 56.23,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 16.52
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 49.958160400390625,
+     "Custom": 450.3993225097656,
+     "Flush": 29.0,
+     "Gap infill": 4.102407455444336,
+     "Inner wall": 769.8112182617188,
+     "Internal solid infill": 252.74557495117188,
+     "Outer wall": 1339.1143798828125,
+     "Overhang wall": 9.81857967376709,
+     "Top surface": 59.268348693847656,
+     "Travel": 425.2970886230469,
+     "Undefined": 409.8123474121094
+    }
+   }
+  ],
+  "sha256": "3322540761eddb3674bda8da2be45b9c9cb44cb3b4b32d9d326114f013581fa3"
+ },
+ "C-Button-PLA.3mf": {
+  "plates": [
+   "01 White - tray and button",
+   "02 Orange - matching skirt"
+  ],
+  "objects": [
+   2,
+   1
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 13,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   22.76,
+   3.8,
+   35.599998
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 28.85,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 5.93
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 44.865474700927734,
+     "Bridge": 3.8798470497131348,
+     "Custom": 450.3297119140625,
+     "Flush": 29.0,
+     "Gap infill": 1.9503389596939087,
+     "Inner wall": 322.4137878417969,
+     "Internal solid infill": 290.698974609375,
+     "Outer wall": 317.5807189941406,
+     "Overhang wall": 0.5110505819320679,
+     "Sparse infill": 14.100924491882324,
+     "Top surface": 41.68699264526367,
+     "Travel": 229.65280151367188,
+     "Undefined": 214.22344970703125
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 52.99,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 16.76
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 49.958160400390625,
+     "Custom": 450.3993225097656,
+     "Flush": 29.0,
+     "Gap infill": 4.102407455444336,
+     "Inner wall": 613.72021484375,
+     "Internal solid infill": 251.73660278320312,
+     "Outer wall": 1302.4500732421875,
+     "Overhang wall": 9.81857967376709,
+     "Top surface": 62.268348693847656,
+     "Travel": 421.48541259765625,
+     "Undefined": 406.00067138671875
+    }
+   }
+  ],
+  "sha256": "b543eb058e7fde0361fd079cea667a70492b479317118456247fa5a0c9c6abb3"
+ },
+ "Nested-C-Full-PETG.3mf": {
+  "plates": [
+   "01 White - tank and lamp",
+   "02 Stripes - tower and rail",
+   "03 Orange - base and head"
+  ],
+  "objects": [
+   9,
+   2,
+   3
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 73,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 14,
+  "objects_manifold": 14,
+  "heights": [
+   175.639999,
+   179.559998,
+   17.5,
+   3.0,
+   1.6,
+   3.96,
+   3.96,
+   22.76,
+   3.8,
+   184.399994,
+   4.400001,
+   22.700001,
+   35.599998,
+   28.4
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 229.16,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 51.8
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 138.37213134765625,
+     "Bridge": 23.84433364868164,
+     "Brim": 36.90367889404297,
+     "Custom": 447.31146240234375,
+     "Flush": 29.0,
+     "Gap infill": 13.376883506774902,
+     "Inner wall": 5259.57275390625,
+     "Internal solid infill": 686.8630981445312,
+     "Outer wall": 5070.8857421875,
+     "Overhang wall": 3.362233877182007,
+     "Sparse infill": 156.02996826171875,
+     "Top surface": 202.906494140625,
+     "Travel": 1693.1297607421875,
+     "Undefined": 1680.7021484375
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 210.44,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 27.63,
+     "2": 34.55
+    },
+    "changes": 11,
+    "features": {
+     "Bottom surface": 67.9299087524414,
+     "Bridge": 169.2488555908203,
+     "Brim": 36.576168060302734,
+     "Custom": 446.9906005859375,
+     "Flush": 979.119384765625,
+     "Gap infill": 1.608277440071106,
+     "Inner wall": 2292.62060546875,
+     "Internal solid infill": 430.1640319824219,
+     "Outer wall": 4251.92138671875,
+     "Overhang wall": 2.893745183944702,
+     "Prime tower": 2206.1376953125,
+     "Sparse infill": 55.455387115478516,
+     "Top surface": 97.47315979003906,
+     "Travel": 1599.861328125,
+     "Undefined": 1587.99755859375
+    }
+   },
+   {
+    "id": 3,
+    "minutes": 112.39,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 41.8
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 162.0632781982422,
+     "Bridge": 453.6647644042969,
+     "Brim": 17.562088012695312,
+     "Custom": 450.5240783691406,
+     "Flush": 29.0,
+     "Gap infill": 12.215677261352539,
+     "Inner wall": 1140.8406982421875,
+     "Internal solid infill": 1254.6024169921875,
+     "Outer wall": 2041.6971435546875,
+     "Overhang wall": 37.98400115966797,
+     "Sparse infill": 149.4130401611328,
+     "Top surface": 193.84051513671875,
+     "Travel": 815.4437255859375,
+     "Undefined": 799.727294921875
+    }
+   }
+  ],
+  "sha256": "469a96a9648daf95adde46f04e98fcc2e360753b52587dfe205036566bdf26c0"
+ },
+ "Nested-C-Full-PLA.3mf": {
+  "plates": [
+   "01 White - tank and lamp",
+   "02 Stripes - tower and rail",
+   "03 Orange - base and head"
+  ],
+  "objects": [
+   9,
+   2,
+   3
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 73,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 14,
+  "objects_manifold": 14,
+  "heights": [
+   175.639999,
+   179.559998,
+   17.5,
+   3.0,
+   1.6,
+   3.96,
+   3.96,
+   22.76,
+   3.8,
+   184.399994,
+   4.400001,
+   22.700001,
+   35.599998,
+   28.4
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 164.93,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 52.59
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 138.37213134765625,
+     "Bridge": 23.84433364868164,
+     "Brim": 36.90367889404297,
+     "Custom": 447.31146240234375,
+     "Flush": 29.0,
+     "Gap infill": 10.17750358581543,
+     "Inner wall": 3108.356689453125,
+     "Internal solid infill": 665.4653930664062,
+     "Outer wall": 3416.466796875,
+     "Overhang wall": 3.362233877182007,
+     "Sparse infill": 151.57435607910156,
+     "Top surface": 205.4676971435547,
+     "Travel": 1671.758056640625,
+     "Undefined": 1659.3304443359375
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 152.43,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 27.71,
+     "2": 34.64
+    },
+    "changes": 11,
+    "features": {
+     "Bottom surface": 67.9299087524414,
+     "Bridge": 166.61251831054688,
+     "Brim": 36.576168060302734,
+     "Custom": 446.9906005859375,
+     "Flush": 979.119384765625,
+     "Gap infill": 1.6101104021072388,
+     "Inner wall": 936.0501098632812,
+     "Internal solid infill": 423.9197998046875,
+     "Outer wall": 2145.410400390625,
+     "Overhang wall": 2.893745183944702,
+     "Prime tower": 2206.1376953125,
+     "Sparse infill": 54.21720504760742,
+     "Top surface": 97.47315979003906,
+     "Travel": 1592.681884765625,
+     "Undefined": 1580.818115234375
+    }
+   },
+   {
+    "id": 3,
+    "minutes": 110.38,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 42.44
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 162.0632781982422,
+     "Bridge": 453.3166809082031,
+     "Brim": 17.562088012695312,
+     "Custom": 450.5240783691406,
+     "Flush": 29.0,
+     "Gap infill": 9.043749809265137,
+     "Inner wall": 1073.322998046875,
+     "Internal solid infill": 1245.0250244140625,
+     "Outer wall": 2022.903076171875,
+     "Overhang wall": 37.98400115966797,
+     "Sparse infill": 139.8858642578125,
+     "Top surface": 196.66943359375,
+     "Travel": 801.0118408203125,
+     "Undefined": 785.29541015625
+    }
+   }
+  ],
+  "sha256": "4c980ea177a3d91c09aa5b3a05a6d30c7e54b63c2362dea552de75b159a4f517"
+ },
+ "Nested-C-Short-PETG.3mf": {
+  "plates": [
+   "01 White - tank and lamp",
+   "02 Stripes - tower and rail",
+   "03 Orange - base and head"
+  ],
+  "objects": [
+   9,
+   2,
+   3
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 69,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 14,
+  "objects_manifold": 14,
+  "heights": [
+   135.639999,
+   139.559998,
+   17.5,
+   3.0,
+   1.6,
+   3.96,
+   3.96,
+   22.76,
+   3.8,
+   144.399994,
+   4.400001,
+   22.700001,
+   35.599998,
+   28.4
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 192.84,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 45.23
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 133.03367614746094,
+     "Bridge": 23.84433364868164,
+     "Brim": 36.98786163330078,
+     "Custom": 450.2724914550781,
+     "Flush": 29.0,
+     "Gap infill": 10.324067115783691,
+     "Inner wall": 4272.58837890625,
+     "Internal solid infill": 680.6652221679688,
+     "Outer wall": 4097.89013671875,
+     "Overhang wall": 3.362233877182007,
+     "Sparse infill": 155.81800842285156,
+     "Top surface": 195.66830444335938,
+     "Travel": 1495.8148193359375,
+     "Undefined": 1480.42724609375
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 172.04,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 21.01,
+     "2": 28.07
+    },
+    "changes": 9,
+    "features": {
+     "Bottom surface": 67.9299087524414,
+     "Bridge": 169.2488555908203,
+     "Brim": 36.576168060302734,
+     "Custom": 450.5751647949219,
+     "Flush": 804.7191772460938,
+     "Gap infill": 1.608277440071106,
+     "Inner wall": 1883.1807861328125,
+     "Internal solid infill": 430.1640319824219,
+     "Outer wall": 3453.04833984375,
+     "Overhang wall": 3.1188576221466064,
+     "Prime tower": 1567.8704833984375,
+     "Sparse infill": 55.45539093017578,
+     "Top surface": 97.47312927246094,
+     "Travel": 1317.0950927734375,
+     "Undefined": 1301.6424560546875
+    }
+   },
+   {
+    "id": 3,
+    "minutes": 112.39,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 41.8
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 162.0632781982422,
+     "Bridge": 453.6647644042969,
+     "Brim": 17.562088012695312,
+     "Custom": 450.5240783691406,
+     "Flush": 29.0,
+     "Gap infill": 12.215677261352539,
+     "Inner wall": 1140.8406982421875,
+     "Internal solid infill": 1254.6024169921875,
+     "Outer wall": 2041.6971435546875,
+     "Overhang wall": 37.98400115966797,
+     "Sparse infill": 149.4130401611328,
+     "Top surface": 193.84051513671875,
+     "Travel": 815.4437255859375,
+     "Undefined": 799.727294921875
+    }
+   }
+  ],
+  "sha256": "1a72d50075f01d812dee77dc8e434b9f163a8f436f5e24650fe3dab1dbaaf9b0"
+ },
+ "Nested-C-Short-PLA.3mf": {
+  "plates": [
+   "01 White - tank and lamp",
+   "02 Stripes - tower and rail",
+   "03 Orange - base and head"
+  ],
+  "objects": [
+   9,
+   2,
+   3
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 69,
+  "filaments": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 14,
+  "objects_manifold": 14,
+  "heights": [
+   135.639999,
+   139.559998,
+   17.5,
+   3.0,
+   1.6,
+   3.96,
+   3.96,
+   22.76,
+   3.8,
+   144.399994,
+   4.400001,
+   22.700001,
+   35.599998,
+   28.4
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 145.74,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 45.91
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 133.03367614746094,
+     "Bridge": 23.84433364868164,
+     "Brim": 36.98786163330078,
+     "Custom": 450.2724914550781,
+     "Flush": 29.0,
+     "Gap infill": 13.120888710021973,
+     "Inner wall": 2664.528076171875,
+     "Internal solid infill": 659.677001953125,
+     "Outer wall": 2927.41015625,
+     "Overhang wall": 3.362233877182007,
+     "Sparse infill": 151.27593994140625,
+     "Top surface": 195.23670959472656,
+     "Travel": 1471.7012939453125,
+     "Undefined": 1456.313720703125
+    }
+   },
+   {
+    "id": 2,
+    "minutes": 125.03,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 21.1,
+     "2": 28.17
+    },
+    "changes": 9,
+    "features": {
+     "Bottom surface": 67.9299087524414,
+     "Bridge": 166.61251831054688,
+     "Brim": 36.576168060302734,
+     "Custom": 450.5751647949219,
+     "Flush": 804.7191772460938,
+     "Gap infill": 1.6101104021072388,
+     "Inner wall": 807.8305053710938,
+     "Internal solid infill": 423.9197998046875,
+     "Outer wall": 1724.69140625,
+     "Overhang wall": 3.1188576221466064,
+     "Prime tower": 1567.8704833984375,
+     "Sparse infill": 54.21720886230469,
+     "Top surface": 97.47312927246094,
+     "Travel": 1309.9146728515625,
+     "Undefined": 1294.4620361328125
+    }
+   },
+   {
+    "id": 3,
+    "minutes": 110.38,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 42.44
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 162.0632781982422,
+     "Bridge": 453.3166809082031,
+     "Brim": 17.562088012695312,
+     "Custom": 450.5240783691406,
+     "Flush": 29.0,
+     "Gap infill": 9.043749809265137,
+     "Inner wall": 1073.322998046875,
+     "Internal solid infill": 1245.0250244140625,
+     "Outer wall": 2022.903076171875,
+     "Overhang wall": 37.98400115966797,
+     "Sparse infill": 139.8858642578125,
+     "Top surface": 196.66943359375,
+     "Travel": 801.0118408203125,
+     "Undefined": 785.29541015625
+    }
+   }
+  ],
+  "sha256": "3fa8e3810c238c66e32bd6a61dee33b7bf55f01be6721c426e40c081eb50f134"
+ },
+ "One-Band-Full-PETG.3mf": {
+  "plates": [
+   "Test one band - thin to thick"
+  ],
+  "objects": [
+   3
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 33,
+  "filaments": [
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   35.0,
+   35.0,
+   35.0
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 58.84,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 9.16,
+     "2": 14.0
+    },
+    "changes": 3,
+    "features": {
+     "Custom": 450.4433898925781,
+     "Flush": 281.5186767578125,
+     "Gap infill": 6.614245891571045,
+     "Inner wall": 489.8458557128906,
+     "Internal solid infill": 63.2866096496582,
+     "Outer wall": 1136.95068359375,
+     "Prime tower": 441.3085021972656,
+     "Top surface": 64.81331634521484,
+     "Travel": 610.7369384765625,
+     "Undefined": 595.4119262695312
+    }
+   }
+  ],
+  "sha256": "b0a4ec3f03cade131945bbd84115f07ae82e0d3792d946f4a5198be15ee8a2a9"
+ },
+ "One-Band-Full-PLA.3mf": {
+  "plates": [
+   "Test one band - thin to thick"
+  ],
+  "objects": [
+   3
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 33,
+  "filaments": [
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   35.0,
+   35.0,
+   35.0
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 58.49,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 9.24,
+     "2": 14.11
+    },
+    "changes": 3,
+    "features": {
+     "Custom": 450.4433898925781,
+     "Flush": 281.5186767578125,
+     "Gap infill": 6.614245891571045,
+     "Inner wall": 472.8731689453125,
+     "Internal solid infill": 61.23646545410156,
+     "Outer wall": 1136.95068359375,
+     "Prime tower": 441.3085021972656,
+     "Top surface": 64.81331634521484,
+     "Travel": 609.0195922851562,
+     "Undefined": 593.694580078125
+    }
+   }
+  ],
+  "sha256": "c56b366e0a72c9c4049dbcf49aaadcbb346eab311ce91d227c303ced7d1ef368"
+ },
+ "One-Band-Short-PETG.3mf": {
+  "plates": [
+   "Test one band - thin to thick"
+  ],
+  "objects": [
+   3
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 33,
+  "filaments": [
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   31.6,
+   31.6,
+   31.6
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 55.21,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 7.72,
+     "2": 13.5
+    },
+    "changes": 3,
+    "features": {
+     "Custom": 450.5228576660156,
+     "Flush": 281.5186767578125,
+     "Gap infill": 6.749421119689941,
+     "Inner wall": 461.1374816894531,
+     "Internal solid infill": 63.2860107421875,
+     "Outer wall": 1032.684326171875,
+     "Prime tower": 401.36749267578125,
+     "Top surface": 61.78274917602539,
+     "Travel": 568.8564453125,
+     "Undefined": 553.4519653320312
+    }
+   }
+  ],
+  "sha256": "06e39764b713d52321aed0c57893f123e9ca939885bfeb8544901ef6a327b0a3"
+ },
+ "One-Band-Short-PLA.3mf": {
+  "plates": [
+   "Test one band - thin to thick"
+  ],
+  "objects": [
+   3
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 33,
+  "filaments": [
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "1",
+    "2",
+    "1"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 3,
+  "objects_manifold": 3,
+  "heights": [
+   31.6,
+   31.6,
+   31.6
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 54.86,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "1": 7.79,
+     "2": 13.6
+    },
+    "changes": 3,
+    "features": {
+     "Custom": 450.5228576660156,
+     "Flush": 281.5186767578125,
+     "Gap infill": 6.749421119689941,
+     "Inner wall": 443.7952575683594,
+     "Internal solid infill": 61.23586654663086,
+     "Outer wall": 1032.684326171875,
+     "Prime tower": 401.36749267578125,
+     "Top surface": 61.78274917602539,
+     "Travel": 567.1392211914062,
+     "Undefined": 551.7347412109375
+    }
+   }
+  ],
+  "sha256": "11df546f8da87b553d0c15597e2836048ad1e12cf29a7116269835e1e817af91"
+ },
+ "B-Rehearsal-PETG.3mf": {
+  "plates": [
+   "01 Dry handling - no power or water"
+  ],
+  "objects": [
+   9
+  ],
+  "materials": [
+   "Bambu PETG HF @BBL X1C",
+   "Bambu PETG HF @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 30,
+  "filaments": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 9,
+  "objects_manifold": 9,
+  "heights": [
+   32.200001,
+   25.74,
+   28.4,
+   3.0,
+   17.5,
+   13.6,
+   23.0,
+   23.0,
+   23.0
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 93.75,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 33.74
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 54.09253692626953,
+     "Bridge": 69.17279052734375,
+     "Brim": 17.607872009277344,
+     "Custom": 450.4806213378906,
+     "Flush": 29.0,
+     "Gap infill": 8.840190887451172,
+     "Inner wall": 1503.896240234375,
+     "Internal solid infill": 358.8267517089844,
+     "Outer wall": 2051.02099609375,
+     "Overhang wall": 8.77010726928711,
+     "Sparse infill": 116.5322036743164,
+     "Top surface": 113.81369018554688,
+     "Travel": 858.50732421875,
+     "Undefined": 843.0504150390625
+    }
+   }
+  ],
+  "sha256": "158019dcb181db859c23e1f3d82c78da9329c6536845dedb4091b985f49af222"
+ },
+ "B-Rehearsal-PLA.3mf": {
+  "plates": [
+   "01 Dry handling - no power or water"
+  ],
+  "objects": [
+   9
+  ],
+  "materials": [
+   "Bambu PLA Basic @BBL X1C",
+   "Bambu PLA Basic @BBL X1C"
+  ],
+  "palette": [
+   "#FF6C26",
+   "#F0EBDF"
+  ],
+  "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "checkedLabels": 30,
+  "filaments": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "2",
+    "2"
+   ]
+  ],
+  "pauses": [],
+  "stl_count": 9,
+  "objects_manifold": 9,
+  "heights": [
+   32.200001,
+   25.74,
+   28.4,
+   3.0,
+   17.5,
+   13.6,
+   23.0,
+   23.0,
+   23.0
+  ],
+  "checks": [
+   {
+    "id": 1,
+    "minutes": 90.4,
+    "warnings": "",
+    "support": false,
+    "grams": {
+     "2": 34.25
+    },
+    "changes": 0,
+    "features": {
+     "Bottom surface": 54.09253692626953,
+     "Bridge": 68.8246078491211,
+     "Brim": 17.607872009277344,
+     "Custom": 450.4806213378906,
+     "Flush": 29.0,
+     "Gap infill": 8.66701602935791,
+     "Inner wall": 1453.318359375,
+     "Internal solid infill": 350.4599304199219,
+     "Outer wall": 1932.0267333984375,
+     "Overhang wall": 8.77010726928711,
+     "Sparse infill": 107.61034393310547,
+     "Top surface": 113.5828857421875,
+     "Travel": 845.2869262695312,
+     "Undefined": 829.8300170898438
+    }
+   }
+  ],
+  "sha256": "3ab7a092698fb5b480c95d607337c7373ab170d883116506c640f8204cad3026"
+ }
+}

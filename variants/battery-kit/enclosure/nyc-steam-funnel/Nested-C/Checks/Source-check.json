@@ -1,0 +1,34 @@
+{
+ "Nested-C-Full-PETG.3mf": {
+  "entries": 20,
+  "differences": []
+ },
+ "Nested-C-Short-PLA.3mf": {
+  "entries": 20,
+  "differences": []
+ },
+ "Nested-C-Full-PLA.3mf": {
+  "entries": 20,
+  "differences": []
+ },
+ "Nested-C-Short-PETG.3mf": {
+  "entries": 20,
+  "differences": []
+ },
+ "C-Button-PLA.3mf": {
+  "entries": 15,
+  "differences": []
+ },
+ "C-Button-PETG.3mf": {
+  "entries": 15,
+  "differences": []
+ },
+ "B-Rehearsal-PLA.3mf": {
+  "entries": 10,
+  "differences": []
+ },
+ "B-Rehearsal-PETG.3mf": {
+  "entries": 10,
+  "differences": []
+ }
+}

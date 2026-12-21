@@ -1,0 +1,110 @@
+{
+ "wick_length": 137.8,
+ "trial_free_length": 138.2,
+ "trial_tip": 5.2,
+ "lip_height": 134.1,
+ "overall_height": 135.64,
+ "upper_bound_at_5_6_freeboard": 11.412535191769987,
+ "target": 11.0,
+ "installed_freeboard": 7.921654292950507,
+ "mark_from_rim_empty": 19.19363991724518,
+ "residual": 0.05566912291875436,
+ "breach_space_to_level": 14.09852539732297,
+ "draw_lift": {
+  "29.4": 3.026,
+  "43.9": 6.021,
+  "60": 7.058,
+  "80": 8.057,
+  "100": 9.056,
+  "120": 10.055,
+  "137.8": 10.944,
+  "150": 10.944,
+  "177.8": 10.944
+ },
+ "pairs": {
+  "Catch / Tower": [
+   0,
+   0.0
+  ],
+  "Tank / Tower": [
+   0,
+   1.383901
+  ],
+  "Tank / Catch": [
+   0,
+   0.0
+  ],
+  "Cotton / Tower": [
+   0,
+   9.97
+  ],
+  "Cotton / Catch": [
+   0,
+   2.42
+  ],
+  "Cotton / Tank": [
+   0,
+   0.52
+  ],
+  "Guide / Tower": [
+   0,
+   2.67
+  ],
+  "Guide / Catch": [
+   0,
+   1.949984
+  ],
+  "Guide / Tank": [
+   0,
+   0.0
+  ],
+  "Guide / Cotton": [
+   1.346654,
+   0.0
+  ],
+  "Ring / Tower": [
+   0,
+   2.939355
+  ],
+  "Ring / Catch": [
+   0.0,
+   3.910546
+  ],
+  "Ring / Tank": [
+   0.0,
+   0.4
+  ],
+  "Ring / Cotton": [
+   0,
+   1.63
+  ],
+  "Ring / Guide": [
+   0.0,
+   1.6
+  ],
+  "Dish / Tower": [
+   0,
+   0.0
+  ],
+  "Dish / Catch": [
+   0,
+   0.472969
+  ],
+  "Dish / Tank": [
+   0,
+   0.435286
+  ],
+  "Dish / Cotton": [
+   0,
+   2.162259
+  ],
+  "Dish / Guide": [
+   0,
+   0.58
+  ],
+  "Dish / Ring": [
+   0,
+   0.0
+  ]
+ }
+}

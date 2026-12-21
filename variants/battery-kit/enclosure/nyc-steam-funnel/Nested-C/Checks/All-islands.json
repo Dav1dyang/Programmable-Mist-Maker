@@ -1,0 +1,226 @@
+{
+ "B-Rehearsal-PETG plate_1.gcode": {
+  "layers": {
+   "159": 115,
+   "158": 115,
+   "157": 115,
+   "154": 15,
+   "155": 88,
+   "156": 68,
+   "153": 142,
+   "152": 129,
+   "151": 161
+  },
+  "islands": 1567,
+  "floating": []
+ },
+ "B-Rehearsal-PLA plate_1.gcode": {
+  "layers": {
+   "159": 115,
+   "158": 115,
+   "157": 115,
+   "154": 15,
+   "155": 88,
+   "156": 68,
+   "153": 142,
+   "152": 129,
+   "151": 161
+  },
+  "islands": 1567,
+  "floating": []
+ },
+ "C-Button-PETG plate_1.gcode": {
+  "layers": {
+   "152": 19,
+   "151": 114
+  },
+  "islands": 526,
+  "floating": []
+ },
+ "C-Button-PETG plate_2.gcode": {
+  "layers": {
+   "153": 178
+  },
+  "islands": 1266,
+  "floating": []
+ },
+ "C-Button-PLA plate_1.gcode": {
+  "layers": {
+   "152": 19,
+   "151": 114
+  },
+  "islands": 526,
+  "floating": []
+ },
+ "C-Button-PLA plate_2.gcode": {
+  "layers": {
+   "153": 178
+  },
+  "islands": 1266,
+  "floating": []
+ },
+ "Nested-C-Full-PETG plate_1.gcode": {
+  "layers": {
+   "155": 8,
+   "151": 878,
+   "153": 88,
+   "158": 114,
+   "159": 19,
+   "157": 20,
+   "156": 20,
+   "154": 15,
+   "152": 898
+  },
+  "islands": 3048,
+  "floating": []
+ },
+ "Nested-C-Full-PETG plate_2.gcode": {
+  "layers": {
+   "175": 22,
+   "172": 922
+  },
+  "islands": 986,
+  "floating": []
+ },
+ "Nested-C-Full-PETG plate_3.gcode": {
+  "layers": {
+   "177": 178,
+   "176": 114,
+   "178": 142
+  },
+  "islands": 2221,
+  "floating": []
+ },
+ "Nested-C-Full-PLA plate_1.gcode": {
+  "layers": {
+   "155": 8,
+   "151": 878,
+   "153": 88,
+   "158": 114,
+   "159": 19,
+   "157": 20,
+   "156": 20,
+   "154": 15,
+   "152": 898
+  },
+  "islands": 3048,
+  "floating": []
+ },
+ "Nested-C-Full-PLA plate_2.gcode": {
+  "layers": {
+   "175": 22,
+   "172": 922
+  },
+  "islands": 986,
+  "floating": []
+ },
+ "Nested-C-Full-PLA plate_3.gcode": {
+  "layers": {
+   "177": 178,
+   "176": 114,
+   "178": 142
+  },
+  "islands": 2221,
+  "floating": []
+ },
+ "Nested-C-Short-PETG plate_1.gcode": {
+  "layers": {
+   "155": 8,
+   "151": 678,
+   "153": 88,
+   "158": 114,
+   "159": 19,
+   "157": 20,
+   "156": 20,
+   "154": 15,
+   "152": 698
+  },
+  "islands": 2581,
+  "floating": []
+ },
+ "Nested-C-Short-PETG plate_2.gcode": {
+  "layers": {
+   "173": 22,
+   "170": 722
+  },
+  "islands": 786,
+  "floating": []
+ },
+ "Nested-C-Short-PETG plate_3.gcode": {
+  "layers": {
+   "175": 178,
+   "174": 114,
+   "176": 142
+  },
+  "islands": 2221,
+  "floating": []
+ },
+ "Nested-C-Short-PLA plate_1.gcode": {
+  "layers": {
+   "155": 8,
+   "151": 678,
+   "153": 88,
+   "158": 114,
+   "159": 19,
+   "157": 20,
+   "156": 20,
+   "154": 15,
+   "152": 698
+  },
+  "islands": 2581,
+  "floating": []
+ },
+ "Nested-C-Short-PLA plate_2.gcode": {
+  "layers": {
+   "173": 22,
+   "170": 722
+  },
+  "islands": 786,
+  "floating": []
+ },
+ "Nested-C-Short-PLA plate_3.gcode": {
+  "layers": {
+   "175": 178,
+   "174": 114,
+   "176": 142
+  },
+  "islands": 2221,
+  "floating": []
+ },
+ "One-Band-Full-PETG plate_1.gcode": {
+  "layers": {
+   "165": 175,
+   "160": 175,
+   "155": 175
+  },
+  "islands": 525,
+  "floating": []
+ },
+ "One-Band-Full-PLA plate_1.gcode": {
+  "layers": {
+   "165": 175,
+   "160": 175,
+   "155": 175
+  },
+  "islands": 525,
+  "floating": []
+ },
+ "One-Band-Short-PETG plate_1.gcode": {
+  "layers": {
+   "165": 158,
+   "160": 158,
+   "155": 158
+  },
+  "islands": 474,
+  "floating": []
+ },
+ "One-Band-Short-PLA plate_1.gcode": {
+  "layers": {
+   "165": 158,
+   "160": 158,
+   "155": 158
+  },
+  "islands": 474,
+  "floating": []
+ }
+}

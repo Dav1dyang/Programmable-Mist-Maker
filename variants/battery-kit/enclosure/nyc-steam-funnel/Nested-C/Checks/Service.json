@@ -1,0 +1,174 @@
+{
+ "Short": {
+  "lead_clearance_mm": {
+   "Tower": 0.5818,
+   "Core": 0.1868,
+   "Light": 1.9959,
+   "Tank": 0.55,
+   "Dish": 0.52,
+   "Ring": 1.0047,
+   "Guide": 7.0608,
+   "gasket": 0.0485
+  },
+  "press_rotation_degrees": 26,
+  "park_shift_y": 27.56,
+  "lift_z": 20,
+  "park_z": 3.22,
+  "pressure_sensitivity_at_tip": [
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-12,
+    "required_Pa": 1351.82
+   },
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-11,
+    "required_Pa": 1351.82
+   },
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-10,
+    "required_Pa": 1351.82
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-12,
+    "required_Pa": 11099.17
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-11,
+    "required_Pa": 2326.55
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-10,
+    "required_Pa": 1449.29
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-12,
+    "required_Pa": 20846.53
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-11,
+    "required_Pa": 3301.29
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-10,
+    "required_Pa": 1546.77
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-12,
+    "required_Pa": 40341.24
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-11,
+    "required_Pa": 5250.76
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-10,
+    "required_Pa": 1741.71
+   }
+  ],
+  "checks": {
+   "tank_poses": 28,
+   "j3_poses": 41,
+   "carrier_sleeve": 64,
+   "retainer_lateral": 15,
+   "lid_approach": 18,
+   "bayonet": 40
+  }
+ },
+ "Full": {
+  "lead_clearance_mm": {
+   "Tower": 0.5818,
+   "Core": 0.1868,
+   "Light": 5.1593,
+   "Tank": 0.55,
+   "Dish": 0.52,
+   "Ring": 1.0047,
+   "Guide": 7.0608,
+   "gasket": 0.0485
+  },
+  "press_rotation_degrees": 26,
+  "park_shift_y": 27.56,
+  "lift_z": 20,
+  "park_z": 3.22,
+  "pressure_sensitivity_at_tip": [
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-12,
+    "required_Pa": 1744.22
+   },
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-11,
+    "required_Pa": 1744.22
+   },
+   {
+    "mL_per_hour": 0,
+    "k_m2": 1e-10,
+    "required_Pa": 1744.22
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-12,
+    "required_Pa": 14321.0
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-11,
+    "required_Pa": 3001.9
+   },
+   {
+    "mL_per_hour": 5,
+    "k_m2": 1e-10,
+    "required_Pa": 1869.99
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-12,
+    "required_Pa": 26897.77
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-11,
+    "required_Pa": 4259.57
+   },
+   {
+    "mL_per_hour": 10,
+    "k_m2": 1e-10,
+    "required_Pa": 1995.75
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-12,
+    "required_Pa": 52051.33
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-11,
+    "required_Pa": 6774.93
+   },
+   {
+    "mL_per_hour": 20,
+    "k_m2": 1e-10,
+    "required_Pa": 2247.29
+   }
+  ],
+  "checks": {
+   "tank_poses": 33,
+   "j3_poses": 41,
+   "carrier_sleeve": 77,
+   "retainer_lateral": 15,
+   "lid_approach": 18,
+   "bayonet": 40
+  }
+ }
+}

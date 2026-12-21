@@ -1,0 +1,86 @@
+{
+  "C-Button-PETG.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  },
+  "C-Button-PLA.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  },
+  "Nested-C-Full-PETG.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  },
+  "Nested-C-Full-PLA.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  },
+  "Nested-C-Short-PETG.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  },
+  "Nested-C-Short-PLA.3mf": {
+    "02_Bridge": [
+      "04b6828992fa995be97c9343fbb9462174b3fdaaeb62d008d52e08f385fb607b",
+      "2"
+    ],
+    "04_Button": [
+      "2d15ba60b2fd3b1ad56cf8d7d8fa3653a83558d900f3f292edabe055a669a126",
+      "2"
+    ],
+    "03_Bell": [
+      "8e2c7949685e3175cdff2fd5fc0c1ea434dab71950e102511fd37e6cdb9e45a7",
+      "1"
+    ]
+  }
+}

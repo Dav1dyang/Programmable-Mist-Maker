@@ -2,6 +2,7 @@
 *.step binary
 *.f3d binary
 *.3mf binary
+*.pdf binary
 *.zip binary
 # Preserve the published checksums even on machines with automatic CRLF conversion.
 Nested-C/** -text

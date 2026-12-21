@@ -1,0 +1,284 @@
+{
+ "usb centering YZ": [
+  0.0028,
+  27.99
+ ],
+ "usb hard intersection": 0,
+ "usb gap": 0.54645,
+ "usb to core": 1.38869,
+ "base to carrier overlaps": {
+  "foot": 0.0,
+  "bridge": 0,
+  "button": 0,
+  "skirt": 0,
+  "resistor": 0.0,
+  "board": 0.0,
+  "cell": 0.0,
+  "battery lead": 0.0
+ },
+ "PCB edge preload overlap": 0.4923,
+ "skirt over seated button": [
+  [
+   39,
+   0.0
+  ],
+  [
+   30,
+   0
+  ],
+  [
+   22,
+   0
+  ],
+  [
+   18,
+   0
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "bell down over tower": [
+  [
+   0,
+   0
+  ],
+  [
+   0.2,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   18,
+   0
+  ],
+  [
+   33,
+   0
+  ],
+  [
+   55,
+   0
+  ],
+  [
+   95,
+   0
+  ],
+  [
+   115,
+   0
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   142,
+   0
+  ],
+  [
+   148,
+   0
+  ],
+  [
+   152,
+   0
+  ],
+  [
+   164,
+   0
+  ],
+  [
+   180,
+   0
+  ],
+  [
+   195,
+   0
+  ],
+  [
+   202,
+   0
+  ],
+  [
+   210,
+   0
+  ],
+  [
+   218,
+   0.0
+  ]
+ ],
+ "bell seats over flange": [
+  [
+   0,
+   0
+  ],
+  [
+   0.2,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   18,
+   0
+  ],
+  [
+   21,
+   0
+  ],
+  [
+   25,
+   0
+  ],
+  [
+   28,
+   0
+  ],
+  [
+   35,
+   0
+  ],
+  [
+   39,
+   0
+  ]
+ ],
+ "button and tower while seating": [
+  [
+   12,
+   0.0
+  ],
+  [
+   8,
+   0.0
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "side loading wires": {
+  "J3": 0,
+  "LED": 0
+ },
+ "wire gap to base": {
+  "J3-1 vs pouch": 10.74,
+  "lamp-1 vs pouch": 3.9537,
+  "J31 vs pouch": 10.74,
+  "lamp1 vs pouch": 3.9531,
+  "J3-1 vs cell pair": 4.4747,
+  "lamp-1 vs cell pair": 21.8043,
+  "J31 vs cell pair": 5.9367,
+  "lamp1 vs cell pair": 23.6515,
+  "J3-1 vs resistor": 17.934,
+  "lamp-1 vs resistor": 8.7764,
+  "J31 vs resistor": 16.6731,
+  "J3-1 vs switch": 10.7338,
+  "lamp-1 vs switch": 6.6394,
+  "J31 vs switch": 9.894,
+  "lamp1 vs switch": 5.7374,
+  "J3-1 vs tray": 7.3906,
+  "lamp-1 vs tray": 0.3337,
+  "J31 vs tray": 6.3422,
+  "lamp1 vs tray": 0.3331,
+  "J3-1 vs USB boot": 27.0061,
+  "lamp-1 vs USB boot": 7.3868,
+  "J31 vs USB boot": 27.0062,
+  "lamp1 vs USB boot": 14.389
+ },
+ "R clearance": {
+  "body": 8.3355,
+  "cell": 9.3,
+  "bridge": 1.2821,
+  "board": 2.1584,
+  "plunger": 8.874
+ }
+}

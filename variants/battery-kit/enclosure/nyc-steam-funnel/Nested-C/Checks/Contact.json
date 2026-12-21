@@ -1,0 +1,585 @@
+{
+ "axis_radius": 21.99382540623618,
+ "finger": [
+  {
+   "radius": 5.0,
+   "outward_offset": 0,
+   "stroke": 0,
+   "point": [
+    10.134,
+    19.52,
+    40.96
+   ],
+   "minimum_tower": 0.9938,
+   "minimum_skirt": 2.5918
+  },
+  {
+   "radius": 5.0,
+   "outward_offset": 0,
+   "stroke": 0.25,
+   "point": [
+    10.134,
+    19.52,
+    40.71
+   ],
+   "minimum_tower": 0.9938,
+   "minimum_skirt": 2.3531
+  },
+  {
+   "radius": 5.0,
+   "outward_offset": 0,
+   "stroke": 0.94,
+   "point": [
+    10.134,
+    19.52,
+    40.02
+   ],
+   "minimum_tower": 0.9938,
+   "minimum_skirt": 1.6986
+  },
+  {
+   "radius": 5.0,
+   "outward_offset": 0,
+   "stroke": 1.2,
+   "point": [
+    10.134,
+    19.52,
+    39.76
+   ],
+   "minimum_tower": 0.9938,
+   "minimum_skirt": 1.4538
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 0,
+   "stroke": 0,
+   "point": [
+    10.134,
+    19.52,
+    40.96
+   ],
+   "minimum_tower": -1.5062,
+   "minimum_skirt": 2.5093
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 0,
+   "stroke": 0.25,
+   "point": [
+    10.134,
+    19.52,
+    40.71
+   ],
+   "minimum_tower": -1.5062,
+   "minimum_skirt": 2.2657
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 0,
+   "stroke": 0.94,
+   "point": [
+    10.134,
+    19.52,
+    40.02
+   ],
+   "minimum_tower": -1.5062,
+   "minimum_skirt": 1.5951
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 0,
+   "stroke": 1.2,
+   "point": [
+    10.134,
+    19.52,
+    39.76
+   ],
+   "minimum_tower": -1.5062,
+   "minimum_skirt": 1.3432
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 2.106,
+   "stroke": 0,
+   "point": [
+    11.104,
+    20.92,
+    40.96
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 2.2516
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 2.106,
+   "stroke": 0.25,
+   "point": [
+    11.104,
+    20.92,
+    40.71
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 2.0018
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 2.106,
+   "stroke": 0.94,
+   "point": [
+    11.104,
+    20.92,
+    40.02
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.3123
+  },
+  {
+   "radius": 7.5,
+   "outward_offset": 2.106,
+   "stroke": 1.2,
+   "point": [
+    11.104,
+    20.92,
+    39.76
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.0525
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 0,
+   "stroke": 0,
+   "point": [
+    10.134,
+    19.52,
+    40.96
+   ],
+   "minimum_tower": -3.0062,
+   "minimum_skirt": 2.4768
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 0,
+   "stroke": 0.25,
+   "point": [
+    10.134,
+    19.52,
+    40.71
+   ],
+   "minimum_tower": -3.0062,
+   "minimum_skirt": 2.2316
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 0,
+   "stroke": 0.94,
+   "point": [
+    10.134,
+    19.52,
+    40.02
+   ],
+   "minimum_tower": -3.0062,
+   "minimum_skirt": 1.5561
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 0,
+   "stroke": 1.2,
+   "point": [
+    10.134,
+    19.52,
+    39.76
+   ],
+   "minimum_tower": -3.0062,
+   "minimum_skirt": 1.302
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 3.606,
+   "stroke": 0,
+   "point": [
+    11.796,
+    20.92,
+    40.96
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 2.0781
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 3.606,
+   "stroke": 0.25,
+   "point": [
+    11.796,
+    20.92,
+    40.71
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.8281
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 3.606,
+   "stroke": 0.94,
+   "point": [
+    11.796,
+    20.92,
+    40.02
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.1381
+  },
+  {
+   "radius": 9.0,
+   "outward_offset": 3.606,
+   "stroke": 1.2,
+   "point": [
+    11.796,
+    20.92,
+    39.76
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 0.8781
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 0,
+   "stroke": 0,
+   "point": [
+    10.134,
+    19.52,
+    40.96
+   ],
+   "minimum_tower": -4.5062,
+   "minimum_skirt": 2.4517
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 0,
+   "stroke": 0.25,
+   "point": [
+    10.134,
+    19.52,
+    40.71
+   ],
+   "minimum_tower": -4.5062,
+   "minimum_skirt": 2.2055
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 0,
+   "stroke": 0.94,
+   "point": [
+    10.134,
+    19.52,
+    40.02
+   ],
+   "minimum_tower": -4.5062,
+   "minimum_skirt": 1.5267
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 0,
+   "stroke": 1.2,
+   "point": [
+    10.134,
+    19.52,
+    39.76
+   ],
+   "minimum_tower": -4.5062,
+   "minimum_skirt": 1.2712
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 5.106,
+   "stroke": 0,
+   "point": [
+    12.034,
+    20.92,
+    40.96
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.8492
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 5.106,
+   "stroke": 0.25,
+   "point": [
+    12.034,
+    20.92,
+    40.71
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.6008
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 5.106,
+   "stroke": 0.94,
+   "point": [
+    12.034,
+    20.92,
+    40.02
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 0.9156
+  },
+  {
+   "radius": 10.5,
+   "outward_offset": 5.106,
+   "stroke": 1.2,
+   "point": [
+    12.034,
+    20.92,
+    39.76
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 0.6575
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 0,
+   "stroke": 0,
+   "point": [
+    10.134,
+    19.52,
+    40.96
+   ],
+   "minimum_tower": -6.0062,
+   "minimum_skirt": 2.4318
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 0,
+   "stroke": 0.25,
+   "point": [
+    10.134,
+    19.52,
+    40.71
+   ],
+   "minimum_tower": -6.0062,
+   "minimum_skirt": 2.1848
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 0,
+   "stroke": 0.94,
+   "point": [
+    10.134,
+    19.52,
+    40.02
+   ],
+   "minimum_tower": -6.0062,
+   "minimum_skirt": 1.5037
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 0,
+   "stroke": 1.2,
+   "point": [
+    10.134,
+    19.52,
+    39.76
+   ],
+   "minimum_tower": -6.0062,
+   "minimum_skirt": 1.2473
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 6.606,
+   "stroke": 0,
+   "point": [
+    12.034,
+    20.92,
+    40.96
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.6476
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 6.606,
+   "stroke": 0.25,
+   "point": [
+    12.034,
+    20.92,
+    40.71
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 1.4034
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 6.606,
+   "stroke": 0.94,
+   "point": [
+    12.034,
+    20.92,
+    40.02
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 0.7303
+  },
+  {
+   "radius": 12.0,
+   "outward_offset": 6.606,
+   "stroke": 1.2,
+   "point": [
+    12.034,
+    20.92,
+    39.76
+   ],
+   "minimum_tower": 0.5998,
+   "minimum_skirt": 0.4772
+  }
+ ],
+ "side_fit": {
+  "pure_twist_deg_bound": 3.6910189453646405,
+  "conservative_tip_shift_at_rails": 0.4213447883275781
+ },
+ "xy_cases": {
+  "count": 2768,
+  "max_local_error": [
+   0.7203771846742888,
+   0.46000000000000085
+  ],
+  "minimum_distance_axis_to_pad_edge": [
+   1.1796228153257111,
+   0.7199999999999991
+  ],
+  "switch_radius": 0.85,
+  "added_board_xy_each": 0.2
+ },
+ "response": [
+  {
+   "modulus_MPa": 1300.0,
+   "arm_mm": 6.46,
+   "K_N_mm": 11.023,
+   "nominal": 0.2952,
+   "low_part": 0.6255,
+   "extra_low": 0.7255,
+   "stress_2_1N_MPa": 11.929
+  },
+  {
+   "modulus_MPa": 1300.0,
+   "arm_mm": 7.16,
+   "K_N_mm": 8.095,
+   "nominal": 0.3476,
+   "low_part": 0.6944,
+   "extra_low": 0.7944,
+   "stress_2_1N_MPa": 13.222
+  },
+  {
+   "modulus_MPa": 2100.0,
+   "arm_mm": 6.46,
+   "K_N_mm": 17.806,
+   "nominal": 0.2399,
+   "low_part": 0.5529,
+   "extra_low": 0.6529,
+   "stress_2_1N_MPa": 11.929
+  },
+  {
+   "modulus_MPa": 2100.0,
+   "arm_mm": 7.16,
+   "K_N_mm": 13.077,
+   "nominal": 0.2723,
+   "low_part": 0.5956,
+   "extra_low": 0.6956,
+   "stress_2_1N_MPa": 13.222
+  },
+  {
+   "modulus_MPa": 3200.0,
+   "arm_mm": 6.46,
+   "K_N_mm": 27.133,
+   "nominal": 0.209,
+   "low_part": 0.5124,
+   "extra_low": 0.6124,
+   "stress_2_1N_MPa": 11.929
+  },
+  {
+   "modulus_MPa": 3200.0,
+   "arm_mm": 7.16,
+   "K_N_mm": 19.927,
+   "nominal": 0.2303,
+   "low_part": 0.5404,
+   "extra_low": 0.6404,
+   "stress_2_1N_MPa": 13.222
+  }
+ ],
+ "pitch": {
+  "angle_deg": 1.910872665364823,
+  "all": {
+   "n": 648,
+   "first_stop_would_fail": 77,
+   "final_stop_would_fail": 0,
+   "worst_case": {
+    "z": 19.41,
+    "E": 1300.0,
+    "span": 7.16,
+    "tan": 0.03336339044183949,
+    "F": 2.1,
+    "stroke": 0.25,
+    "arm_flex": 0.25940420329881375,
+    "heel": 1.1387143926585974,
+    "toe": 0.8938271068154956,
+    "margin": 0.04617289318450435,
+    "old_margin": -0.3587143926585974
+   }
+  },
+  "selected": {
+   "n": 486,
+   "first_stop_would_fail": 31,
+   "final_stop_would_fail": 0,
+   "worst_case": {
+    "z": 19.51,
+    "E": 1300.0,
+    "span": 7.16,
+    "tan": 0.03336339044183949,
+    "F": 2.1,
+    "stroke": 0.25,
+    "arm_flex": 0.25940420329881375,
+    "heel": 1.038714392658596,
+    "toe": 0.7938271068154942,
+    "margin": 0.14617289318450577,
+    "old_margin": -0.25871439265859597
+   }
+  },
+  "center": {
+   "n": 162,
+   "first_stop_would_fail": 3,
+   "final_stop_would_fail": 0,
+   "worst_case": {
+    "z": 19.695,
+    "E": 1300.0,
+    "span": 7.16,
+    "tan": 0.03336339044183949,
+    "F": 2.1,
+    "stroke": 0.25,
+    "arm_flex": 0.25940420329881375,
+    "heel": 0.8537143926585973,
+    "toe": 0.6088271068154955,
+    "margin": 0.3311728931845045,
+    "old_margin": -0.07371439265859725
+   }
+  }
+ },
+ "sliding": [
+  {
+   "mu_assumed": 0.15,
+   "reacted_moment_factor": 0.12
+  },
+  {
+   "mu_assumed": 0.3,
+   "reacted_moment_factor": 0.241
+  },
+  {
+   "mu_assumed": 0.45,
+   "reacted_moment_factor": 0.361
+  },
+  {
+   "mu_assumed": 0.6,
+   "reacted_moment_factor": 0.482
+  }
+ ]
+}

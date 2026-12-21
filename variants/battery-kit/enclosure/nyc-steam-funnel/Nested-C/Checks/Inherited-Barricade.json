@@ -1,0 +1,59 @@
+{
+ "Light": {
+  "pad_volume_mm3": 1.1116141276595812,
+  "pad_count": 2,
+  "rigid_base_intersection_mm3": 0,
+  "open_degrees_vs_max_mm3": [
+   [
+    1.5,
+    0
+   ],
+   [
+    1.8,
+    0
+   ],
+   [
+    2.0,
+    0
+   ]
+  ]
+ },
+ "Regular": {
+  "pad_volume_mm3": 2.628806399999986,
+  "pad_count": 2,
+  "rigid_base_intersection_mm3": 0,
+  "open_degrees_vs_max_mm3": [
+   [
+    1.5,
+    0
+   ],
+   [
+    1.8,
+    0
+   ],
+   [
+    2.0,
+    0
+   ]
+  ]
+ },
+ "Firm": {
+  "pad_volume_mm3": 4.127111999999978,
+  "pad_count": 2,
+  "rigid_base_intersection_mm3": 0,
+  "open_degrees_vs_max_mm3": [
+   [
+    1.5,
+    0
+   ],
+   [
+    1.8,
+    0
+   ],
+   [
+    2.0,
+    0
+   ]
+  ]
+ }
+}

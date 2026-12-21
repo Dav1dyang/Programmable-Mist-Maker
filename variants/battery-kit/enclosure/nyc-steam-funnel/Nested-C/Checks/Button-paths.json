@@ -1,0 +1,152 @@
+{
+  "C-Button-PLA": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  },
+  "Nested-C-Full-PLA": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  },
+  "Nested-C-Short-PLA": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  },
+  "C-Button-PETG": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  },
+  "Nested-C-Full-PETG": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  },
+  "Nested-C-Short-PETG": {
+    "guide_at_levels": [
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32,
+      4.32
+    ],
+    "key_print_height": 3.8,
+    "heel_to_ribs": [
+      24.76,
+      24.76,
+      24.76
+    ],
+    "contact_at_center": [
+      19.695,
+      21.7202
+    ],
+    "toe": [
+      19.85,
+      21.7205
+    ]
+  }
+}
