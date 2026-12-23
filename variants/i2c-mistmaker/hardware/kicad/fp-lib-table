@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+ (lib (name "MistNode")(type "KiCad")(uri "${KIPRJMOD}/MistNode.pretty")(options "")(descr "ByProduct Lab Extension Kit V0.1 land patterns")))
